@@ -103,7 +103,7 @@ Au terme de l'activité:
 
 [Kreisleriana](https://youtu.be/J5FayGAxTf0?t=253) pour piano - 1838 
 
-[**Iannis Xenakis**](https://fr.wikipedia.org/wiki/Iannis_Xenakis) - 1922 / 2001
+### [Iannis Xenakis](https://fr.wikipedia.org/wiki/Iannis_Xenakis) - 1922 / 2001
 
 [Metastasis, pour 60 musiciens](https://www.youtube.com/clip/Ugkx4jJaVNNpeNbDhoCUrUlArlnSkNiiwLL7) - 1953/54
 

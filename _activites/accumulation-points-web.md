@@ -107,15 +107,15 @@ Au terme de l'activité:
 
 [Symphonie #4, en ré mineur, op. 120](https://www.youtube.com/clip/Ugkxo3btobg7FeUHhQYGm6tFr6mtK8Xr1jx2)
 
-[**Maurice Ravel**](https://fr.wikipedia.org/wiki/Maurice_Ravel)
+### [Maurice Ravel](https://fr.wikipedia.org/wiki/Maurice_Ravel)
 
 [Boléro](https://www.youtube.com/watch?v=6NDwT6SCfk4&ab_channel=FranceMusiqueconcerts)
 
-[**Denys Bouliane**](https://www.mcgill.ca/music/denys-bouliane)
+### [Denys Bouliane](https://www.mcgill.ca/music/denys-bouliane)
 
 [Jeux de société (Le jeu du téléphone)](https://www.discogs.com/artist/1268076-Ensemble-K%F6ln)
 
-[**Stéphane Roy**](https://electrocd.com/fr/artiste/roy_st/stephane-roy)
+### [Stéphane Roy](https://electrocd.com/fr/artiste/roy_st/stephane-roy)
 
 [Migrations, Appartenances (thème celte)](https://electrocd.com/fr/album/2335/stephane-roy/migrations)
 

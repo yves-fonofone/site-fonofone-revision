@@ -78,7 +78,7 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-[Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)
+### [Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)
 
 [Symphonie #3, op. 55, mouvement 1](https://www.youtube.com/watch?v=BgIjGSPmk7I&ab_channel=VerachtetmirdieMeisternicht)
 
