@@ -111,7 +111,7 @@ Au terme de l'activité:
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-![eventail.png](../images/2018/04/eventail.jpg)
+![eventail.png](../images/2018/04/eventail.jpg){: .image-aplatie style="aspect-ratio: 1400 / 202"}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
