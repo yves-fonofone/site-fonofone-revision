@@ -851,3 +851,6 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .encadre--reperes :is(h3, h4) ~ p { margin-left: 0; } /* ancien décalage de 16 px remplacé par les 24 px ci-dessus */
 /* Exemples de réalisation : un seul cadre sans fond, double ligne bleue, autour de l'ensemble des images (ex. doux/fort avancé) */
 .fiche--fonofone .exemples--cadre { padding: 16px 20px; border: 4px double #2674aa; border-radius: 8px; background: transparent; }
+/* Bloc pleine largeur à l'intérieur d'un cadre à colonnes (ex. exemples de réalisation, doux/fort avancé) */
+.fiche--fonofone .encadre--options > .options__large { grid-column: 1 / -1; }
+.fiche--fonofone .encadre--options > .options__large .exemples { margin-bottom: 0; }

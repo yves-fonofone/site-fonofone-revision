@@ -146,7 +146,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
  - le son doux est mélodique alors que le son fort est bruiteux, ou le contraire...
 
 </div>
-</section>
+<div class="options__large" markdown="1">
 
 #### Exemples de réalisation :
 {: .noir}
@@ -155,6 +155,9 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 <figure><img src="../images/2022/04/dx-fort-tni-1.png" width="336" style="aspect-ratio: 560 / 207" alt="Démarrer le son fort, puis le son doux" loading="lazy"></figure>
 <figure><img src="../images/2022/04/dx-fort-tni-2.png" width="474" style="aspect-ratio: 790 / 208" alt="Monter graduellement le volume du son fort" loading="lazy"></figure>
 </div>
+
+</div>
+</section>
 
 #### Réalisation collective (idéalement une tablette, chromebook ou autre, par élève)
 {: .noir}
