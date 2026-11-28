@@ -187,7 +187,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 #### Exemples de réalisations
 {: .noir}
 
-<div class="exemples exemples--deux">
+<div class="exemples exemples--deux exemples--cadre">
 <figure><img src="../images/2022/04/dx-ff-collectif-1.png" width="465" alt="Tous ensemble, démarrer les sons forts, puis les sons doux ; on prend bien le temps d'écouter la texture douce" loading="lazy"></figure>
 <figure><img src="../images/2022/04/dx-ff-collectif-2.png" width="345" alt="Tous ensemble, démarrer d'abord les sons forts, puis les sons doux, puis baisser graduellement le volume des sons forts" loading="lazy"></figure>
 </div>
