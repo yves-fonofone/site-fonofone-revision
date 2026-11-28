@@ -20,10 +20,6 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation collective ou au TNI
-- À partir du 3e cycle du primaire
-- 1 période
-
 Cette activité permet l'approfondissement de la compréhension des notions d'intensité et de nuance et des procédés de composition contraste, rupture, [masque](../lexique.html#masque). Similaire à l'activité [[doux/fort facile](doux-fort-facile.html)] elle s'adresse à des élèves plus avancés et plus habiles dans la pratique de Fonofone.
 
 Pour donner une suite créative à cette activité, aller à : [[doux/fort-création]](doux-fort-creation.html)
