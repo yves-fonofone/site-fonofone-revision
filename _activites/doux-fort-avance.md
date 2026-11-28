@@ -96,7 +96,7 @@ Au terme de l'activité:
 <h2 id="realisation">Suggestion de réalisation</h2>
 
 #### Expérience acoustique
-{: .noir}
+{: .noir .sous-titre-repere}
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
@@ -117,7 +117,7 @@ Option : pointer tour à tour un élève, qui doit faire ressortir un peu son br
 </section>
 
 #### Réalisation au tableau interactif
-{: .noir}
+{: .noir .sous-titre-repere}
 
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
@@ -160,7 +160,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 </section>
 
 #### Réalisation collective (idéalement une tablette, chromebook ou autre, par élève)
-{: .noir}
+{: .noir .sous-titre-repere}
 
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
