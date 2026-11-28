@@ -157,6 +157,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 </div>
 
 #### Réalisation collective (idéalement une tablette, chromebook ou autre, par élève)
+{: .noir}
 
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
