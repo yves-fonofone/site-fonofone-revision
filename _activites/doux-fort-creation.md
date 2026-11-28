@@ -21,10 +21,6 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation en équipe
-- À partir du 3e cycle du primaire
-- 1 ou 2 périodes
-
 En équipes de 3 ou 4, les élèves devront créer une phrase d'environ une minute avec des sons doux et forts, qui intègre les notions de contraste et de rupture.
 
 [< Propositions de réalisation](#realisation)
