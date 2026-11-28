@@ -846,3 +846,5 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .fiche-contenu img.image-aplatie { display: block; width: 100%; height: auto; aspect-ratio: 1400 / 280; object-fit: fill; }
 /* Repères culturels : liens en 18 px (ex. Glissando) */
 .fiche--fonofone .encadre--reperes-liens-18 a { font-size: 18px; }
+/* Repères culturels : titres d'œuvres décalés sous le nom du compositeur (ex. doux/fort) */
+.fiche--fonofone .encadre--reperes-oeuvres p { padding-left: 24px; }

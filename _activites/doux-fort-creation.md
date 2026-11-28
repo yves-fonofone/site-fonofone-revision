@@ -77,7 +77,7 @@ Au terme de l'activité:
 
 ## Repères culturels
 
-<section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
+<section class="encadre encadre--blanc encadre--reperes-texte encadre--reperes-oeuvres" markdown="1">
 
 [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/)(1770-1827)
 
