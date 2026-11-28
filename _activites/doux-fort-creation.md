@@ -72,8 +72,6 @@ Au terme de l'activité:
 - Forme personnelle : phrase musicale
 - Règles de musique d'ensemble
 
-#### qualite
-
 </aside>
 </section>
 
