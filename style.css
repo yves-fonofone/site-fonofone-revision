@@ -838,3 +838,6 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .fiche-contenu h4.proposition-titre { margin: 8px 0 12px 40px; font-size: 18px; font-weight: 600; }
 .fiche--fonofone .video-proposition { max-width: 560px; margin: 0 0 24px 40px; }
 @media (max-width: 600px) { .fiche--fonofone .fiche-contenu h4.proposition-titre, .fiche--fonofone .video-proposition { margin-left: 0; } }
+/* Description tout en noir (titres, listes, italiques) et image en tête de description (ex. Glissando) */
+.fiche--fonofone .encadre--description-noir, .fiche--fonofone .encadre--description-noir :is(h3, h4, li, em, p) { color: #222; }
+.fiche--fonofone .fiche-contenu img.description-image { display: block; width: 100%; max-width: 560px; height: auto; margin: 4px 0 16px; }

@@ -16,8 +16,10 @@ etiquette: "Musique-tablette"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
+<section class="encadre encadre--description encadre--description-noir" markdown="1">
 <div class="encadre__texte" markdown="1">
+
+![Glissando : unisson, cluster, micro-intervalles](../images/2022/05/cluster-6.png){: .description-image}
 
 #### Très simple à réaliser, cette activité permet d'aborder plusieurs notions de distance entre les sons : unisson, octave, cluster, micro-intervalles.
 

@@ -19,8 +19,10 @@ etiquette: "Musique-en ligne"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
+<section class="encadre encadre--description encadre--description-noir" markdown="1">
 <div class="encadre__texte" markdown="1">
+
+![Glissando : unisson, cluster, micro-intervalles](../images/2022/05/cluster-6.png){: .description-image}
 
 #### Primaire
 
