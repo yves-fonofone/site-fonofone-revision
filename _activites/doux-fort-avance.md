@@ -71,8 +71,6 @@ Au terme de l'activité:
 - Langage musical : intensités (doux/fort) et nuances (crescendo/decrescendo)
 - Technique de manipulation
 
-#### qualite
-
 </aside>
 </section>
 
