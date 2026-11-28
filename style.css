@@ -849,5 +849,5 @@ li.extrait p { margin: 0; }
 /* Repères culturels : titres d'œuvres (paragraphes qui suivent un nom de compositeur en titre) décalés de 24 px */
 .fiche--fonofone [class*="encadre--reperes"] :is(h3, h4) ~ p { padding-left: 24px; }
 .fiche--fonofone .encadre--reperes :is(h3, h4) ~ p { margin-left: 0; } /* ancien décalage de 16 px remplacé par les 24 px ci-dessus */
-/* Exemples de réalisation : chaque image dans un cadre sans fond, double ligne bleue (ex. doux/fort avancé) */
-.fiche--fonofone .exemples--cadre img { padding: 8px; border: 4px double #2674aa; border-radius: 6px; background: transparent; box-sizing: content-box; max-width: calc(100% - 24px); }
+/* Exemples de réalisation : un seul cadre sans fond, double ligne bleue, autour de l'ensemble des images (ex. doux/fort avancé) */
+.fiche--fonofone .exemples--cadre { padding: 16px 20px; border: 4px double #2674aa; border-radius: 8px; background: transparent; }
