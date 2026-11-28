@@ -1,5 +1,6 @@
 ---
 titre: Glissando
+titre_petit: true
 sous_titre: "(unisson - micro-intervalles - consonance/dissonance)"
 discipline: musique-tablette
 categorie: Langage musical
