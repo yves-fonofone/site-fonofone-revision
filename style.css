@@ -844,3 +844,5 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .fiche-contenu img.description-image { display: block; width: 100%; max-width: 560px; height: auto; margin: 4px auto 16px; }
 /* Image aplatie : pleine largeur, hauteur réduite d'environ 25 % (ex. Glissando, Propositions de réalisation) */
 .fiche--fonofone .fiche-contenu img.image-aplatie { display: block; width: 100%; height: auto; aspect-ratio: 1400 / 280; object-fit: fill; }
+/* Repères culturels : liens en 18 px (ex. Glissando) */
+.fiche--fonofone .encadre--reperes-liens-18 a { font-size: 18px; }
