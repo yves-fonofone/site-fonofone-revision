@@ -152,8 +152,8 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 {: .noir}
 
 <div class="exemples exemples--deux">
-<figure><img src="../images/2022/04/dx-fort-tni-1.png" width="336" alt="Démarrer le son fort, puis le son doux" loading="lazy"></figure>
-<figure><img src="../images/2022/04/dx-fort-tni-2.png" width="474" alt="Monter graduellement le volume du son fort" loading="lazy"></figure>
+<figure><img src="../images/2022/04/dx-fort-tni-1.png" width="336" style="aspect-ratio: 560 / 207" alt="Démarrer le son fort, puis le son doux" loading="lazy"></figure>
+<figure><img src="../images/2022/04/dx-fort-tni-2.png" width="474" style="aspect-ratio: 790 / 208" alt="Monter graduellement le volume du son fort" loading="lazy"></figure>
 </div>
 
 #### Réalisation collective (idéalement une tablette, chromebook ou autre, par élève)
