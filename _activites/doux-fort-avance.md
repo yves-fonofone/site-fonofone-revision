@@ -96,6 +96,9 @@ Au terme de l'activité:
 <h2 id="realisation">Suggestion de réalisation</h2>
 
 #### Expérience acoustique
+{: .noir}
+
+<section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 ### **1.**
 
@@ -110,6 +113,8 @@ On ajoute graduellement le bruit de chacun.
 L'enseignant demande aux élèves de fermer les yeux pour bien écouter la texture très douce produite par l'ensemble des bruits.
 
 Option : pointer tour à tour un élève, qui doit faire ressortir un peu son bruit de l'ensemble puis s'y fondre à nouveau.
+
+</section>
 
 #### Réalisation au tableau interactif
 
