@@ -117,6 +117,7 @@ Option : pointer tour à tour un élève, qui doit faire ressortir un peu son br
 </section>
 
 #### Réalisation au tableau interactif
+{: .noir}
 
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
@@ -148,6 +149,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 </section>
 
 #### Exemples de réalisation :
+{: .noir}
 
 <div class="exemples exemples--deux">
 <figure><img src="../images/2022/04/dx-fort-tni-1.png" width="336" alt="Démarrer le son fort, puis le son doux" loading="lazy"></figure>
@@ -182,6 +184,7 @@ On commence par le son doux, puis à l'aide du volume Fonofone, on fait apparaî
 </section>
 
 #### Exemples de réalisations
+{: .noir}
 
 <div class="exemples exemples--deux">
 <figure><img src="../images/2022/04/dx-ff-collectif-1.png" width="465" alt="Tous ensemble, démarrer les sons forts, puis les sons doux ; on prend bien le temps d'écouter la texture douce" loading="lazy"></figure>
