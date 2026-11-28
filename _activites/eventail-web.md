@@ -102,7 +102,7 @@ Au terme de l'activité:
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-![eventail-web.png](../images/2022/10/eventail-web.jpg)
+![eventail-web.png](../images/2022/10/eventail-web.jpg){: .image-aplatie}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
