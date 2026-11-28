@@ -854,9 +854,5 @@ li.extrait p { margin: 0; }
 /* Bloc pleine largeur à l'intérieur d'un cadre à colonnes (ex. exemples de réalisation, doux/fort avancé) */
 .fiche--fonofone .encadre--options > .options__large { grid-column: 1 / -1; }
 .fiche--fonofone .encadre--options > .options__large .exemples { margin-bottom: 0; }
-/* Sous-titre de partie mis en évidence : petit losange bleu devant (ex. doux/fort avancé, Suggestion de réalisation) */
-.fiche--fonofone .fiche-contenu h4.sous-titre-repere { position: relative; padding-left: 22px; margin-top: 28px; font-weight: 600; }
-.fiche--fonofone .fiche-contenu h4.sous-titre-repere::before {
-  content: ""; position: absolute; left: 2px; top: 50%; width: 10px; height: 10px;
-  margin-top: -5px; background: #2674aa; transform: rotate(45deg);
-}
+/* Sous-titre de partie mis en évidence : barre verticale à gauche (ex. doux/fort avancé, Suggestion de réalisation) */
+.fiche--fonofone .fiche-contenu h4.sous-titre-repere { padding: 2px 0 2px 12px; margin-top: 28px; font-weight: 600; border-left: 5px solid #05b7ae; }
