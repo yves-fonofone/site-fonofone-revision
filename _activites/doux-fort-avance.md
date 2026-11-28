@@ -80,7 +80,7 @@ Au terme de l'activité:
 
 #### [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/) (1770-1827)
 
-**[*Sonate n* *o* *8* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq)**
+[*Sonate n* *o* *8* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq)
 
 [*Symphonie n* *o* *7 en* la *majeur*, op. 92, Allegretto (2e mouvement)](https://www.youtube.com/clip/UgkxRoElTH1m30fR0DMfQHpduxnlNb7CrAlA)
 
