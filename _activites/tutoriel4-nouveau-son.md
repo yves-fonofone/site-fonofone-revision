@@ -23,7 +23,7 @@ etiquette: "Pour débuter..."
 
 <section class="encadre encadre--blanc" markdown="1">
 
-- *Ce tutoriel démontre comment créer de nouveaux sons dans Fono-image en superposant 2 zones ou plus, et/ou en applicant une transformation en temps réel.*
+- Ce tutoriel démontre comment créer de nouveaux sons dans Fono-image en superposant 2 zones ou plus, et/ou en applicant une transformation en temps réel.
 - Après visionnement de la vidéo, l'enseignant.e pourra proposer à l'élève une tâche qui leur permettra de bien assimiler le procédé : par exemple créer un nouveau son en superposant deux sons (zones) différents, avec un mouvement de crescendo/decrescendo ou toute autre manipulation en temps réel.
 
 ![Superposition de 2 zones](../images/2024/04/superp-2zones.png){: .description-image style="max-width: 300px"}
