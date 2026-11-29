@@ -75,7 +75,7 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
-#### Étapes
+#### Réalisation
 
 #### Rétroaction/objectivation
 
