@@ -19,8 +19,6 @@ bandeau: /images/bandeaux/superposition.jpg
 etiquette: "Pour débuter..."
 ---
 
-{% include consoles.html %}
-
 <section class="encadre encadre--blanc" markdown="1">
 
 - Ce tutoriel démontre comment créer de nouveaux sons dans Fono-image en superposant 2 zones ou plus, et/ou en applicant une transformation en temps réel.
@@ -29,5 +27,7 @@ etiquette: "Pour débuter..."
 ![Superposition de 2 zones](../images/2024/04/superp-2zones.png){: .description-image style="max-width: 300px"}
 
 </section>
+
+{% include consoles.html %}
 
 <div class="video"><iframe src="https://player.vimeo.com/video/946388322?h=189f156cb1&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
