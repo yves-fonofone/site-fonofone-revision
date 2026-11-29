@@ -124,11 +124,6 @@ Diviser le groupe en quelques équipes.
 
 - Inviter les membres de l'équipe à décrire l’intention, la forme.
 
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Pistes d'évaluation
 
 - *Le choix des sons était-il adéquat au regard de l'objectif ([accumulation](../lexique.html#accumulation) par ajouts de sons brefs)?*
@@ -136,5 +131,5 @@ Diviser le groupe en quelques équipes.
 - *Est-ce que l'équipe a su se démarquer des modèles (activités dirigées réalisées précédemment) par une proposition originale?*
 - *L'interprétation (C2) était-elle convaincante?*
 
+</div>
 </section>
-
