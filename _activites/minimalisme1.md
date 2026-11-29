@@ -183,7 +183,8 @@ Au terme de cette activité:
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--bloc encadre--deux-colonnes">
+<div markdown="1">
 
 #### Quelques pistes pour varier et terminer
 
@@ -201,10 +202,12 @@ Puis, on invente une fin :
 - arrêter sec
 - autre trouvaille...
 
-Réalisation collective dirigée par l'enseignant :  
- A. construction  
- B. jeux de fondus entre les 3 équipes  
- C. (A') Déconstruction
-
+</div>
+<figure class="video-legende">
+  <div class="video">
+    <iframe src="https://player.vimeo.com/video/848898033?h=b5c84c53ee&amp;badge=0&amp;autopause=0" title="Ostinato rythmique : réalisation collective" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <figcaption>Réalisation collective dirigée par l’enseignant :<br>A. construction<br>B. jeux de fondus entre les 3 équipes<br>C. (A’) Déconstruction</figcaption>
+</figure>
 </section>
 

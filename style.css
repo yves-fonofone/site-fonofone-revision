@@ -862,3 +862,8 @@ li.extrait p { margin: 0; }
 .description-colonnes { display: grid; grid-template-columns: 3fr 2fr; gap: 32px; align-items: start; margin: 24px 0; }
 .description-colonnes > .encadre, .description-colonnes > .encadre__media { margin: 0; }
 @media (max-width: 900px) { .description-colonnes { grid-template-columns: 1fr; gap: 20px; } }
+
+/* Cadre en deux colonnes : texte à gauche, vidéo à droite */
+.fiche--fonofone .encadre--deux-colonnes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.fiche--fonofone .encadre--deux-colonnes > .video-legende { margin: 18px 0 8px; max-width: none; }
+@media (max-width: 900px) { .fiche--fonofone .encadre--deux-colonnes { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
