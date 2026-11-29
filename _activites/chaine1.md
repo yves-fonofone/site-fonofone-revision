@@ -75,29 +75,45 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
+
 #### Réalisation
+
+1. Demander à l'élève de compléter la chaîne linéaire en y ajoutant toutes les zones dans l'ordre de son choix. Écouter le parcours.
+2. Inviter l'élève à re-disposer les zones de manière non-linéaire en cherchant une disposition qui permette un parcours libre.
+
+</div>
+<div class="options__col" markdown="1">
 
 #### Rétroaction/objectivation
 
-1. Demander à l'élève de compléter la chaîne linéaire en y ajoutant toutes les zones dans l'ordre de son choix. Écouter le parcours.
+1. *Est-ce que le parcours à travers les zones s'est passé en douceur?* (continuité sonore sans rupture)  
+   *Si oui : quelle stratégie as-tu déployée pour que ça fonctionne?*  
+   *Si non : peux-tu expliquer pourquoi ça n'a pas bien fonctionné?* (zones mal intercalées, créant des silences dans le passage de l'une à l'autre - trajectoire mal contrôlée du passage du curseur à travers les zones - autre ...)
+2. *Explique ce qui t'a guidé dans le positionnement des zones. Est-ce que ça a été efficace? Si oui : pourquoi? Si non : qu'est-ce qui n'a pas fonctionné?*
 
-2. Inviter l'élève à re-disposer les zones de manière non-linéaire en cherchant une disposition qui permette un parcours libre.
-
-1. *Est-ce que le parcours à travers les zones s'est passé en douceur? *(continuité sonore sans rupture)*
-Si oui : quelle stratégie as-tu déployée pour que ça fonctionne?
-Si non : peux-tu expliquer pourquoi ça n'a pas bien fonctionné? *(zones mal intercalées, créant des silences dans le passage de l'une à l'autre - trajectoire mal contrôlée du passage du curseur à travers les zones - autre ...)
-
-2. *Explique ce qui t'a guidé dans le positionnement des zones.
-Est-ce que ça a été efficace?Si oui: pourquoi?Si non : qu'est-ce qui n'a pas fonctionné?*
+</div>
+</section>
 
 ## Pour une suite créative
 
-#### Réalisation
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
-#### Rétroaction/objectivation
+#### Réalisation
 
 - L'enseignant.e demande à l'élève de réaliser sa propre chaîne avec les sons de son choix.
 - Une fois sa chaîne créée, l'élève établit le parcours et l'automatise.
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
 - *Explique le choix de tes sons*
 - *Explique ton agencement des zones*
 - *Explique ton parcours*
+
+</div>
+</section>
