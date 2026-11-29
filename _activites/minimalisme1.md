@@ -21,10 +21,6 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation individuelle, ou en équipe
-- À partir du 3e cycle du primaire
-- De 2 à 3 périodes
-
 Cette activité permet d’exploiter des notions relatives à l’organisation rythmique. 
 
 Elle permet également d’initier les élèves à différents procédés de composition présents dans certaines musiques minimalistes. Elle peut aussi servir de point de départ pour une activité synthèse de création dans laquelle les élèves exploiteront diverses notions vues en classe.  
