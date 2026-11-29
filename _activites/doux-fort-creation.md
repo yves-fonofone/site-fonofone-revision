@@ -94,7 +94,7 @@ Au terme de l'activité:
 
 À réaliser en équipes de 3 ou 4 élèves
 
-<section class="encadre encadre--blanc encadre--options">
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
 
 #### Consignes
@@ -105,6 +105,9 @@ Au terme de l'activité:
  et qui comporte un **élément-surprise**.
 -   En option :
 - Demander aux élèves de réaliser une partition graphique de leur phrase.
+
+</div>
+<div class="options__col" markdown="1">
 
 #### Réalisation
 
