@@ -29,7 +29,7 @@ Cette activité permet d’exploiter des notions relatives à l’organisation r
 Elle permet également d’initier les élèves à différents procédés de composition présents dans certaines musiques minimalistes. Elle peut aussi servir de point de départ pour une activité synthèse de création dans laquelle les élèves exploiteront diverses notions vues en classe.  
  Il est fortement suggéré de commencer par la réalisation individuelle, ce qui permettra aux élèves de bien assimiler le procédé et la technique d'exécution et facilitera par la suite la réalisation en équipe.
 
-**[< Propositions de réalisation individuelle](#realisation)**
+[< Propositions de réalisation individuelle](#realisation)
 
 [< Proposition de réalisation en équipe](#realisation)
 
