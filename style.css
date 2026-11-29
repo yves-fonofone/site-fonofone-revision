@@ -869,3 +869,8 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .encadre--deux-colonnes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
 .fiche--fonofone .encadre--deux-colonnes > .video-legende { margin: 18px 0 8px; max-width: none; }
 @media (max-width: 900px) { .fiche--fonofone .encadre--deux-colonnes { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
+
+/* Cadre en rangées appariées : chaque point de Réalisation vis-à-vis du même point de Rétroaction */
+.fiche--fonofone .encadre--paires { row-gap: 4px; }
+.fiche--fonofone .encadre--paires > .options__col > ol { margin: 0; }
+@media (max-width: 800px) { .fiche--fonofone .encadre--paires > .paire-g { order: 1; } .fiche--fonofone .encadre--paires > .paire-d { order: 2; } }

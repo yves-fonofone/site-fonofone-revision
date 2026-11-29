@@ -75,24 +75,34 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
-<section class="encadre encadre--blanc encadre--options">
-<div class="options__col" markdown="1">
-
-#### Réalisation
-
-1. Demander à l'élève de compléter la chaîne linéaire en y ajoutant toutes les zones dans l'ordre de son choix. Écouter le parcours.
-2. Inviter l'élève à re-disposer les zones de manière non-linéaire en cherchant une disposition qui permette un parcours libre.
-
+<section class="encadre encadre--blanc encadre--options encadre--paires">
+<div class="options__col paire-g">
+<h4>Réalisation</h4>
 </div>
-<div class="options__col" markdown="1">
-
-#### Rétroaction/objectivation
-
-1. *Est-ce que le parcours à travers les zones s'est passé en douceur?* (continuité sonore sans rupture)  
-   *Si oui : quelle stratégie as-tu déployée pour que ça fonctionne?*  
-   *Si non : peux-tu expliquer pourquoi ça n'a pas bien fonctionné?* (zones mal intercalées, créant des silences dans le passage de l'une à l'autre - trajectoire mal contrôlée du passage du curseur à travers les zones - autre ...)
-2. *Explique ce qui t'a guidé dans le positionnement des zones. Est-ce que ça a été efficace? Si oui : pourquoi? Si non : qu'est-ce qui n'a pas fonctionné?*
-
+<div class="options__col paire-d">
+<h4>Rétroaction/objectivation</h4>
+</div>
+<div class="options__col paire-g">
+<ol start="1">
+<li>Demander à l’élève de compléter la chaîne linéaire en y ajoutant toutes les zones dans l’ordre de son choix. Écouter le parcours.</li>
+</ol>
+</div>
+<div class="options__col paire-d">
+<ol start="1">
+<li><em>Est-ce que le parcours à travers les zones s’est passé en douceur?</em> (continuité sonore sans rupture)<br>
+<em>Si oui : quelle stratégie as-tu déployée pour que ça fonctionne?</em><br>
+<em>Si non : peux-tu expliquer pourquoi ça n’a pas bien fonctionné?</em> (zones mal intercalées, créant des silences dans le passage de l’une à l’autre - trajectoire mal contrôlée du passage du curseur à travers les zones - autre ...)</li>
+</ol>
+</div>
+<div class="options__col paire-g">
+<ol start="2">
+<li>Inviter l’élève à re-disposer les zones de manière non-linéaire en cherchant une disposition qui permette un parcours libre.</li>
+</ol>
+</div>
+<div class="options__col paire-d">
+<ol start="2">
+<li><em>Explique ce qui t’a guidé dans le positionnement des zones. Est-ce que ça a été efficace? Si oui : pourquoi? Si non : qu’est-ce qui n’a pas fonctionné?</em></li>
+</ol>
 </div>
 </section>
 
