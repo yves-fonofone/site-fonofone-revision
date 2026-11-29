@@ -101,8 +101,6 @@ Au terme de cette activité:
 
 [Entr'Acte](https://www.bing.com/videos/riverview/relatedvideo?&q=Satie+Entr%22acte&&mid=6AB05380E68882E686EA6AB05380E68882E686EA&&FORM=VRDGAR)
 
-#### Individuelle
-
 </section>
 
 <h2 id="realisation">Propositions de réalisation</h2>
