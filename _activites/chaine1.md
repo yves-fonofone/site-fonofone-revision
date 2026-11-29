@@ -31,7 +31,6 @@ En plus d'aider l'élève à bien comprendre la manipulation des zones dans l'in
 [< Propositions de réalisation](#realisation)
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
