@@ -21,10 +21,6 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation en équipe
-- À partir du 3e cycle du primaire
-- 2 périodes
-
 Cette activité amène les élèves en travail d'équipe à composer et interpréter une phrase musicale constituée d'un enchaînement de sons de caractères contrastés, provoquant des émotions différentes.
 
 Idéalement, chaque élève disposera d'une tablette ou d'un Chromebook.
@@ -33,11 +29,13 @@ Il est fortement recommandé de réaliser en préalable l'activité  **[Caract�
 
 [< Propositions de réalisation](#realisation)
 
-Réalisation au Collège Bourget, 3e année primaire  
- Enseignant : François Gauthier
-
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+  <div class="video">
+    <iframe src="https://player.vimeo.com/video/881261171?h=35477bf3a9&amp;badge=0&amp;autopause=0" title="Caractères" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <figcaption>Réalisation au Collège Bourget, 3e année primaire<br>Enseignant : François Gauthier</figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
