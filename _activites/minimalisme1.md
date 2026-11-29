@@ -30,13 +30,15 @@ Elle permet également d’initier les élèves à différents procédés de com
 
 [< Proposition de réalisation en équipe](#realisation)
 
-Réalisations en équipe, Collège Bourget, Rigaud, Québec  
- Enseignant: François Gauthier
-
 ![ostinato-rythmique.png](../images/2025/01/ostinato-rythmique.png){: .qr}
 
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+  <div class="video">
+    <iframe src="https://player.vimeo.com/video/848889496?h=816b5359fe&amp;badge=0&amp;autopause=0" title="Ostinato rythmique" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <figcaption>Réalisations en équipe, Collège Bourget, Rigaud, Québec<br>Enseignant : François Gauthier</figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
