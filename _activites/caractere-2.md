@@ -18,6 +18,7 @@ etiquette: "Musique-en ligne"
 
 ## Description
 
+<div class="description-colonnes" markdown="1">
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
@@ -30,13 +31,14 @@ Il est fortement recommandé de réaliser en préalable l'activité  **[Caract�
 [< Propositions de réalisation](#realisation)
 
 </div>
+</section>
 <figure class="encadre__media">
   <div class="video">
     <iframe src="https://player.vimeo.com/video/881261171?h=35477bf3a9&amp;badge=0&amp;autopause=0" title="Caractères" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
   </div>
   <figcaption>Réalisation au Collège Bourget, 3e année primaire<br>Enseignant : François Gauthier</figcaption>
 </figure>
-</section>
+</div>
 
 {% include consoles.html %}
 

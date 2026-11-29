@@ -857,3 +857,8 @@ li.extrait p { margin: 0; }
 /* Sous-titre de partie (ex. doux/fort avancé, Suggestion de réalisation) */
 .fiche--fonofone .fiche-contenu h4.sous-titre-repere { margin-top: 28px; font-weight: 600; }
 .fiche--fonofone .fiche-contenu section + h4.sous-titre-repere { margin-top: 56px; } /* plus d'air entre un cadre et le sous-titre suivant */
+
+/* Description : cadre de texte à gauche, vidéo en deuxième colonne hors du cadre */
+.description-colonnes { display: grid; grid-template-columns: 3fr 2fr; gap: 32px; align-items: start; margin: 24px 0; }
+.description-colonnes > .encadre, .description-colonnes > .encadre__media { margin: 0; }
+@media (max-width: 900px) { .description-colonnes { grid-template-columns: 1fr; gap: 20px; } }
