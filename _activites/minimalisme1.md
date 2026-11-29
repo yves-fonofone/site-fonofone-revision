@@ -7,6 +7,9 @@ ordre: 13
 qr_code: /images/2023/07/minimalistes-individuel.png
 console_nom: Fonofone-réalisation individuelle
 console: https://fonofone.org/fonoweb-multi/?activity=NnwxMDk4MCQ-
+console2_nom: Fonofone-réalisation en équipe
+console2: "https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1737578594.fnmg"
+qr_code2: /images/qr/qr-minimalisme-equipe.png
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"
 realisation: "Réalisation individuelle ou en équipe"
@@ -29,8 +32,6 @@ Elle permet également d’initier les élèves à différents procédés de com
 **[< Propositions de réalisation individuelle](#realisation)**
 
 [< Proposition de réalisation en équipe](#realisation)
-
-![ostinato-rythmique.png](../images/2025/01/ostinato-rythmique.png){: .qr}
 
 </div>
 <figure class="encadre__media">
