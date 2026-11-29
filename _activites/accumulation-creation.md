@@ -6,6 +6,9 @@ ordre: 14
 qr_code: /images/2022/10/accumulation-fnfn.png
 console_nom: Fonofone
 console: https://fonofone.org/fonoweb-multi/?activity=NnwxMjQyMSQ-
+console2_nom: Fono-image
+console2: "https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1711308620.fnmg"
+qr_code2: /images/qr/qr-accumulation-creation.png
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"
 realisation: "Réalisation en équipe"
@@ -22,11 +25,9 @@ etiquette: "Musique-en ligne"
 Une suite créative à l'activité  [Accumulation](../lexique.html#accumulation) de sons courts
 
 En équipe, les élèves doivent créer une courte pièce qui exploite le procédé d'[accumulation](../lexique.html#accumulation). Ils/elles déterminent les sons et la forme.  
- On peut utiliser la console F *onofone ou la console Fono-image.*
+ On peut utiliser la console Fonofone ou la console Fono-image.
 
 [< Propositions de réalisation](#realisation)
-
-![accumulation-fnmg](../images/2022/10/accumulation-fnmg.png){: .qr}
 
 </div>
 {% include fiche-media.html %}
