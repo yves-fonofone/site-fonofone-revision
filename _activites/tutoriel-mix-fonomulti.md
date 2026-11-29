@@ -78,8 +78,8 @@ Au terme de cette activité :
 
 <h2 id="realisation">Proposition de réalisation</h2>
 
-<div class="deux-colonnes">
-<div markdown="1">
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
 <h4 class="bleu">Réalisation individuelle - pouvant être adaptée pour le TNI</h4>
 
@@ -90,7 +90,7 @@ En option
 - Demander à l'élève de choisir un traitement à appliquer au cours de l'enregistrement (par exemple débuter l'enregistrement avec deux sons, puis monter graduellement le volume du troisième son).
 
 </div>
-<div markdown="1">
+<div class="options__col" markdown="1">
 
 <h4 class="bleu">Rétroaction/objectivation</h4>
 
@@ -103,4 +103,4 @@ OPTION
 - *Quelle manipulation as-tu effectuée en temps réel? Qu'ajoute t-elle à l'intérêt de ton son?*
 
 </div>
-</div>
+</section>
