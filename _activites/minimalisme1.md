@@ -106,6 +106,7 @@ Au terme de cette activité:
 <h2 id="realisation">Propositions de réalisation</h2>
 
 #### Réalisation individuelle
+{: .noir .sous-titre-repere}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
@@ -145,6 +146,7 @@ Au terme de cette activité:
 </section>
 
 #### Réalisation en équipe
+{: .noir .sous-titre-repere}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
