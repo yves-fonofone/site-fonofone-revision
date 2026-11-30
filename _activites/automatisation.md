@@ -43,8 +43,6 @@ Les directives varieront selon la discipline, le niveau et la connaissance de Fo
 
 [< Propositions de réalisation](#realisation)
 
-#### Integration
-
 </div>
 </section>
 
