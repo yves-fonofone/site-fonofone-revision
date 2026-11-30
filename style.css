@@ -925,3 +925,4 @@ li.extrait p { margin: 0; }
 @media (max-width: 900px) { .outils-cartes--3 { grid-template-columns: 1fr; } }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
 @media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */
+@media (min-width: 901px) { .fiche-bandeau .sous-titre[style*="--st-taille"] { font-size: var(--st-taille); } } /* taille du sous-titre propre à une fiche (champ sous_titre_taille) */

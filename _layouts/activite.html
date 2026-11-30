@@ -29,7 +29,7 @@ layout: default
       {%- unless page.sans_etiquette %}
       <a class="fiche-bandeau__etiquette" href="{{ retour_url | relative_url }}">{{ page.etiquette | default: retour_titre }}</a>
       {%- endunless %}
-      <h1{% if page.titre_petit %} class="titre-petit"{% endif %}{% if page.titre_taille %} style="--titre-taille: {{ page.titre_taille }}"{% endif %}>{{ page.titre }}{% if page.sous_titre %} <span class="sous-titre">{{ page.sous_titre }}</span>{% endif %}</h1>
+      <h1{% if page.titre_petit %} class="titre-petit"{% endif %}{% if page.titre_taille %} style="--titre-taille: {{ page.titre_taille }}"{% endif %}>{{ page.titre }}{% if page.sous_titre %} <span class="sous-titre"{% if page.sous_titre_taille %} style="--st-taille: {{ page.sous_titre_taille }}"{% endif %}>{{ page.sous_titre }}</span>{% endif %}</h1>
     </header>
     {%- if page.video %}<div class="fiche-intro"><div>{% endif %}
     {%- if page.auteurs %}
