@@ -42,7 +42,7 @@ qr_code: /images/2023/05/projets-pluridisciplinaires-entre-deux.png
 <p><strong>Entre-deux</strong>, c’est un projet qui nous a permis d’explorer de façon sensorielle l’univers complètement éclaté des souvenirs.</p>
 <p>Sur le plan visuel, Karine a sélectionné des photos de voyage, d’objets et d’endroits significatifs avant d’en calquer quelques-unes sur des feuilles de papier translucide. Elle a ensuite fait dialoguer les images en les superposant, puis en retraçant, effaçant et inventant de nouveaux dessins sur les différentes couches.</p>
 <p>Sur le plan sonore, Véronique a choisi des sons qui allaient bien avec les émotions qu'elle ressentait en regardant les images, sans nécessairement que ça soit en lien avec l’élément illustré. Ainsi, une poignée de porte peut faire le bruit des vagues, et des chaussures, le chant des oiseaux.</p>
-<p class="demarche__realisations"><img src="../images/2023/05/site-entre-deux.jpg" alt="" width="1400" height="233" loading="lazy"> <strong>Réalisations interactives : les projeter au TNI et inviter les élèves à les parcourir.</strong></p>
+<p class="demarche__realisations"><strong>Réalisations interactives : les projeter au TNI et inviter les élèves à les parcourir.</strong></p>
 <div class="boutons-bleus">
 <a href="https://fonofone.artificiel.org/fonoimage/?version=1&amp;activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1683053611.fnmg" target="_blank" rel="noopener">Chez soi</a>
 <a href="https://fonofone.artificiel.org/fonoimage/?version=1&amp;activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1683053649.fnmg" target="_blank" rel="noopener">Mon premier souvenir</a>
