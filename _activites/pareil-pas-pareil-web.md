@@ -84,7 +84,8 @@ Au terme de l'activité:
 
 <h2 id="realisation">Proposition de réalisation 1</h2>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<div class="options__col" markdown="1">
 
 #### Première étape
 
@@ -92,15 +93,13 @@ Au terme de l'activité:
 - L’enseignant.e demande à l'élève de choisir et de charger dans l'onglet 2 un son qui s'associe bien, selon lui, au son modèle.
 - L’enseignant.e demande à l'élève de choisir et de charger dans l'onglet 3 un son qui s'oppose, selon lui, au son modèle.
 
-</section>
-
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+</div>
 <div class="options__col" markdown="1">
 
 #### Deuxième étape
 
-- L'élève présente et commente sa réalisation à l’ensemble de la classe en commençant par l'association. Il doit justifier ses choix.
-- On reprend, mais cette fois en présentant et en commentant les oppositions.
+- L'élève présente et commente sa réalisation à l’ensemble de la classe en commençant par **l'association**. Il doit justifier ses choix.
+- On reprend, mais cette fois en présentant et en commentant les **oppositions**.
 
 </div>
 <div class="options__col" markdown="1">
@@ -108,10 +107,10 @@ Au terme de l'activité:
 #### Rétroaction/objectivation
 
 - *Quelles sont les caractéristiques du son que tu as choisi qui te permettent de dire qu'il s'associe bien ou s'oppose au son-modèle?*
-- À l'ensemble de la classe :
-*- quelqu'un d'autre a t-il fait la même association / opposition? Si oui, pourquoi?
- - Est-ce que le son associé au son-modèle pourrait plutôt être mis dans l'onglet "opposition" ? Si oui, décrire ce qui les différencie.
- - Est-ce que le son opposé au son-modèle pourrait plutôt être mis dans l'onglet "association" ? Si oui, décrire en quoi ils se ressemblent, quelle caractéristique ils ont en commun.*
+- À l'ensemble de la classe :<br>
+*- quelqu'un d'autre a t-il fait la même association / opposition? Si oui, pourquoi?*<br>
+*- Est-ce que le son associé au son-modèle pourrait plutôt être mis dans l'onglet "opposition" ? Si oui, décrire ce qui les différencie.*<br>
+*- Est-ce que le son opposé au son-modèle pourrait plutôt être mis dans l'onglet "association" ? Si oui, décrire en quoi ils se ressemblent, quelle caractéristique ils ont en commun.*
 
 </div>
 </section>
