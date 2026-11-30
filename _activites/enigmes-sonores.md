@@ -11,6 +11,8 @@ duree: "1 période -une bonne connaissance des outils Fonofone est requise-"
 console_nom: "Fono-image"
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1698791704.fnmg
 qr_code: /images/2022/06/les-enigmes-sonores.png
+console_lien: /documents/2022/11/resolutions-enigmes-1.pdf
+console_lien_texte: "Cliquez ici pour les réponses"
 gratuite: true
 source: https://fonofone.org/activite/enigmes-sonores/
 mise_en_page: fonofone
@@ -29,8 +31,6 @@ Cette activité vise un double objectif : d'une part contribuer à la compréhen
 Il s'agit de retrouver dans les banques COSIMU le son original que l'enseignant a manipulé pour créer l'énigme.
 
 [< Propositions de réalisation](#realisation)
-
-[Cliquez ici pour les réponses](../documents/2022/11/resolutions-enigmes-1.pdf)
 
 </div>
 {% include fiche-media.html %}

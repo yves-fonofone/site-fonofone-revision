@@ -4,8 +4,9 @@
   Ou, à droite de la console : video_console (adresse du lecteur Vimeo), video_console_titre.
   Ou, pour une vidéo Vimeo lisible seulement sur fonofone.org : video_console_lien (page où la voir),
   video_console_image (image d'aperçu), video_console_titre.
+  Ou, à droite de la console : un lien (console_lien, console_lien_texte), ex. les réponses d'un jeu.
 {%- endcomment -%}
-{%- if page.console or page.console2 or page.video_console or page.video_console_lien %}
+{%- if page.console or page.console2 or page.video_console or page.video_console_lien or page.console_lien %}
 <section class="consoles">
   {%- if page.console %}
   <div class="console">
@@ -18,6 +19,9 @@
     {%- if page.qr_code2 %}<img src="{{ page.qr_code2 | relative_url }}" alt="Code QR : {{ page.console2_nom | default: 'console' }}" width="120" height="120">{% endif %}
     <a class="console__bouton" href="{{ page.console2 }}" target="_blank" rel="noopener">Ouvrir {{ page.console2_nom | default: "la console" }}</a>
   </div>
+  {%- endif %}
+  {%- if page.console_lien %}
+  <p class="consoles__lien"><a href="{{ page.console_lien | relative_url }}" target="_blank" rel="noopener">{{ page.console_lien_texte | default: page.console_lien }}</a></p>
   {%- endif %}
   {%- if page.video_console %}
   <div class="console-video"><div class="video"><iframe src="{{ page.video_console }}" title="{{ page.video_console_titre | default: page.titre }}" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div></div>

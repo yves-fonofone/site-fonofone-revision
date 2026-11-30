@@ -885,3 +885,5 @@ li.extrait p { margin: 0; }
 .console-video__lecture::after { content: ""; position: absolute; left: 26px; top: 20px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
 .console-video--lien > a:hover .console-video__lecture { background: #e63946; }
 .console-video--lien figcaption { margin-top: 8px; font-size: 14px; text-align: right; }
+/* Lien à droite de la console (ex. Les énigmes sonores : réponses) */
+.consoles__lien { margin: 0; align-self: center; justify-self: start; font-size: 18px; }
