@@ -24,7 +24,7 @@ L'automatisation de la lecture favorise également l'analyse et l'évaluation de
 
 Après visionnement de la vidéo, on pourra passer à l'activité d'intégration qui permettra à l'élève de bien assimiler le procédé.
 
-<div class="video" style="margin-bottom: 48px"><iframe src="https://player.vimeo.com/video/840197990?h=87f86fc123&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+<div class="video" style="margin-bottom: 60px"><iframe src="https://player.vimeo.com/video/840197990?h=87f86fc123&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
 
 ### ACTIVITÉ D'INTÉGRATION
 
