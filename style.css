@@ -700,8 +700,8 @@ li.extrait p { margin: 0; }
 .demarche__questions p:nth-child(2) { text-align: right; margin-right: 4%; }
 .demarche__questions p:nth-child(3) { text-align: right; margin-right: 4%; }
 .demarche__questions p:nth-child(4) { text-align: right; margin-right: 4%; margin-bottom: 12px; }
-.demarche__realisations { display: flex; align-items: center; gap: 12px; margin-top: 20px !important; font-size: 15px; }
-.demarche__realisations img { width: 140px; height: auto; }
+.demarche__realisations { display: flex; align-items: center; gap: 12px; margin-top: 70px !important; font-size: 15px; }
+.demarche__realisations img { width: 200px; height: auto; }
 .boutons-bleus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 12px; }
 .boutons-bleus a { display: block; padding: 10px 12px; border-radius: 6px; background: #2b6290; color: #fff; text-align: center; text-decoration: none; font: 500 15px/1.3 Poppins, sans-serif; transition: background .15s; }
 .boutons-bleus a:hover { background: var(--red); }
@@ -905,3 +905,4 @@ li.extrait p { margin: 0; }
 @media (max-width: 560px) { .videos-4 { grid-template-columns: 1fr; } }
 .etape-num { margin: 14px 0 4px; color: #05b7ae; font-size: 20px; }
 .fiche-bandeau[style*="site-entre-deux"] { box-shadow: inset 0 0 0 2000px rgba(70, 90, 105, .5); } /* voile gris sur l’image */
+@media (max-width: 600px) { .demarche__realisations { flex-direction: column; align-items: flex-start; } }
