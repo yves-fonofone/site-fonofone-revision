@@ -46,13 +46,14 @@ etiquette: "Musique-tablette"
 
 ## Outils
 
-[Volume](https://fonofone.org/outil/volume/)
-
-[Variateur de hauteur/vitesse](../outils.html)
-
-[Métronome (optionnel)](../outils.html)
-
-![vari-metro.png](../images/2018/04/vari-metro.jpg)
+<div class="outils-3col">
+<ul class="outils-3col__liens">
+<li><a href="https://fonofone.org/outil/volume/">Volume</a></li>
+<li><a href="../outils.html">Variateur de hauteur/vitesse</a></li>
+<li><a href="../outils.html">Métronome (optionnel)</a></li>
+</ul>
+<img src="../images/2018/04/vari-metro.jpg" alt="Variateur et métronome">
+</div>
 
 <section class="rangee" markdown="1">
 <div class="rangee__principal" markdown="1">

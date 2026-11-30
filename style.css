@@ -926,3 +926,10 @@ li.extrait p { margin: 0; }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
 @media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */
 @media (min-width: 901px) { .fiche-bandeau .sous-titre[style*="--st-taille"] { font-size: var(--st-taille); } } /* taille du sous-titre propre à une fiche (champ sous_titre_taille) */
+.outils-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; margin: 8px 0 32px; }
+.outils-3col__liens { list-style: none; margin: 18px 0 0; padding: 0 0 0 56px; }
+.fiche--fonofone .outils-3col__liens li { margin: 0 0 6px; padding-left: 0; }
+.fiche--fonofone .outils-3col__liens a { text-decoration: none; font-weight: 500; }
+.fiche--fonofone .outils-3col__liens li::before { content: none; display: none; }
+.outils-3col img { width: 100%; height: auto; }
+@media (max-width: 700px) { .outils-3col { grid-template-columns: 1fr; gap: 12px; } .outils-3col__liens { padding-left: 0; margin-top: 0; } }
