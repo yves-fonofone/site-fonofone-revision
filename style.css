@@ -898,3 +898,8 @@ li.extrait p { margin: 0; }
 .sons-liste span { font-size: 13px; white-space: nowrap; }
 .sons-liste span::before { content: counter(son) ". "; }
 .sons-liste audio { display: block; width: 100%; height: 28px; margin: 0; }
+/* Quatre vidéos côte à côte */
+.videos-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 24px 0; }
+.videos-4 .video { margin: 0; }
+@media (max-width: 900px) { .videos-4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .videos-4 { grid-template-columns: 1fr; } }

@@ -30,7 +30,10 @@ Projet réalisé par [Karine St-Arnaud](https://www.theatresouslamain.com/theatr
 </div>
 </section>
 
+<section class="encadre encadre--blanc" style="margin-top: 100px; color: #222" markdown="1">
+
 #### Notre démarche artistique
+{: style="color: #222; font-weight: 700"}
 
 Notre objectif était de créer des petites scènes de théâtre d'objets à partir de matières et corps sonores qu'on trouve autour de soi : papier, bouts de bois, emballage polystyrène, bouteilles, assiettes d'aluminium, boite à musique... objets s'animant momentanément pour vivre un petit drame éphémère.
 
@@ -38,13 +41,14 @@ Le travail s'est effectué en un aller-retour constant entre des moments improvi
 
 Voici le fruit de ce travail !
 
+</section>
+
+<div class="videos-4">
 <div class="video"><iframe src="https://player.vimeo.com/video/928122200?h=f084e44489&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-
 <div class="video"><iframe src="https://player.vimeo.com/video/928122124?h=77d34f10a4&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-
 <div class="video"><iframe src="https://player.vimeo.com/video/928122018?h=12eedff0c7&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-
 <div class="video"><iframe src="https://player.vimeo.com/video/928121962?h=a0560a9fa2&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+</div>
 
 ### À réaliser en classe
 
