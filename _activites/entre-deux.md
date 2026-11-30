@@ -23,7 +23,7 @@ qr_code: /images/2023/05/projets-pluridisciplinaires-entre-deux.png
 ---
 
 <section class="fiche-intro">
-<p class="pastille-grise">Projet réalisé par Karine Blanchette, artiste visuelle et enseignante en arts plastiques et <a href="http://noisefairy.com/" target="_blank" rel="noopener">Véronique Girard</a>, artiste sonore et médiatrice.</p>
+<p class="pastille-grise" style="font-size: 18px; margin-top: 60px">Projet réalisé par Karine Blanchette, artiste visuelle et enseignante en arts plastiques et <a href="http://noisefairy.com/" target="_blank" rel="noopener">Véronique Girard</a>, artiste sonore et médiatrice.</p>
 <figure class="fiche-video">
 <div class="video"><iframe src="https://player.vimeo.com/video/883121125?h=16e32e0406&amp;badge=0&amp;autopause=0&amp;dnt=1" title="Entre deux" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
 <figcaption>École primaire Saint-Clément-ouest, Ville Mont-Royal, Québec</figcaption>
