@@ -11,7 +11,7 @@ duree: "1/2 période"
 image: "/images/2024/04/superposition.png"
 console_nom: "Fono-image"
 console: https://fonofone.artificiel.org/fonoimage/
-qr_code: /images/2024/04/fono-image-qr2.png
+qr_code: /images/qr/qr-tutoriel4-nouveau-son.png
 video_console_lien: https://fonofone.org/activite/tutoriel4-nouveau-son/
 video_console_image: /images/videos/tutoriel-creer-son-fono-image.jpg
 video_console_titre: "Tutoriel - Créer un son avec Fono-image"
