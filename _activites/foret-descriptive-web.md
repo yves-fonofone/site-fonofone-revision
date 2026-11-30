@@ -97,7 +97,8 @@ Au terme de cette activité :
 <section class="rangee" markdown="1">
 <div class="rangee__principal" markdown="1">
 
-#### →Expérience acoustique
+#### Expérience acoustique
+{: style="color: #222"}
 
 L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une forêt.<br>
 \- Est-ce qu’on entend les mêmes sons le jour et la nuit ?<br>
@@ -154,7 +155,8 @@ Par exemple:* un début d'ambiance générale puis "dispute" entre deux oiseaux.
 - Qualité du parcours : originalité de la forme, développements, éléments surprise...?
 - Qualité de la coordination entre les membres de l'équipe : fluidité dans le passage d'un membre de l'équipe à l'autre ?
 
-#### →Un exemple de réalisation individuelle
+#### Un exemple de réalisation individuelle
+{: style="color: #222"}
 
 *La zone jaune du haut permet d'installer un fond sonore.Le parcours s'ouvre et se ferme de la même manière, conférant ainsi une unité formelle à l'ensemble. Il y a cependant une petite surprise : le grondement du tonnerre comme une sorte de coda.Cacher les zones : c'est un peu comme apprendre une partition par coeur : d'une part, c'est plus joli et d'autre part ça oblige l'élève à bien mémoriser où sont les sons qu'il a placés sur l'image.*
 
