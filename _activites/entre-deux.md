@@ -14,6 +14,7 @@ mise_en_page: fonofone
 bandeau: /images/bandeaux/site-entre-deux.jpg
 etiquette: "Arts plastiques"
 sans_chapeau: true
+titre_bas: true
 # Lien de retour en bas de page
 retour: /projets-arts-plastiques.html
 retour_titre: Projets de création - Arts plastiques

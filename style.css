@@ -904,3 +904,4 @@ li.extrait p { margin: 0; }
 @media (max-width: 900px) { .videos-4 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .videos-4 { grid-template-columns: 1fr; } }
 .etape-num { margin: 14px 0 4px; color: #05b7ae; font-size: 20px; }
+.fiche-bandeau[style*="site-entre-deux"] { box-shadow: inset 0 0 0 2000px rgba(70, 90, 105, .5); } /* voile gris sur l’image */
