@@ -92,7 +92,7 @@ Le jeu consiste à trouver les sons originaux et à identifier la nature des tra
 - L'élève place une première énigme dans le Fonofone 1. Il l'écoute attentivement puis cherche le son original (non transformé) dans les banques de sons.
 - Une fois l'original identifié, l'élève le charge dans le Fonofone 2 puis, à l'aide des bons outils, il tente de reproduire la transformation.
 
-Variante
+**Variante**
 
 - L'élève "défait" les transformations du son-énigme pour le ramener à l'état original.
 
@@ -103,12 +103,12 @@ Variante
 
 #### Les élèves créent leur propre énigme
 
-1ère option : réalisation individuelle
+**1ère option : réalisation individuelle**
 
 - Chaque élève choisit un son et le transforme (l'enseignant.e impose le nombre d'outils à utiliser pour éviter les transformations trop radicales).
 - L'enseignant désigne un.e élève qui fait entendre son son transformé et demande qui a trouvé l'original. (Si quelqu'un a la bonne réponse, il/elle peut être invité.e à venir reconstituer la transformation au TBI).
 
-2è option : réalisation en équipes de deux
+**2è option : réalisation en équipes de deux**
 
 - Chaque membre de l'équipe choisit un son et le transforme (l'enseignant.e impose le nombre d'outils à utiliser pour éviter les transformations trop radicales).
 - Les deux membres de l'équipe partagent leur énigme; c'est à qui trouvera le premier le son original de l'autre.
