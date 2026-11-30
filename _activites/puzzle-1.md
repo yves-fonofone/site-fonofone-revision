@@ -22,7 +22,7 @@ La banque contient une série d'extraits découpés en trois segments.
 
 Le but de l'activité est de reconstituer l'extrait complet en trouvant et réunissant dans le bon ordre les trois segments.
 
-#### Aller à la < Réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}

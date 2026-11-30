@@ -20,7 +20,7 @@ etiquette: "Musique-tablette"
 
 > La banque "Puzzle 2" propose trois collages constitués d'extraits provenant d'oeuvres différentes. Dans chaque collage, il y a trois segments provenant d'une même œuvre qu'il s'agit d'abord de repérer, puis d'assembler pour pouvoir les enchaîner.
 
-#### Aller à la < Réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}
