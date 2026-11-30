@@ -52,40 +52,40 @@ Les directives varieront selon la discipline, le niveau et la connaissance de Fo
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
 #### Réalisation
 
 Option 1.
+{: style="margin-bottom: 4px"}
 
-Utilisation de la console Fono-image programmée : la tâche de l'élève consistera uniquement à créer un parcours.
+Utilisation de la console **Fono-image** programmée : la tâche de l'élève consistera uniquement à créer un parcours.
+{: style="margin-left: 40px"}
 
 Option 2.
+{: style="margin-bottom: 4px"}
 
 L'élève devra créer une disposition originale des zones.
+{: style="margin-left: 40px"}
 
 Option 3.
+{: style="margin-bottom: 4px"}
 
 L'élève devra trouver de nouveaux sons, déterminer et automatiser le parcours.
+{: style="margin-left: 40px"}
 
 Ou toute autre variante selon votre imagination et l'habileté que vous souhaitez renforcer chez vos élèves.
-
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Art dramatique et danse
 
 Développer une activité où les élèves, en équipes, inventeront une saynète provoquée par le parcours sonore qu'ils/elles auront créé (bouclé ou non).
-
-</section>
-
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
-<div class="options__col" markdown="1">
+{: style="margin-left: 40px"}
 
 #### Arts plastiques
 
 Développer une activité où les élèves auront à créer un parcours sonore en boucle, interprétatif de leurs dessins (ou d'une image fournie).
+{: style="margin-left: 40px"}
 
 </div>
 <div class="options__col" markdown="1">
@@ -102,4 +102,3 @@ En fonction de l'option choisie:
 
 </div>
 </section>
-
