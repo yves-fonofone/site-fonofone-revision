@@ -43,7 +43,7 @@ sans_chapeau: true
 </section>
 
 <section class="projet-entete">
-<h3>PROJET BEAUTÉS CRUES <span>- à réaliser avec vos groupes</span></h3>
+<h3>PROJET BEAUTÉS CRUES <span>- fiche pédagogique à venir</span></h3>
 <div class="projet-entete__pastilles">
 <span class="pastille pastille--magenta">En équipes - 1 ordinateur par équipe</span>
 <span class="pastille pastille--jaune">À partir du 3e cycle du primaire</span>
