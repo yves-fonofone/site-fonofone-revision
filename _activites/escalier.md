@@ -152,6 +152,9 @@ Produire collectivement un crescendo clairement perceptible. On doit utiliser l
 </div>
 </section>
 
+#### Quelques exemples de sons appropriés
+{: style="color: #222; margin-top: 60px"}
+
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">escalier (fragment)-stairs</span> <span class="playlist__duree">0:01</span>
     <audio controls preload="none" src="../audio/activites/escalier/escalier-fragment-stairs.mp3"></audio></li>
@@ -166,6 +169,3 @@ Produire collectivement un crescendo clairement perceptible. On doit utiliser l
   <li><span class="playlist__titre">élastique-jam (fragment)</span> <span class="playlist__duree">0:01</span>
     <audio controls preload="none" src="../audio/activites/escalier/elastique-jam-fragment.mp3"></audio></li>
 </ol>
-
-#### Quelques exemples de sons appropriés
-
