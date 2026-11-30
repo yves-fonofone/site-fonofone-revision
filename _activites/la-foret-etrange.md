@@ -32,7 +32,7 @@ etiquette: "Musique-tablette"
 
 ## Outils
 
-- [mélangeur (et tout au outil au choix de l'élève)](../outils.html)
+- [mélangeur (et tout autre outil au choix de l'élève)](../outils.html)
 
 ## Déroulement
 

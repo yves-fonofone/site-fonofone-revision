@@ -34,7 +34,6 @@ L'intérêt de l'activité est d'amener l'élève à décrire précisément le c
 [< Propositions de réalisation](#realisation)
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
