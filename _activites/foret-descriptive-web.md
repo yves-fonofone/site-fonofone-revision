@@ -124,7 +124,8 @@ L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une
 </aside>
 </section>
 
-#### →Réalisation au Fono-image (Voir l'exemple plus bas)
+#### Réalisation au Fono-image (Voir l'exemple plus bas)
+{: style="color: #222"}
 
 *Objectif : réaliser un parcours fluide, où les sons se fusionnent bien.*
 
