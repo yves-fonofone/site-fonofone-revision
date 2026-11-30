@@ -889,3 +889,11 @@ li.extrait p { margin: 0; }
 .consoles__lien { margin: 0; align-self: center; justify-self: start; font-size: 18px; }
 /* Titre descendu au bas du bandeau, sans toucher à l'image (champ titre_bas) */
 .fiche-bandeau--bas { align-items: flex-end; padding-bottom: 14px; }
+/* Liste de sons à écouter dans un encadré à droite (ex. Promenade en forêt) */
+.sons-liste { background: #eaf2f8; }
+.sons-liste ol { margin: 0; padding: 0; list-style: none; counter-reset: son; }
+.sons-liste li { counter-increment: son; padding: 6px 0; border-bottom: 1px solid #d3dde6; }
+.sons-liste li:last-child { border-bottom: 0; }
+.sons-liste li::before { content: counter(son) ". "; font-size: 14px; }
+.sons-liste span { font-size: 14px; }
+.sons-liste audio { display: block; width: 100%; height: 32px; margin-top: 4px; }

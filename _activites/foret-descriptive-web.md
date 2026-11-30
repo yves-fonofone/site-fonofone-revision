@@ -94,27 +94,39 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestions de réalisation</h2>
 
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
+
 #### →Expérience acoustique
 
-L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une forêt.
- - Est-ce qu’on entend les mêmes sons le jour et la nuit ?
- - Est-ce qu’il y a beaucoup de sons ?
- - Est-ce qu'il y a des sons étranges ?
+L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une forêt.<br>
+\- Est-ce qu’on entend les mêmes sons le jour et la nuit ?<br>
+\- Est-ce qu’il y a beaucoup de sons ?<br>
+\- Est-ce qu'il y a des sons étranges ?
 
 #### Amener à classer en catégories les sons qu'on a identifiés
 
 - Sons mélodiques aigus (chants d'oiseaux)
-- Sons bruiteux : craquement de branches ou de feuilles sous les pieds,
-bruissement de feuilles animées par le vent, bruits d'eau (ruisseau, cascade...)
-
+- Sons bruiteux : craquement de branches ou de feuilles sous les pieds, bruissement de feuilles animées par le vent, bruits d'eau (ruisseau, cascade...)
 - Sons d'animaux terrestres (crapauds et grenouilles, loups, coyotes...)
 - Sons non naturels : passage d'un avion, scie à chaîne, circulation automobile au loin... [ouverture à une réflexion sur la pollution sonore]
 
-<audio controls></audio>
+</div>
+<aside class="encadre encadre--blanc sons-liste">
+<ol>
+<li><span>bruant</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/bruant.wav"></audio></li>
+<li><span>oiseau-nuit</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/oiseau-nuit.wav"></audio></li>
+<li><span>craquements</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/craquements.wav"></audio></li>
+<li><span>pas-feuilles</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/pas-feuilles.wav"></audio></li>
+<li><span>avion-loin</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/avion-loin.wav"></audio></li>
+<li><span>loup</span><audio controls preload="none" src="../audio/activites/foret-descriptive-web/loup.mp3"></audio></li>
+</ol>
+</aside>
+</section>
 
 #### →Réalisation au Fono-image (Voir l'exemple plus bas)
 
-*Objectif : réaliser un parcours fluide, où les sons se fusionnent bien. *
+*Objectif : réaliser un parcours fluide, où les sons se fusionnent bien.*
 
 #### Consignes
 
