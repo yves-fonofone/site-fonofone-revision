@@ -887,3 +887,5 @@ li.extrait p { margin: 0; }
 .console-video--lien figcaption { margin-top: 8px; font-size: 14px; text-align: right; }
 /* Lien à droite de la console (ex. Les énigmes sonores : réponses) */
 .consoles__lien { margin: 0; align-self: center; justify-self: start; font-size: 18px; }
+/* Titre descendu au bas du bandeau, sans toucher à l'image (champ titre_bas) */
+.fiche-bandeau--bas { align-items: flex-end; padding-bottom: 14px; }
