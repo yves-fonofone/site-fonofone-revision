@@ -29,7 +29,7 @@ Suite à la réalisation de l'activité [Promenade en forêt](foret-descriptive-
 
 On peut appliquer cette démarche à d'autres environnements, par exemple une image de centre-ville, réaliste et transformée.
 
-#### Aller à : Suggestion de réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
 </section>
