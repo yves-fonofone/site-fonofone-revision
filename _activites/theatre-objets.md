@@ -51,6 +51,7 @@ Voici le fruit de ce travail !
 </div>
 
 ### À réaliser en classe
+{: style="margin-top: 100px"}
 
 ## Description
 
@@ -68,7 +69,6 @@ Suite interdisciplinaire : en cours de français, demander à l'élève d'écrir
 [< Propositions de réalisation](#realisation)
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
