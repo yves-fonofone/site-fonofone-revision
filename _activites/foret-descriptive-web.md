@@ -96,6 +96,7 @@ Au terme de cette activité :
 
 <section class="rangee" markdown="1">
 <div class="rangee__principal" markdown="1">
+<div class="encadre encadre--blanc" markdown="1">
 
 #### Expérience acoustique
 {: style="color: #222"}
@@ -112,6 +113,7 @@ L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une
 - Sons d'animaux terrestres (crapauds et grenouilles, loups, coyotes...)
 - Sons non naturels : passage d'un avion, scie à chaîne, circulation automobile au loin... [ouverture à une réflexion sur la pollution sonore]
 
+</div>
 </div>
 <aside class="encadre encadre--blanc sons-liste">
 <ol>
