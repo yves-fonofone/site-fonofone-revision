@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Explosions
 sous_titre: verticalité (improvisation dirigée)
 discipline: musique-tablette

@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: chorale
 sous_titre: trame harmonique
 discipline: musique-tablette

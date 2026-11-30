@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: forme ternaire
 sous_titre: "(A - B - A')"
 discipline: musique-tablette

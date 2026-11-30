@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: "son caché"
 discipline: musique-tablette
 section: initiation

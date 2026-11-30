@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Vague-1 son
 sous_titre: crescendo/decrescendo
 discipline: musique-tablette

@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Échelle des nuances
 discipline: musique-tablette
 categorie: Langage musical

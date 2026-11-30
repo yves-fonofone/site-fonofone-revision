@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: désordonné/organisé
 sous_titre: "-glissando"
 discipline: musique-tablette

@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Vague-sons variés
 sous_titre: crescendo-decrescendo
 discipline: musique-tablette

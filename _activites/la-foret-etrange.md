@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: "promenade en forêt"
 discipline: musique-tablette
 section: projets

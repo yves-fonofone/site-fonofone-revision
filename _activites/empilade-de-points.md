@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: accumulation-points
 discipline: musique-tablette
 categorie: Procédés de composition

@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Glissando
 titre_petit: true
 sous_titre: "(unisson - micro-intervalles - consonance/dissonance)"

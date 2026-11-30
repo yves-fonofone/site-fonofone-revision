@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: proche-loin
 titre_petit: true
 discipline: musique-tablette

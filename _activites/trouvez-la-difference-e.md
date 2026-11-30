@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: "trouvez la différence-élèves"
 discipline: musique-tablette
 section: initiation

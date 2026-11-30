@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: "intrus"
 discipline: musique-tablette
 section: initiation

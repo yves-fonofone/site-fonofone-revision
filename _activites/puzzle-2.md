@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: Puzzle 2
 sous_titre: Reconstituer une phrase musicale
 discipline: musique-tablette
