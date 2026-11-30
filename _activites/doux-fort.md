@@ -28,7 +28,9 @@ L'élève se familiarisera avec l'usage de l'outil "mélangeur".
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<div class="video video--portrait"><iframe src="https://player.vimeo.com/video/291592025?h=23bf360578&amp;badge=0&amp;autopause=0&amp;dnt=1" title="doux-fort" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+</figure>
 </section>
 
 {% include consoles.html %}
