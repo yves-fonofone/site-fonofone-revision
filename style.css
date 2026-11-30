@@ -903,3 +903,4 @@ li.extrait p { margin: 0; }
 .videos-4 .video { margin: 0; }
 @media (max-width: 900px) { .videos-4 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .videos-4 { grid-template-columns: 1fr; } }
+.etape-num { margin: 14px 0 4px; color: #05b7ae; font-size: 20px; }

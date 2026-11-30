@@ -147,32 +147,29 @@ Consignes de sonorisation :
 
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options" markdown="1">
+<div class="options__col" markdown="1">
 
 #### Réalisation
 
-1. - Déterminer les rôles de chacun :
- - manipulation de la marionnette et des objets
- - sonorisation et performance en direct au Fono-image.
+<p class="etape-num">1.</p>
+
+- Déterminer les rôles de chacun :<br>- manipulation de la marionnette et des objets<br>- sonorisation et performance en direct au Fono-image.
 - Explorer différentes matières trouvées dans le local, en imaginant comment les animer.
 - Créer le personnage
 - Créer le scénario : imaginer un dispositif scénographique simple avec des ouvertures, des cachettes, des obstacles, des glissades, des amas, etc.
 - Trouver (ou fabriquer) les sons en s’entendant sur leur interaction avec l’action dramatique et organiser leur disposition sur le « Fono-image ».
 
-</section>
-
-### 2.
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<p class="etape-num">2.</p>
 
 - Répéter la saynète (gestes et sons) et ajuster si nécessaire.
 
-3. - Chaque équipe présente sa saynète devant la classe.
-*(Il est chaudement recommandé de filmer la performance -on peut tout simplement utiliser son téléphone).*
+<p class="etape-num">3.</p>
 
-</section>
+- Chaque équipe présente sa saynète devant la classe.<br>*(Il est chaudement recommandé de filmer la performance -on peut tout simplement utiliser son téléphone).*
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+</div>
+<div class="options__col" markdown="1">
 
 #### Suggestions de rétroaction/objectivation
 
@@ -181,13 +178,11 @@ Consignes de sonorisation :
 - Relation entre les sons et les actions : *quelle a été ta stratégie? Dans quelle mesure est-ce réussi? Qu'est-ce qui pourrait être amélioré?*
 - À l'ensemble du groupe : *quelle est votre lecture de cette saynète?*
 
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Piste d'évaluation
+{: style="margin-top: 48px"}
 
 - Efficacité de l’utilisation des connaissances liées aux éléments techniques et aux modes de théâtralisation.
 
+</div>
 </section>
 
