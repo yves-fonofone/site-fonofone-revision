@@ -7,7 +7,7 @@ categorie: "Solfège du sonore"
 ordre: 2
 realisation: "Réalisation individuelle ou au TNI"
 niveau: "À partir du 3e cycle du primaire"
-duree: "1 période Requis : bonne connaissance des outils Fonofone"
+duree: "1 période -une bonne connaissance des outils Fonofone est requise-"
 console_nom: "Fono-image"
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1698791704.fnmg
 qr_code: /images/2022/06/les-enigmes-sonores.png
