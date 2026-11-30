@@ -33,7 +33,7 @@ sans_chapeau: true
 <section class="realisations">
 <p class="realisations__titre">Réalisations interactives : ouvrir au TNI et inviter les élèves à les parcourir.</p>
 <div class="realisations__vignettes">
-<a href="https://fonofone.org/fonoweb-image/?activity=MTR8MTAyMTMk" target="_blank" rel="noopener"><img src="../images/2024/03/cellule-beautes-300x177.png" alt="Cellule" width="300" height="177" loading="lazy"></a>
+<a href="https://fonofone.artificiel.org/fonoimage/?version=1&amp;activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1689019684.fnmg" target="_blank" rel="noopener"><img src="../images/2024/03/cellule-beautes-300x177.png" alt="Cellule" width="300" height="177" loading="lazy"></a>
 <a href="https://fonofone.org/fonoweb-image/?activity=MTR8MTAyMTIk" target="_blank" rel="noopener"><img src="../images/2024/03/gouttes-beau-300x185.png" alt="Gouttes" width="300" height="185" loading="lazy"></a>
 <a href="https://fonofone.org/fonoweb-image/?activity=MTR8MTAyMTAk" target="_blank" rel="noopener"><img src="../images/2024/03/capture-beautes-300x182.png" alt="Capture" width="300" height="182" loading="lazy"></a>
 <a href="https://fonofone.org/fonoweb-image/?activity=MTR8MTAyMTUk" target="_blank" rel="noopener"><img src="../images/2024/03/glaciation-beautes-300x185.png" alt="Glaciation" width="300" height="185" loading="lazy"></a>
