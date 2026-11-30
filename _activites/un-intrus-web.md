@@ -111,15 +111,11 @@ Au terme de l'activité:
 - Précision de la sélection
 - Manipulation adéquate de l'outil de sélection et, en option, du métronome.
 
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Évaluation de l'option création
 
 - La réalisation technique a t-elle été bien comprise et bien réalisée?
 - L'inclusion de "l'intrus" est-elle réussie ? (son bref, se démarquant du son continu).
 
+</div>
 </section>
 
