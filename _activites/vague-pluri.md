@@ -24,7 +24,7 @@ Cette activité est une version polyphonique de l'activité [Vague-1 son]. Elle 
 
 Elle permettra également à l'élève d'affiner sa perception du timbre en l'amenant à trouver des sons susceptibles de bien se mélanger.
 
-Aller à : < **Suggestion de réalisation**
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Exemple de réalisation</a></h4>
 
 Camp Père-Lindsay, Val-St-Côme, Québec
 
@@ -88,6 +88,7 @@ variateur hauteur/vitesse (optionnel)
 métronome (optionnel)
 
 ## Exemple de réalisation
+{: #realisation}
 
 ![vague-hetero](../images/2018/04/vague-hetero.png)
 

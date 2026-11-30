@@ -25,7 +25,7 @@ S'inscrit dans la suite de l'activité <[doux/fort.](doux-fort.html)
 
 Elle peut être réalisée individuellement ou en petites équipes.
 
-Aller à : <Propositions de réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestions de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}

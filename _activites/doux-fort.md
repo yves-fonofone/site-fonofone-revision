@@ -25,7 +25,7 @@ L'élève développera son acuité auditive par la recherche de sons adéquats �
 
 L'élève se familiarisera avec l'usage de l'outil "mélangeur".
 
-Aller à : <Suggestions de réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}

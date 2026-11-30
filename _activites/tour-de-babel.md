@@ -27,7 +27,7 @@ Le geste collectif de glissé vers les aigus puis vers les graves vient organise
 
 Après avoir expliqué aux élèves le mythe de la Tour de Babel et et le sens figuré de l'expression,  l'enseignant.e pourra les amener à trouver des exemples d'environnements sonores perçus comme chaotiques, désordonnés, et au contraire des environnements qui induisent un sentiment d'ordre, de paix, d'harmonie.
 
-Aller à : < suggestion de réalisation
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}

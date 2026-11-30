@@ -24,7 +24,7 @@ Voici une activité très simple à réaliser qui permettra à l'élève de s'in
 
 L'élève découvrira également la notion de [spatialisation](../lexique.html#spatialisation) (le son se déplace dans l'espace).
 
-Aller à : < **suggestion de réalisation**
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}

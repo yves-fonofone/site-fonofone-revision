@@ -22,7 +22,7 @@ Cette activité vise à développer la perception des nuances, du plus doux au p
 
 Après avoir choisi un son percussif et court, l'élève construira, à l'aide de l'outil [**arpégiateur**](../outils.html), une échelle de huit nuances en cherchant à créer une progression la plus régulière possible
 
-Aller à : **Propositions de réalisation**
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}
