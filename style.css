@@ -933,3 +933,7 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .outils-3col__liens li::before { content: none; display: none; }
 .outils-3col img { width: 100%; height: auto; }
 @media (max-width: 700px) { .outils-3col { grid-template-columns: 1fr; gap: 12px; } .outils-3col__liens { padding-left: 0; margin-top: 0; } }
+.exemples-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; margin: 8px 0 32px; }
+.exemples-3col p { margin: 0 0 10px; }
+.exemples-3col img { display: block; width: 100%; max-width: 300px; height: auto; }
+@media (max-width: 700px) { .exemples-3col { grid-template-columns: 1fr; gap: 20px; } }

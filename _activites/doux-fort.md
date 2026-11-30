@@ -132,15 +132,27 @@ Au terme de l'activité:
 
 #### Quelques exemples de réalisation
 
-**Contraste, rupture et effet de [masque](../lexique.html#masque)**
+<div class="exemples-3col" markdown="1">
+<div markdown="1">
+
+**Contraste, rupture et effet de [masque](../lexique.html#masque)**
+
+![](../images/2022/03/dx-fort-3-300x146.png)
+
+</div>
+<div markdown="1">
 
 **Entrée et sortie brusque des sons forts (contraste et rupture)**
 
+![](../images/2022/03/dx-fort-2-300x110.png)
+
+</div>
+<div markdown="1">
+
 **Dévoilement de la texture douce par decrescendo des sons forts**
 
-**![](../images/2022/03/dx-fort-3-300x146.png)**
-
-**![](../images/2022/03/dx-fort-2-300x110.png)**
-
 ![](../images/2022/03/dx-fort-2-2-300x117.png)
+
+</div>
+</div>
 
