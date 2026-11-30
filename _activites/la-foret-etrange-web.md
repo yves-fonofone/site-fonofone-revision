@@ -1,4 +1,5 @@
 ---
+titre_bas: true
 titre: "Forêt mystérieuse"
 sous_titre: "créer un univers sonore suggestif, imaginaire"
 discipline: musique-web
@@ -31,7 +32,6 @@ On peut appliquer cette démarche à d'autres environnements, par exemple une im
 #### Aller à : Suggestion de réalisation
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
