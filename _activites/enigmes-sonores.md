@@ -74,8 +74,6 @@ Au terme de l'activité,
 - Qualité du son
 - Procédés de composition
 
-#### Réalisation
-
 </aside>
 </section>
 
