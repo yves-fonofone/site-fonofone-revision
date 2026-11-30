@@ -119,11 +119,21 @@ Au terme de l'activité:
 
 (Nécessite une très bonne connaissance des outils Fonofone)
 
-#### Réalisation
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
-#### Rétroaction/objectivation
+#### Réalisation
 
 - L'enseignant propose deux sons très différents et demande à l'élève de trouver le moyen de les associer à l'aide de manipulations. Il peut proposer des outils ou laisser le choix à l'élève.
 - À l'inverse, l'enseignant propose deux sons qui s'associent facilement et demande à l'élève de trouver le moyen de les opposer à l'aide de manipulations.
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
 - *Explique en quoi les deux sons que tu as travaillés se ressemblent / s'opposent.*
 - *Explique quelles manipulations tu as appliquées aux sons pour qu'ils se ressemblent / s'opposent.*
+
+</div>
+</section>
