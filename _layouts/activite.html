@@ -32,7 +32,7 @@ layout: default
     {%- if page.video %}<div class="fiche-intro"><div>{% endif %}
     {%- if page.auteurs %}
     {%- assign initiale = page.auteurs | slice: 0 -%}
-    <p class="fiche-auteurs">Proposition {% if "AEIOUYÉÈÊÀÂÎÔ" contains initiale %}d’{% else %}de {% endif %}{{ page.auteurs }}</p>
+    <p class="fiche-auteurs{% if page.auteurs_droite %} fiche-auteurs--droite{% endif %}">Proposition {% if "AEIOUYÉÈÊÀÂÎÔ" contains initiale %}d’{% else %}de {% endif %}{{ page.auteurs }}</p>
     {%- endif %}
     {%- unless page.sans_chapeau %}
     <ul class="fiche-chapeau">

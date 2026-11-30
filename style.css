@@ -598,6 +598,7 @@ li.extrait p { margin: 0; }
 .fiche-auteurs { margin: 24px 0 0; font-size: 14px; color: #444; }
 .fiche-auteurs + .fiche-chapeau { margin-top: 12px; }
 .fiche-intro .fiche-auteurs { margin-top: 0; }
+.fiche-auteurs--droite { text-align: right; font-style: italic; margin-top: 14px; } /* ex. Les énigmes sonores : sous le bandeau, à droite */
 /* Repères culturels avec photos (ex. le Beau et le Sublime) */
 .reperes-photos { gap: 48px; }
 .reperes-photos h2 { margin-top: 0; }

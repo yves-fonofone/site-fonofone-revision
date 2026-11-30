@@ -14,10 +14,10 @@ qr_code: /images/2022/06/les-enigmes-sonores.png
 gratuite: true
 source: https://fonofone.org/activite/enigmes-sonores/
 mise_en_page: fonofone
+auteurs: "François Gauthier, enseignant au primaire et secondaire"
+auteurs_droite: true
 etiquette: "Pour débuter..."
 ---
-
-*Proposition de François Gauthier, enseignant au primaire et secondaire*
 
 ## Description
 
