@@ -135,13 +135,22 @@ Produire collectivement un crescendo clairement perceptible. On doit utiliser l
 </div>
 </section>
 
+<section class="encadre encadre--blanc encadre--options" markdown="1">
+<div class="options__col" markdown="1">
+
 #### Une variante intéressante :
 
 - l'enseignant divise son groupe en deux. L'un des deux sous-groupes inverse la direction de l'arpégiateur.
 - Départ simultané de tous.
 
+</div>
+<div class="options__col" markdown="1">
+
 - *Est-ce qu'on était bien synchrone?*
 - *Est-ce que le passage d'un groupe à l'autre (effet de fondu-enchaîné) s'est bien réalisé : a t-on senti le mouvement spatial d'un sous-groupe à l'autre?*
+
+</div>
+</section>
 
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">escalier (fragment)-stairs</span> <span class="playlist__duree">0:01</span>
