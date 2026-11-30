@@ -130,22 +130,30 @@ L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une
 
 *Objectif : réaliser un parcours fluide, où les sons se fusionnent bien.*
 
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<div class="options__col" markdown="1">
+
 #### Consignes
-
-#### Réalisation
-
-#### Rétroaction/objectivation
 
 - L'enseignant.e divise le groupe en équipes de 3 ou 4 élèves, idéalement chacun disposant d'un ordinateur (iPad, Chromebook ou autre).
 - On peut imposer des règles, par exemple la durée du parcours, un son obligé...
 - Déterminer le temps de conception et de mise en place (minimum 30 minutes) dont disposeront les équipes.
-- Dans chaque équipe, les élèves construisent le paysage sonore en créant les zones et en se répartissant les sons.
-Certains sons (par exemple le cri perçant d'un oiseau) peuvent être doublés pour créer un dialogue et un jeu de perspective.
-- On élabore sa "partition" : imaginer un déroulement, un "scénario", comme si on se promenait en forêt.
-Par exemple:* un début d'ambiance générale puis "dispute" entre deux oiseaux... changement de plan (on va vers le ruisseau...intervient un dialogue de crapauds... pic-bois soudain en premier plan... un avion passe ... un orage éclate...retour à l'ambiance générale du début.*
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Réalisation
+
+- <span style="color: #222">Dans chaque équipe, les élèves construisent le paysage sonore en créant les zones et en se répartissant les sons.</span><br>Certains sons (par exemple le cri perçant d'un oiseau) peuvent être doublés pour créer un dialogue et un jeu de perspective.
+- <span style="color: #222">On élabore sa "partition" : imaginer un déroulement, un "scénario", comme si on se promenait en forêt.</span><br><span style="color: #f26b21">Par exemple: *un début d'ambiance générale puis "dispute" entre deux oiseaux... changement de plan (on va vers le ruisseau...intervient un dialogue de crapauds... pic-bois soudain en premier plan... un avion passe ... un orage éclate...retour à l'ambiance générale du début.*</span>
 - Chaque équipe présente et commente sa réalisation.
-- *Êtes-vous satisfaits de votre prestation? Qu'est-ce qui pourrait être amélioré?
-*(choix des sons, organisation des zones, parcours, coordination entre les membres de l'équipe...)
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
+- *Êtes-vous satisfaits de votre prestation? Qu'est-ce qui pourrait être amélioré?*<br>(choix des sons, organisation des zones, parcours, coordination entre les membres de l'équipe...)
 - Provoquer les commentaires des autres élèves.
 
 #### Pistes d'évaluation
@@ -154,6 +162,9 @@ Par exemple:* un début d'ambiance générale puis "dispute" entre deux oiseaux.
 - Choix des sons : pertinents? originaux?
 - Qualité du parcours : originalité de la forme, développements, éléments surprise...?
 - Qualité de la coordination entre les membres de l'équipe : fluidité dans le passage d'un membre de l'équipe à l'autre ?
+
+</div>
+</section>
 
 #### Un exemple de réalisation individuelle
 {: style="color: #222"}
