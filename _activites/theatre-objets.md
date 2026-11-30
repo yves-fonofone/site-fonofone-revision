@@ -19,9 +19,16 @@ console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://y
 qr_code: /images/2024/06/objets-animes.png
 ---
 
+<section class="rangee--egale">
+<div class="encadre encadre--blanc" markdown="1">
+
 Projet réalisé par [Karine St-Arnaud](https://www.theatresouslamain.com/theatresouslamain.com/Accueil.html), comédienne et marionnettiste, et [Yves Daoust](https://electrocd.com/fr/artiste/daoust_yv/yves-daoust), compositeur.
 
+</div>
+<div>
 <div class="video"><iframe src="https://player.vimeo.com/video/928122966?h=27d135d1dd&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+</div>
+</section>
 
 #### Notre démarche artistique
 
