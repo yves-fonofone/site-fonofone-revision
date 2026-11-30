@@ -124,8 +124,8 @@ Au terme de l'activité:
 
 #### Réalisation
 
-- L'enseignant propose deux sons très différents et demande à l'élève de trouver le moyen de les associer à l'aide de manipulations. Il peut proposer des outils ou laisser le choix à l'élève.
-- À l'inverse, l'enseignant propose deux sons qui s'associent facilement et demande à l'élève de trouver le moyen de les opposer à l'aide de manipulations.
+- L'enseignant propose deux sons très différents et demande à l'élève de trouver le moyen de les associer **à l'aide de manipulations**. Il peut proposer des outils ou laisser le choix à l'élève.
+- À l'inverse, l'enseignant propose deux sons qui s'associent facilement et demande à l'élève de trouver le moyen de les opposer **à l'aide de manipulations**.
 
 </div>
 <div class="options__col" markdown="1">
