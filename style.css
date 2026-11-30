@@ -926,7 +926,3 @@ li.extrait p { margin: 0; }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
 @media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */
 @media (min-width: 901px) { .fiche-bandeau .sous-titre[style*="--st-taille"] { font-size: var(--st-taille); } } /* taille du sous-titre propre à une fiche (champ sous_titre_taille) */
-.outils-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 32px; margin: 0 0 32px; }
-.outils-3col p { margin: 0; text-align: center; }
-.outils-3col__image { grid-column: 2; width: 100%; height: auto; margin-top: 8px; }
-@media (max-width: 600px) { .outils-3col { grid-template-columns: 1fr; } .outils-3col p { text-align: left; } .outils-3col__image { grid-column: 1; } }
