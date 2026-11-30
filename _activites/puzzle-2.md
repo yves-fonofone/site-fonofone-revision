@@ -73,45 +73,38 @@ Au terme de cette activité :
 
 #### Outils
 
-![](../images/divers/outil-volume.png)
-
-volume
-
-![](../images/divers/outil-fragmenteur.png)
-
-outil de sélection
-
-![](../images/divers/outil-mixeur.png)
-
-mélangeur
+<div class="outils-cartes outils-cartes--3">
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+</div>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Réalisation
 
+<div class="realisation-solutions" markdown="1">
+<div markdown="1">
+
 - L'enseignant.e demande à l'élève d'installer l'un des 3 collages **dans les 3 onglets**.
 - L'élève doit d'abord chercher à identifier les 3 segments d'une même œuvre, disséminés dans le collage.
-- À l'aide de l'outil de sélection, l'élève isole dans l'onglet 1 le premier segment  puis, dans l'onglet 2,  il/elle isole le second segment et dans l'onglet 3 le troisième segment.
-- Une fois les trois segments de l'œuvre bien identifiés et isolés, l'élève s'exerce à les enchaîner à l'aide de l'outil "mélangeur".  
- **Pour faciliter l'enchaînement, désactiver la boucle.**  
- OPTION
+- À l'aide de l'outil de sélection, l'élève isole dans l'onglet 1 le premier segment, puis, dans l'onglet 2, il/elle isole le second segment et dans l'onglet 3 le troisième segment.
+- Une fois les trois segments de l'œuvre bien identifiés et isolés, l'élève s'exerce à les enchaîner à l'aide de l'outil "[mélangeur](../outils.html)".<br>**Pour faciliter l'enchaînement, désactiver la boucle.**
+
+OPTION
+
 - Aux élèves plus avancés, on pourra demander de "souder" les trois segments en enregistrant leur succession.
 
+</div>
+<div class="solutions">
+<p><strong>SOLUTIONS</strong></p>
+<p class="solution-audio">Bach, Sinfonia<audio controls preload="none" src="../audio/activites/puzzle-2/bach_sinfonia.mp3"></audio></p>
+<p class="solution-audio">Beethoven, Sonate pathétique<audio controls preload="none" src="../audio/activites/puzzle-2/beethoven_pathetique-1.mp3"></audio></p>
+<p class="solution-audio">Fauré, Sicilienne<audio controls preload="none" src="../audio/activites/puzzle-2/faure_sicilienne-1.mp3"></audio></p>
+</div>
+</div>
+
 </section>
-
-#### SOLUTIONS
-
-Bach, Sinfonia
-
-<audio controls preload="none" src="../audio/activites/puzzle-2/bach_sinfonia.mp3"></audio>
-
-Beethoven, Sonate pathétique
-
-<audio controls preload="none" src="../audio/activites/puzzle-2/beethoven_pathetique-1.mp3"></audio>
-
-Fauré, Sicilienne
-
-<audio controls preload="none" src="../audio/activites/puzzle-2/faure_sicilienne-1.mp3"></audio>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
