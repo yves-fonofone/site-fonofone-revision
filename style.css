@@ -874,3 +874,12 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .encadre--paires { row-gap: 4px; }
 .fiche--fonofone .encadre--paires > .options__col > ol { margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .encadre--paires > .paire-g { order: 1; } .fiche--fonofone .encadre--paires > .paire-d { order: 2; } }
+
+/* Vidéo Vimeo lisible seulement sur fonofone.org : aperçu cliquable à droite de la console */
+.console-video--lien { margin: 0; }
+.console-video--lien > a { position: relative; display: block; border-radius: 8px; overflow: hidden; }
+.console-video--lien img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.console-video__lecture { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0, 0, 0, .6); }
+.console-video__lecture::after { content: ""; position: absolute; left: 26px; top: 20px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
+.console-video--lien > a:hover .console-video__lecture { background: #e63946; }
+.console-video--lien figcaption { margin-top: 8px; font-size: 14px; text-align: right; }

@@ -2,8 +2,10 @@
   Consoles Fono-image d'une fiche (mise en page fonofone) : code QR + bouton.
   Champs de la fiche : console, console_nom, qr_code ; et pour une 2e console : console2, console2_nom, qr_code2.
   Ou, à droite de la console : video_console (adresse du lecteur Vimeo), video_console_titre.
+  Ou, pour une vidéo Vimeo lisible seulement sur fonofone.org : video_console_lien (page où la voir),
+  video_console_image (image d'aperçu), video_console_titre.
 {%- endcomment -%}
-{%- if page.console or page.console2 or page.video_console %}
+{%- if page.console or page.console2 or page.video_console or page.video_console_lien %}
 <section class="consoles">
   {%- if page.console %}
   <div class="console">
@@ -19,6 +21,14 @@
   {%- endif %}
   {%- if page.video_console %}
   <div class="console-video"><div class="video"><iframe src="{{ page.video_console }}" title="{{ page.video_console_titre | default: page.titre }}" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div></div>
+  {%- elsif page.video_console_lien %}
+  <figure class="console-video console-video--lien">
+    <a href="{{ page.video_console_lien }}" target="_blank" rel="noopener" aria-label="Voir la vidéo {{ page.video_console_titre | default: page.titre }} sur fonofone.org">
+      <img src="{{ page.video_console_image | relative_url }}" alt="" loading="lazy">
+      <span class="console-video__lecture" aria-hidden="true"></span>
+    </a>
+    <figcaption><a href="{{ page.video_console_lien }}" target="_blank" rel="noopener">Voir la vidéo sur fonofone.org ↗</a></figcaption>
+  </figure>
   {%- endif %}
 </section>
 {%- endif %}

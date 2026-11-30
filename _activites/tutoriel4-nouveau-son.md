@@ -12,6 +12,9 @@ image: "/images/2024/04/superposition.png"
 console_nom: "Fono-image"
 console: https://fonofone.artificiel.org/fonoimage/
 qr_code: /images/2024/04/fono-image-qr2.png
+video_console_lien: https://fonofone.org/activite/tutoriel4-nouveau-son/
+video_console_image: /images/videos/tutoriel-creer-son-fono-image.jpg
+video_console_titre: "Tutoriel - Créer un son avec Fono-image"
 gratuite: true
 source: https://fonofone.org/activite/tutoriel4-nouveau-son/
 mise_en_page: fonofone
@@ -29,5 +32,3 @@ etiquette: "Pour débuter..."
 </section>
 
 {% include consoles.html %}
-
-<div class="video"><iframe src="https://player.vimeo.com/video/946388322?h=189f156cb1&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
