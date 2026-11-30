@@ -107,6 +107,7 @@ L’enseignant.e demande aux élèves de nommer des sons qu’on entend dans une
 \- Est-ce qu'il y a des sons étranges ?
 
 #### Amener à classer en catégories les sons qu'on a identifiés
+{: style="color: #222"}
 
 - Sons mélodiques aigus (chants d'oiseaux)
 - Sons bruiteux : craquement de branches ou de feuilles sous les pieds, bruissement de feuilles animées par le vent, bruits d'eau (ruisseau, cascade...)
