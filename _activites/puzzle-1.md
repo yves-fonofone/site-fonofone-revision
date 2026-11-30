@@ -75,57 +75,41 @@ Au terme de cette activité :
 
 #### Outils
 
-![](../images/divers/outil-volume.png)
-
-volume
-
-![](../images/divers/outil-mixeur.png)
-
-mélangeur
+<div class="outils-cartes">
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+</div>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Réalisation
 
+<div class="realisation-solutions" markdown="1">
+<div markdown="1">
+
 - L'animateur choisit un segment et demande à l'élève de l'installer dans l'onglet 1.
 - L'élève cherche les deux autres segments et les installe dans les deux onglets inoccupés.
 - L'animateur désigne un élève qui pense avoir trouvé la réponse.
-- En utilisant l'outil "[mélangeur](../outils.html)", l'élève doit enchaîner dans l'ordre les trois segments, et le plus précisément possible.  
- **La boucle doit être désactivée.**
+- En utilisant l'outil "[mélangeur](../outils.html)", l'élève doit enchaîner dans l'ordre les trois segments, et le plus précisément possible.<br>**La boucle doit être désactivée.**
 
 OPTION
 
 - Aux élèves plus avancés, on pourra demander de "souder" les trois segments en enregistrant leur succession.
 
-**SOLUTIONS**
-
-Mahler, Symphonie #4 :
-
-Debussy, La Mer :
-
-Beethoven, sonate no. 23 :
-
-Schubert, Impromptu mi *b* :
-
-Shostakovitch, Prélude #2 :
-
-Piazzolla, Verano Porteno :
-
-Schafer, Quatuor #11 :
-
-orch_M   orch_A   orch_H
-
-orch_D    orch_E    orch_B
-
-pia_A       pia_M     pia_I
-
-pia_B       pia_E      pia_L
-
-pia_C       pia_O      pia_U
-
-div_ P      div_ I      div_ A
-
-div_ S     div_ H     div_ F
+</div>
+<div class="solutions">
+<p><strong>SOLUTIONS</strong></p>
+<table>
+<tr><td>Mahler, Symphonie #4 :</td><td>orch_M</td><td>orch_A</td><td>orch_H</td></tr>
+<tr><td>Debussy, La Mer :</td><td>orch_D</td><td>orch_E</td><td>orch_B</td></tr>
+<tr><td>Beethoven, sonate no. 23 :</td><td>pia_A</td><td>pia_M</td><td>pia_I</td></tr>
+<tr><td>Schubert, Impromptu mi <em>b</em> :</td><td>pia_B</td><td>pia_E</td><td>pia_L</td></tr>
+<tr><td>Shostakovitch, Prélude #2 :</td><td>pia_C</td><td>pia_O</td><td>pia_U</td></tr>
+<tr><td>Piazzolla, Verano Porteno :</td><td>div_ P</td><td>div_ I</td><td>div_ A</td></tr>
+<tr><td>Schafer, Quatuor #11 :</td><td>div_ S</td><td>div_ H</td><td>div_ F</td></tr>
+</table>
+</div>
+</div>
 
 </section>
 
