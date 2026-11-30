@@ -109,12 +109,14 @@ générer des idées, les structurer, établir un discours musical, expérimente
 #### Réalisation
 
 Périodes 1-2 : création en équipe
+{: style="color: #222"}
 
 - Création du vocabulaire : on choisit les sons en fonction des caractéristiques énoncées durant la préparation et on les travaille (manipulations avec les outils Fonofone).
 - On élabore le scénario et on organise les zones en conséquence en se répartissant les sons et en déterminant l'ordre d'intervention de chacun.
 - On pratique l'enchaînement (le déroulement du scénario).
 
 Période 3 : Interprétation
+{: style="color: #222"}
 
 - À tour de rôle, les équipes présentent et interprètent leur création devant le groupe.
 - Retour collectif sur la prestation.
@@ -129,11 +131,6 @@ Période 3 : Interprétation
 - *Qu'est-ce qui nous permet de bien percevoir l'évolution du déroulement formel (parcours)?*
 - *Qu'est-ce qui nous indique que votre création se termine par une bonne fermeture?*
 
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Pistes d'évaluation
 
 - Choix des sons et des transformations : expriment-elles bien le thème choisi par l'équipe?
@@ -142,5 +139,5 @@ Période 3 : Interprétation
 - Coordination entre les membres de l'équipe : bonne écoute ? Directives claires entre elles et eux ?
 - Bonne capacité à exprimer les moyens mis en oeuvre pour rendre l'intention.
 
+</div>
 </section>
-
