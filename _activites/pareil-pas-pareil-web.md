@@ -15,6 +15,7 @@ qr_code: /images/2022/10/pareil-pas-pareil.png
 gratuite: true
 source: https://fonofone.org/activite/pareil-pas-pareil-web/
 mise_en_page: fonofone
+titre_bas: true
 bandeau: /images/bandeaux/pareil-pas-pareil-1-scaled.jpg
 etiquette: "Pour débuter..."
 ---
