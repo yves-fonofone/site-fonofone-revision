@@ -86,9 +86,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [Luc Ferrari ](https://fr.wikipedia.org/wiki/Luc_Ferrari)(1929-2005)
+<h4><a href="https://fr.wikipedia.org/wiki/Luc_Ferrari" style="font-weight: 700">Luc Ferrari</a> <span style="color: #222">(1929-2005)</span></h4>
 
-#### [Presque rien no. 2 ](https://www.youtube.com/watch?v=jC_bX0YRM90)(début) -1977
+<h4 style="margin-left: 2em"><a href="https://www.youtube.com/watch?v=jC_bX0YRM90">Presque rien no. 2</a> <span style="color: #222">(début) -1977</span></h4>
 
 </section>
 
