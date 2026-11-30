@@ -81,7 +81,8 @@ Au terme de l'activité,
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
 #### Proposition 1
 
@@ -95,11 +96,10 @@ Variante
 
 - L'élève "défait" les transformations du son-énigme pour le ramener à l'état original.
 
-</section>
+</div>
+<div class="options__col" markdown="1">
 
 #### Proposition 2
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Les élèves créent leur propre énigme
 
@@ -114,5 +114,5 @@ Variante
 - Les deux membres de l'équipe partagent leur énigme; c'est à qui trouvera le premier le son original de l'autre.
 - On peut pousser plus loin : le gagnant sera celui ou celle qui aura réussi avant l'autre à reconstituer le son original (trouver les bons traitements et ramener les valeurs à leurs positions neutres).
 
+</div>
 </section>
-
