@@ -12,7 +12,7 @@ gratuite: true
 source: https://fonofone.org/activite/entre-deux/
 mise_en_page: fonofone
 bandeau: /images/bandeaux/site-entre-deux.jpg
-etiquette: "Arts plastiques"
+sans_etiquette: true
 sans_chapeau: true
 titre_bas: true
 # Lien de retour en bas de page
