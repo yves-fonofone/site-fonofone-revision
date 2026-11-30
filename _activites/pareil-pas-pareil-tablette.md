@@ -31,17 +31,8 @@ etiquette: "Musique-tablette"
 
 ## Outils
 
-[
-
-volume
-
-](../outils.html)
-
-[
-
-variateur hauteur/vitesse (optionnel)
-
-](../outils.html)
+- [volume](../outils.html)
+- [variateur hauteur/vitesse (optionnel)](../outils.html)
 
 ![variateur-bis](../images/2018/04/variateur-bis.jpg)
 

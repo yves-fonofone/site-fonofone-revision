@@ -31,11 +31,7 @@ etiquette: "Musique-tablette"
 
 ## Outils
 
-[
-
-mélangeur
-
-](../outils.html)
+- [mélangeur](../outils.html)
 
 ## Exemple de réalisation
 

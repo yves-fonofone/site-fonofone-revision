@@ -46,17 +46,8 @@ Au terme de l'activité:
 
 ## Outils
 
-[
-
-outil de sélection
-
-](../outils.html)
-
-[
-
-métronome (optionnel)
-
-](../outils.html)
+- [outil de sélection](../outils.html)
+- [métronome (optionnel)](../outils.html)
 
 ![intrus](../images/2018/04/intrus.jpeg)
 
