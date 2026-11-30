@@ -15,14 +15,11 @@ qr_code: /images/2022/04/promenade-en-foret.png
 gratuite: true
 source: https://fonofone.org/activite/foret-descriptive-web/
 mise_en_page: fonofone
+video: https://player.vimeo.com/video/956747127?h=c9f084478c&badge=0&autopause=0&dnt=1
+video_legende: "École Notre-Dame-St-Joseph, La Prairie, Québec<br>Enseignante : Julie Daoust"
 bandeau: /images/bandeaux/img-5758.jpg
 etiquette: "Musique-en ligne"
 ---
-
-<div class="video"><iframe src="https://player.vimeo.com/video/956747127?h=c9f084478c&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-
-École Notre-Dame-St-Joseph, La Prairie, Québec
-Enseignante : Julie Daoust
 
 ## Description
 
