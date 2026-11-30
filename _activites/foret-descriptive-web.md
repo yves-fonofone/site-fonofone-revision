@@ -34,7 +34,6 @@ Ce projet peut être réalisé à partir d'autres images de l'environnement (par
 [< Propositions de réalisation](#realisation)
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
