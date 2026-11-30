@@ -46,7 +46,6 @@ Les directives varieront selon la discipline, le niveau et la connaissance de Fo
 #### Integration
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
