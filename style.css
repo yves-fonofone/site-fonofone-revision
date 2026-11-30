@@ -924,3 +924,4 @@ li.extrait p { margin: 0; }
 .solution-audio audio { display: block; width: 100%; height: 32px; margin-top: 4px; }
 @media (max-width: 900px) { .outils-cartes--3 { grid-template-columns: 1fr; } }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
+@media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */

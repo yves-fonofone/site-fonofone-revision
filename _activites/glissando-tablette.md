@@ -2,6 +2,7 @@
 titre_bas: true
 titre: Glissando
 titre_petit: true
+titre_taille: 36px
 sous_titre: "(unisson - micro-intervalles - consonance/dissonance)"
 discipline: musique-tablette
 categorie: Langage musical
@@ -43,8 +44,6 @@ etiquette: "Musique-tablette"
 {% include consoles.html %}
 
 ## Outils
-
-bldblblblblblblblblblblblblblblblblblb
 
 [Volume](https://fonofone.org/outil/volume/)
 
