@@ -15,7 +15,13 @@ etiquette: "Musique-tablette"
 
 {% include consoles.html %}
 
-## Contenu principal : [accumulation](../lexique.html#accumulation) par la multiplication de sons brefs
+<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+
+#### Contenu principal
+
+[Accumulation](../lexique.html#accumulation) par la multiplication de sons brefs.
+
+</section>
 
 ### Objectif pédagogique
 
