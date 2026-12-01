@@ -6,6 +6,7 @@ discipline: musique-tablette
 categorie: Langage musical
 ordre: 7
 image: /images/2018/07/variateur.jpg
+image_chapeau: true
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"
 realisation: "Réalisation collective"
@@ -30,7 +31,6 @@ Après avoir expliqué aux élèves le mythe de la Tour de Babel et et le sens f
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}

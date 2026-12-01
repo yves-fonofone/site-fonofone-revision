@@ -31,7 +31,7 @@ layout: default
       {%- endunless %}
       <h1{% if page.titre_petit %} class="titre-petit"{% endif %}{% if page.titre_taille %} style="--titre-taille: {{ page.titre_taille }}"{% endif %}>{{ page.titre }}{% if page.sous_titre %} <span class="sous-titre"{% if page.sous_titre_taille %} style="--st-taille: {{ page.sous_titre_taille }}"{% endif %}>{{ page.sous_titre }}</span>{% endif %}</h1>
     </header>
-    {%- if page.video %}<div class="fiche-intro"><div>{% endif %}
+    {%- if page.video or page.image_chapeau %}<div class="fiche-intro{% if page.image_chapeau %} fiche-intro--photo{% endif %}"><div>{% endif %}
     {%- if page.auteurs %}
     {%- assign initiale = page.auteurs | slice: 0 -%}
     <p class="fiche-auteurs{% if page.auteurs_droite %} fiche-auteurs--droite{% endif %}">Proposition {% if "AEIOUYÉÈÊÀÂÎÔ" contains initiale %}d’{% else %}de {% endif %}{{ page.auteurs }}</p>
@@ -49,6 +49,10 @@ layout: default
       <div class="video"><iframe src="{{ page.video }}" title="{{ page.titre }}" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
       {%- if page.video_legende %}<figcaption>{{ page.video_legende }}</figcaption>{% endif %}
     </figure>
+    </div>
+    {%- elsif page.image_chapeau %}
+    </div>
+    <figure class="fiche-photo"><img src="{{ page.image | relative_url }}" alt="" loading="lazy"></figure>
     </div>
     {%- endif %}
     <div class="fiche-contenu">
