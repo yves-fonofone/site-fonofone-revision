@@ -80,9 +80,15 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 (L'activité peut également être réalisée avec des sons variés).
 
+<section class="encadre encadre--blanc geste-banque">
+<div class="geste-banque__principal" markdown="1">
+
 #### Geste initial : sections 1 et 2 de la partition
 
+<div class="geste-banque__partition">
+<img src="{{ page.image | relative_url }}" alt="Partition, sections 1 et 2 : préparation, entrées graduelles sur signe du chef, puis enlever lentement le silence">
 <audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-1.mp3"></audio>
+</div>
 
 École Au-Coeur-des-Monts, St-Pie, Québec, août 2017
 
@@ -92,6 +98,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - Quand tous les élèves sont entrés, au signe du chef l'élève déplace lentement le curseur de l'outil de sélection dans un mouvement vertical à gauche, du haut vers le bas, de façon à éliminer graduellement la portion de silence du son, ce qui permet de produire ainsi accélération rythmique.
 - Terminer,  ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
 - **Objectivation : a t-on répondu avec précision aux gestes de direction? A t-on réussi à éliminer graduellement la portion de silence du son? L'effet de resserrement (accélération rythmique) était-il perceptible ?**
+
+</div>
+<aside class="geste-banque__banque" markdown="1">
 
 ### Banque de son
 
@@ -117,6 +126,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
   <li><span class="playlist__titre">bambou mél-6</span> <span class="playlist__duree">0:04</span>
     <audio controls preload="none" src="../audio/activites/empilade-de-points/bambou-mel-6.mp3"></audio></li>
 </ol>
+
+</aside>
+</section>
 
 ### pour aller plus loin...
 
