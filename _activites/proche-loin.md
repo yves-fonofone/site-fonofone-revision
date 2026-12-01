@@ -156,7 +156,7 @@ Réalisation individuelle ou en équipes de trois
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__col" markdown="1">
 
-#### Réalisation
+#### Réalisation individuelle
 
 - On écoute et analyse <l'exemple ci-dessous.
 - Inviter l'élève à réaliser une  image sonore **à trois plans** (proche-moyen-éloigné) en utilisant trois sons au choix parmi toutes les banques accessibles.
