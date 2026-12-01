@@ -97,7 +97,12 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - L'enseignant commande les départs en pointant un élève à la fois en prenant son temps pour amener les élèves à être attentifs aux silences, aux jeux rythmiques aléatoires et aux effets d’espace. Par exemple, commencer par un son à gauche, puis à droite, puis au centre…
 - Quand tous les élèves sont entrés, au signe du chef l'élève déplace lentement le curseur de l'outil de sélection dans un mouvement vertical à gauche, du haut vers le bas, de façon à éliminer graduellement la portion de silence du son, ce qui permet de produire ainsi accélération rythmique.
 - Terminer,  ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
-- **Objectivation : a t-on répondu avec précision aux gestes de direction? A t-on réussi à éliminer graduellement la portion de silence du son? L'effet de resserrement (accélération rythmique) était-il perceptible ?**
+
+#### Rétroaction
+
+- *A t-on répondu avec précision aux gestes de direction?*
+- *A t-on réussi à éliminer graduellement la portion de silence du son?*
+- *L'effet de resserrement (accélération rythmique) était-il perceptible ?*
 
 </div>
 <aside class="geste-banque__banque" markdown="1">
