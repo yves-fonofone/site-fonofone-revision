@@ -27,7 +27,6 @@ L'élève découvrira également la notion de [spatialisation](../lexique.html#s
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
 </div>
-{% include fiche-media.html %}
 </section>
 
 {% include consoles.html %}
@@ -111,7 +110,9 @@ Au terme de cette activité :
 
 #### Un exemple de réalisation
 
-banque "sons divers" >  [souffle <>]
+<p style="text-align: center">banque "sons divers" >  [souffle &lt;&gt;]</p>
+
+<img src="{{ page.image | relative_url }}" alt="Partition : vague à un son, quatre équipes puis tous" style="display: block; width: 100%; max-width: 820px; margin: 0 auto 8px">
 
 </section>
 
