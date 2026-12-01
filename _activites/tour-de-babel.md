@@ -89,7 +89,7 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
-<div class="encadre--deux-colonnes">
+<div class="aligne-options-3">
 <div markdown="1">
 
 ![babel-score2](../images/2018/07/babel-score2.jpg)
