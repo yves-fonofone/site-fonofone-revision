@@ -180,12 +180,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 - *Perçoit-on trois niveaux d'éloignement?*
 - *Qu'est-ce qui caractérise chacun de ces plans en termes de volume, couleur, espace, image subjective...*
 
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
-#### Réalisation en équipe
+<h4 style="margin-top: 24px">Rétroaction/objectivation <span style="font-size: 16px">- réalisation en équipe</span></h4>
 
 (Peut faire également l'objet d'une évaluation)
 
@@ -193,6 +188,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 - Avez-vous réussi à créer un effet de perspective comportant au moins trois plans distincts? Justifier.
 - Déroulement: quelle était votre intention formelle ? Réussie ou non ? Pourquoi?
 
+</div>
 </section>
 
 <div class="exemple-video">
