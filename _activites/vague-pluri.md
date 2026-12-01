@@ -98,11 +98,11 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
 
-**Mise en place :**
+**Mise en place**
 
 - L'enseignant divise le groupe en quelques équipes (de quatre à six) et demande à chaque élève de choisir un son soutenu de son choix dans les banques *Fonofone*.
 
-**Exécution :**
+**Réalisation**
 
 - L'enseignant (ou un élève) dirige les départs en pointant une équipe à la fois.
 - Au signal, l'équipe désignée monte doucement son volume jusqu'au niveau souhaité (crescendo).  
@@ -113,16 +113,30 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 </div>
 <div class="options__col" markdown="1">
 
-- **Objectivation : les sons choisis  étaient-ils adéquats? Étaient-ils de nature à bien se fusionner? (Écouter et analyser les choix de chacun). Les crescendo/decrescendo  étaient-ils bien exécutés? Le passage d'une équipe à l'autre s'est-il bien opéré ? (beaux mouvements de fondu/enchaîné, sans trou). Les consignes de l’enseignant ont-elles été bien suivies?**
+<h4 style="color: #222">Rétroaction</h4>
+
+- *les sons choisis  étaient-ils adéquats?*
+- *Étaient-ils de nature à bien se fusionner?* (Écouter et analyser les choix de chacun).
+- *Les crescendo/decrescendo  étaient-ils bien exécutés?*
+- *Le passage d'une équipe à l'autre s'est-il bien opéré ?* (beaux mouvements de fondu/enchaîné, sans trou).
+- *Les consignes de l’enseignant ont-elles été bien suivies?*
 
 </div>
-</section>
+<div class="options__col" markdown="1">
 
-#### Variante
+<h4 style="color: #222">Variante</h4>
 
 On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la vague-un seul son](vague-1son.html)
 
-#### **Objectivation : laquelle des deux réalisations est la plus convaincante? Pourquoi?**
+</div>
+<div class="options__col" markdown="1">
+
+<h4 style="color: #222">Rétroaction</h4>
+
+- ***Laquelle des deux réalisations est la plus convaincante? Pourquoi?***
+
+</div>
+</section>
 
 ### Activités connexes
 
