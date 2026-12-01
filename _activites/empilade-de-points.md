@@ -15,6 +15,8 @@ etiquette: "Musique-tablette"
 
 {% include consoles.html %}
 
+## Description
+
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Contenu principal
