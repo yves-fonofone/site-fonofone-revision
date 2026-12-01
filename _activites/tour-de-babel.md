@@ -81,7 +81,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)              [Symphonie #9, 4e mvt](https://www.google.com/search?client=safari&sca_esv=3bcdb22a83598c7d&cs=0&q=Beethoven+Symphony+9+movement+4&sa=X&ved=2ahUKEwiDlMOy0YyLAxWhCnkGHaBKOqkQpboHKAB6BAgBEAI&biw=1799&bih=1335&dpr=2#fpstate=ive&vld=cid:d2ac3056,vid:ChygZLpJDNE,st:0)
+### **[Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)**
+
+<p style="padding-left: 2em"><a href="https://www.google.com/search?client=safari&amp;sca_esv=3bcdb22a83598c7d&amp;cs=0&amp;q=Beethoven+Symphony+9+movement+4&amp;sa=X&amp;ved=2ahUKEwiDlMOy0YyLAxWhCnkGHaBKOqkQpboHKAB6BAgBEAI&amp;biw=1799&amp;bih=1335&amp;dpr=2#fpstate=ive&amp;vld=cid:d2ac3056,vid:ChygZLpJDNE,st:0">Symphonie #9, 4e mvt</a></p>
 
 </section>
 
