@@ -15,7 +15,7 @@ etiquette: "Musique-tablette"
 
 ## Description
 
-<section class="encadre encadre--description encadre--description-video" markdown="1">
+<section class="encadre encadre--description encadre--description-video encadre--video-niveau" markdown="1">
 <div class="encadre__texte" markdown="1">
 
 Ce jeu d'improvisation très motivant vise à développer la compréhension de la notion de verticalité.
