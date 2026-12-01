@@ -162,7 +162,7 @@ Réalisation individuelle ou en équipes de trois
 - Inviter l'élève à réaliser une  image sonore **à trois plans** (proche-moyen-éloigné) en utilisant trois sons au choix parmi toutes les banques accessibles.
 - Écouter les réalisations et commenter collectivement.
 
-#### →Réalisation en équipes de trois
+#### Réalisation en équipes de trois
 
 Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 
@@ -176,7 +176,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 
 #### Rétroaction/objectivation
 
-#### →Réalisation individuelle
+#### Réalisation individuelle
 
 - *Les trois plans se dégagent-ils bien? Si oui/non, pourquoi?*
 - *Perçoit-on trois niveaux d'éloignement?*
@@ -187,7 +187,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
-#### →Réalisation en équipe
+#### Réalisation en équipe
 
 (Peut faire également l'objet d'une évaluation)
 
