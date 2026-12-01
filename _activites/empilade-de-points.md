@@ -40,11 +40,25 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 </aside>
 </section>
 
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
+
 ### Intentions pédagogiques
 
 - Familiariser les élèves avec une ou ou quelques-unes des notions suivantes : accélération, [rythme aléatoire](../lexique.html#rythme-aleatoire), verticalité-horizontalité, densité, [spatialisation](../lexique.html#spatialisation), [glissando](../lexique.html#glissando).
 - Amener les élèves à connaître les types d’attaque sonore : ferme, douce, sèche, avec résonance.
 - Améliorer la réponse des élèves aux gestes de direction.
+
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
+
+### Savoirs essentiels
+
+- Éléments de langage relatifs au rythme (accélération, rythme aléatoire), à la densité et à l'espace.
+- Types d'attaque sonore : ferme, douce, sèche, avec résonance.
+
+</aside>
+</section>
 
 ## Outils
 
