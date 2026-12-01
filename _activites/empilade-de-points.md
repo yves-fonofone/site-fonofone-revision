@@ -17,12 +17,14 @@ etiquette: "Musique-tablette"
 
 ## Description
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--description" markdown="1">
+<div class="encadre__texte" markdown="1">
 
-#### Contenu principal
+Dans cette activité collective, les élèves construisent une [accumulation](../lexique.html#accumulation) en multipliant des sons brefs, entrés un à un au signe du chef. En réduisant peu à peu le silence de leur son, ils produisent une accélération rythmique qui fait glisser la texture de la verticalité vers l'horizontalité.
 
-[Accumulation](../lexique.html#accumulation) par la multiplication de sons brefs.
+Les élèves se familiarisent ainsi avec les notions de densité, de [rythme aléatoire](../lexique.html#rythme-aleatoire) et de [spatialisation](../lexique.html#spatialisation), découvrent les différents types d'attaque sonore (ferme, douce, sèche, avec résonance) et apprennent à répondre avec précision aux gestes de direction.
 
+</div>
 </section>
 
 <section class="rangee" markdown="1">
