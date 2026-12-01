@@ -98,11 +98,11 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 <section class="encadre encadre--blanc encadre--options">
 <div class="options__col" markdown="1">
 
-**Mise en place**
+#### Mise en place
 
 - L'enseignant divise le groupe en quelques équipes (de quatre à six) et demande à chaque élève de choisir un son soutenu de son choix dans les banques *Fonofone*.
 
-**Réalisation**
+#### Réalisation
 
 - L'enseignant (ou un élève) dirige les départs en pointant une équipe à la fois.
 - Au signal, l'équipe désignée monte doucement son volume jusqu'au niveau souhaité (crescendo).  
@@ -113,7 +113,7 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 </div>
 <div class="options__col" markdown="1">
 
-<h4 style="color: #222">Rétroaction</h4>
+#### Rétroaction
 
 - *les sons choisis  étaient-ils adéquats?*
 - *Étaient-ils de nature à bien se fusionner?* (Écouter et analyser les choix de chacun).
@@ -124,14 +124,14 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 </div>
 <div class="options__col" markdown="1">
 
-<h4 style="color: #222">Variante</h4>
+#### Variante
 
 On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la vague-un seul son](vague-1son.html)
 
 </div>
 <div class="options__col" markdown="1">
 
-<h4 style="color: #222">Rétroaction</h4>
+#### Rétroaction
 
 - ***Laquelle des deux réalisations est la plus convaincante? Pourquoi?***
 
