@@ -146,13 +146,10 @@ Au terme de cette activité :
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### 3. Perspective à trois plans
+{: style="color: #222; font-weight: 700"}
 
 Réalisation individuelle ou en équipes de trois
-
-</section>
 
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__col" markdown="1">
