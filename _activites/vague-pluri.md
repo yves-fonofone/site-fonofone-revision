@@ -26,11 +26,10 @@ Elle permettra également à l'élève d'affiner sa perception du timbre en l'am
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Exemple de réalisation</a></h4>
 
-Camp Père-Lindsay, Val-St-Côme, Québec
-
 </div>
 <figure class="encadre__media">
 <div class="video"><iframe src="https://player.vimeo.com/video/283537326?badge=0&amp;autopause=0&amp;dnt=1" title="Vague-sons variés – Camp musical Père-Lindsay" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<figcaption>Camp musical Père-Lindsay, Val-St-Côme, Québec</figcaption>
 </figure>
 </section>
 
@@ -90,8 +89,6 @@ Au terme de cette activité :
 {: #realisation}
 
 ![vague-hetero](../images/2018/04/vague-hetero.png)
-
-Camp musical Père-Lindsay, Val-St-Côme, Québec
 
 ## Déroulement
 
