@@ -62,17 +62,13 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 ## Outils
 
-![](../images/divers/outil-volume.png)
-
-volume
-
-![](../images/divers/outil-fragmenteur.png)
-
-outil de sélection
-
-![](../images/divers/outil-variateur.png)
-
-variateur de hauteur/vitesse
+<section class="encadre encadre--blanc outils-photo outils-photo--serre">
+<div class="outils-photo__liste">
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-variateur.png" alt="">variateur de hauteur/vitesse</a>
+</div>
+</section>
 
 ## Déroulement
 

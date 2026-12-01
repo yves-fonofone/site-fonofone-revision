@@ -943,6 +943,7 @@ li.extrait p { margin: 0; }
 .outils-photo .outil-carte { min-height: 52px; padding: 4px 10px; gap: 18px; font-weight: 500; }
 .outils-photo .outil-carte img { width: 50px; height: 42px; object-fit: contain; }
 .outils-photo__image { display: block; width: 100%; height: auto; }
+.fiche--fonofone .outils-photo--serre { padding: 18px 20px; } .outils-photo--serre .outils-photo__liste { gap: 10px; } /* cartes rapprochées, sans photo */
 @media (max-width: 800px) { .fiche--fonofone .outils-photo { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 18px; } }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
 @media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */
