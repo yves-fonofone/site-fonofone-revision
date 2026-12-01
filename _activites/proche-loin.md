@@ -178,8 +178,6 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 
 #### →Réalisation individuelle
 
-#### →Réalisation individuelle
-
 - *Les trois plans se dégagent-ils bien? Si oui/non, pourquoi?*
 - *Perçoit-on trois niveaux d'éloignement?*
 - *Qu'est-ce qui caractérise chacun de ces plans en termes de volume, couleur, espace, image subjective...*
