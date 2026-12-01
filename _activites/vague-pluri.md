@@ -95,18 +95,28 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec
 
 ## Déroulement
 
-**// Mise en place :**
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
+
+**Mise en place :**
 
 - L'enseignant divise le groupe en quelques équipes (de quatre à six) et demande à chaque élève de choisir un son soutenu de son choix dans les banques *Fonofone*.
 
-**// Exécution :**
+**Exécution :**
 
 - L'enseignant (ou un élève) dirige les départs en pointant une équipe à la fois.
 - Au signal, l'équipe désignée monte doucement son volume jusqu'au niveau souhaité (crescendo).  
  On écoute très attentivement l'apparition de la vague suivante puis on baisse graduellement le volume (decrescendo) en s'appliquant à assurer une belle [fusion](../lexique.html#fusion) avec la vague suivante.
 
 - Quand la vague a parcouru tout le groupe, l'enseignant peut ouvrir l'exercice en dirigeant des mouvements libres de crescendo/decrescendo.
+
+</div>
+<div class="options__col" markdown="1">
+
 - **Objectivation : les sons choisis  étaient-ils adéquats? Étaient-ils de nature à bien se fusionner? (Écouter et analyser les choix de chacun). Les crescendo/decrescendo  étaient-ils bien exécutés? Le passage d'une équipe à l'autre s'est-il bien opéré ? (beaux mouvements de fondu/enchaîné, sans trou). Les consignes de l’enseignant ont-elles été bien suivies?**
+
+</div>
+</section>
 
 #### Variante
 
