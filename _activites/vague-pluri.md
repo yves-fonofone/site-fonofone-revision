@@ -133,7 +133,7 @@ On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la 
 
 #### Rétroaction
 
-- ***Laquelle des deux réalisations est la plus convaincante? Pourquoi?***
+- *Laquelle des deux réalisations est la plus convaincante? Pourquoi?*
 
 </div>
 </section>
