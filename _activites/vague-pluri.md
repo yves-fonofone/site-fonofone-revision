@@ -77,17 +77,14 @@ Au terme de cette activité :
 
 ## Outils
 
-![](../images/divers/outil-volume.png)
-
-volume
-
-![](../images/divers/outil-variateur.png)
-
-variateur hauteur/vitesse (optionnel)
-
-![](../images/divers/outil-metronome.png)
-
-métronome (optionnel)
+<section class="encadre encadre--blanc outils-photo">
+<div class="outils-photo__liste">
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-variateur.png" alt="">variateur hauteur/vitesse (optionnel)</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
+</div>
+<img class="outils-photo__image" src="{{ page.image | relative_url }}" alt="Élève jouant de Fonofone sur une tablette">
+</section>
 
 ## Exemple de réalisation
 {: #realisation}

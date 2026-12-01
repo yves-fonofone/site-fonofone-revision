@@ -937,6 +937,13 @@ li.extrait p { margin: 0; }
 .solution-audio { margin: 0 0 10px; font-size: 14px; }
 .solution-audio audio { display: block; width: 100%; height: 32px; margin-top: 4px; }
 @media (max-width: 900px) { .outils-cartes--3 { grid-template-columns: 1fr; } }
+/* Outils en cartes à gauche, photo à droite (ex. Vague-sons variés) */
+.fiche--fonofone .outils-photo { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 40px; align-items: start; padding: 30px; }
+.outils-photo__liste { display: flex; flex-direction: column; gap: 28px; }
+.outils-photo .outil-carte { min-height: 52px; padding: 4px 10px; gap: 18px; font-weight: 500; }
+.outils-photo .outil-carte img { width: 50px; height: 42px; object-fit: contain; }
+.outils-photo__image { display: block; width: 100%; height: auto; }
+@media (max-width: 800px) { .fiche--fonofone .outils-photo { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 18px; } }
 .video.video--portrait { aspect-ratio: 3 / 4; max-width: 250px; margin: 0 auto; border-radius: 0; }
 @media (min-width: 901px) { .fiche-bandeau h1[style*="--titre-taille"] { font-size: var(--titre-taille); } } /* taille de titre propre à une fiche (champ titre_taille) */
 @media (min-width: 901px) { .fiche-bandeau .sous-titre[style*="--st-taille"] { font-size: var(--st-taille); } } /* taille du sous-titre propre à une fiche (champ sous_titre_taille) */
