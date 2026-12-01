@@ -78,6 +78,7 @@ Au terme de cette activité :
 <h2 id="realisation">Suggestions de réalisation</h2>
 
 #### 1. Perspective sonore à deux plans
+{: style="color: #222; font-weight: 700"}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
@@ -111,6 +112,7 @@ Au terme de cette activité :
 </section>
 
 #### 2. Éloigner un son par manipulations
+{: style="color: #222; font-weight: 700"}
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
