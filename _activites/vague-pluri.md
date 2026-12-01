@@ -29,7 +29,9 @@ Elle permettra également à l'élève d'affiner sa perception du timbre en l'am
 Camp Père-Lindsay, Val-St-Côme, Québec
 
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<div class="video"><iframe src="https://player.vimeo.com/video/283537326?badge=0&amp;autopause=0&amp;dnt=1" title="Vague-sons variés – Camp musical Père-Lindsay" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+</figure>
 </section>
 
 {% include consoles.html %}
