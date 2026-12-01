@@ -28,7 +28,9 @@ Elle peut être réalisée individuellement ou en petites équipes.
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestions de réalisation</a></h4>
 
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<div class="video video--portrait"><iframe src="https://player.vimeo.com/video/267683978?badge=0&amp;autopause=0&amp;dnt=1" title="proche-loin" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+</figure>
 </section>
 
 {% include consoles.html %}
