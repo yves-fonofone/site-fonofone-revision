@@ -57,6 +57,14 @@ Contenu principal : harmonie.
 - L’élève (à qui on a confié la direction du groupe) est capable de produire des relations harmoniques variées et musicales.
 
 </div>
+<aside class="encadre encadre--blanc" markdown="1">
+
+### Savoirs essentiels
+
+- Éléments de langage relatifs à l'harmonie : couleurs harmoniques, trame, son-pédale.
+- Éléments de langage relatifs à la hauteur.
+
+</aside>
 </section>
 
 ## Outils
