@@ -89,9 +89,16 @@ Au terme de cette activité :
 
 <h2 id="realisation">Suggestion de réalisation</h2>
 
+<div class="encadre--deux-colonnes">
+<div markdown="1">
+
 ![babel-score2](../images/2018/07/babel-score2.jpg)
 
 Camp musical Père-Lindsay, Val-St-Côme, Québec
+
+</div>
+<div class="video"><iframe src="https://player.vimeo.com/video/284529890?title=0&amp;byline=0&amp;portrait=0" title="désordonné/organisé – réalisation" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+</div>
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
