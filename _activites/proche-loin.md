@@ -120,6 +120,8 @@ Au terme de cette activité :
 - Faire jouer la vidéo sans la montrer aux élèves. Leur demander de fermer les yeux pour bien visualiser le lieu.
 - Inviter les élèves à décrire ce qu'ils ont entendu : de quel lieu s'agit-il ? D'où vient la première voix (buenos dias) qu'on entend? La seconde?
 
+<div class="video video--portrait" style="margin: 12px 0 0"><iframe src="https://player.vimeo.com/video/267834827?badge=0&amp;autopause=0&amp;dnt=1" title="Éloigner un son" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+
 </div>
 <div class="options__col" markdown="1">
 
@@ -143,8 +145,6 @@ Au terme de cette activité :
 
 </div>
 </section>
-
-<div class="video video--portrait" style="margin: 8px auto 32px"><iframe src="https://player.vimeo.com/video/267834827?badge=0&amp;autopause=0&amp;dnt=1" title="Éloigner un son" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
