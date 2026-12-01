@@ -174,9 +174,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 </div>
 <div class="options__col" markdown="1">
 
-#### Rétroaction/objectivation
-
-#### Réalisation individuelle
+<h4>Rétroaction/objectivation <span style="font-size: 16px">- réalisation individuelle</span></h4>
 
 - *Les trois plans se dégagent-ils bien? Si oui/non, pourquoi?*
 - *Perçoit-on trois niveaux d'éloignement?*
