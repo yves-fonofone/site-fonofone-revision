@@ -144,6 +144,8 @@ Au terme de cette activité :
 </div>
 </section>
 
+<div class="video video--portrait" style="margin: 8px auto 32px"><iframe src="https://player.vimeo.com/video/267834827?badge=0&amp;autopause=0&amp;dnt=1" title="Éloigner un son" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### 3. Perspective à trois plans
