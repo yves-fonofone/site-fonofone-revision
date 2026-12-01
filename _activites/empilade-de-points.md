@@ -23,9 +23,22 @@ etiquette: "Musique-tablette"
 
 </section>
 
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
+
 ### Objectif pédagogique
 
 L'élève est capable de répondre avec précision aux gestes de direction.
+
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
+
+### Niveau suggéré
+
+- Du 3e cycle primaire au 2e cycle secondaire
+
+</aside>
+</section>
 
 ### Intentions pédagogiques
 
