@@ -199,7 +199,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 
 </section>
 
-#### Un exemple :
-{: style="color: #222; font-weight: 700"}
-
-<div class="video video--portrait" style="margin: 8px 0 32px"><iframe src="https://player.vimeo.com/video/268404420?badge=0&amp;autopause=0&amp;dnt=1" title="Un exemple – proche-loin" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<div class="exemple-video">
+<h4 style="color: #222; font-weight: 700" id="un-exemple-">Un exemple :</h4>
+<div class="video video--portrait"><iframe src="https://player.vimeo.com/video/268404420?badge=0&amp;autopause=0&amp;dnt=1" title="Un exemple – proche-loin" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+</div>

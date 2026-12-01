@@ -941,3 +941,7 @@ li.extrait p { margin: 0; }
 .exemples-3col p:first-child { min-height: 3.2em; font-size: 15px; color: #222; }
 .exemples-3col a[href*="lexique"] { color: #c0392b; background: #fbe3e4; padding: 1px 5px; text-decoration: none; font-weight: 400; }
 @media (max-width: 700px) { .exemples-3col p:first-child { min-height: 0; } }
+.exemple-video { display: flex; align-items: flex-start; gap: 32px; margin: 16px 0 32px; }
+.exemple-video h4 { margin: 0; white-space: nowrap; }
+.exemple-video .video.video--portrait { flex: 0 0 250px; margin: 0; }
+@media (max-width: 500px) { .exemple-video { flex-direction: column; gap: 10px; } .exemple-video .video.video--portrait { flex-basis: auto; width: 100%; } }
