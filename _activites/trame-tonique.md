@@ -20,7 +20,9 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Contenu principal : harmonie.
+Cette activité collective invite les élèves à construire ensemble une trame harmonique à partir d'un seul son, [cosmique], maintenu comme son-pédale et enrichi par des transpositions choisies en équipe. Elle les initie aux notions de couleurs harmoniques, de trame et de son-pédale.
+
+Guidés par les gestes du chef, les élèves affinent leur perception des hauteurs et apprennent à fondre leur son dans l'ensemble du groupe. L'élève à qui l'on confie la direction découvre quant à lui comment créer des enchaînements harmoniques variés et musicaux.
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
