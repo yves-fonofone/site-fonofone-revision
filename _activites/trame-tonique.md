@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: chorale
+titre: Chorale
 sous_titre: trame harmonique
 discipline: musique-tablette
 categorie: Langage musical
