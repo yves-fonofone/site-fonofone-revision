@@ -18,7 +18,9 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Mélodie de timbre
+Cette activité collective initie les élèves à la technique du filtre et les amène à produire une [mélodie de timbre](../lexique.html#melodie-de-timbre), c'est-à-dire à faire évoluer un son en agissant sur sa couleur plutôt que sur sa hauteur.
+
+En isolant tantôt les zones graves, tantôt les zones aiguës du spectre, les élèves créent deux voix distinctes et se familiarisent avec les notions de timbre, de zone spectrale et de polyphonie.
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
