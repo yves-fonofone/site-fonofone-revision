@@ -53,7 +53,7 @@ Opposition entre deux caractères
 Au terme de cette activité :
 
 - L’élève sera capable d’établir des liens entre ce qu’il a ressenti et ce qu’il a observé.
-- L’élève sera capable d’identifier ou différencier des éléments de langage.
+- L’élève sera capable d’identifier ou de différencier des éléments de langage.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -69,7 +69,7 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
-École Au-Coeur-des-Monts, St-Pie, Québec 2018
+École Au-Coeur-des-Monts, St-Pie, Québec, 2018
 
 Pièce réalisée en 1 heure d'atelier
 
@@ -79,7 +79,7 @@ Pièce réalisée en 1 heure d'atelier
 
 ## Cheminement
 
-Durant la phase préparatoire d'exploration libre, un élève a transformé le son [E_arpège] en le ralentissant et le transposant de deux octaves dans les graves à l'aide du variateur de hauteur-vitesse.
+Durant la phase préparatoire d'exploration libre, un élève a transformé le son [E_arpège] en le ralentissant et en le transposant de deux octaves dans les graves à l'aide du variateur de hauteur-vitesse.
 
 - L'enseignant propose que ce motif serve de base ([ostinato](../lexique.html#ostinato)) et qu'il soit le fil conducteur.
 - Les élèves se mettent d'accord pour accompagner ce motif de sons doux, pris exclusivement dans la banque "nature".
@@ -87,7 +87,7 @@ Durant la phase préparatoire d'exploration libre, un élève a transformé le s
 **A. Douceur, calme, harmonie**
 
 - Chacun choisit un son doux dans la banque "nature".
-- Les élèves sont invités à faire librement de temps à autres de courts cresc/decresc de façon à faire ressortir occasionnellement leur son de l’ensemble.
+- Les élèves sont invités à faire librement de temps à autre de courts cresc/decresc de façon à faire ressortir occasionnellement leur son de l’ensemble.
 - On exécute et commente.
 
 **B. Bruit, chaos -** procédé de rupture
@@ -103,16 +103,16 @@ On réfléchit collectivement à la suite. Proposition adoptée : que chacun cho
 {: style="margin-top: 36px"}
 
 - Au signal du chef, tous coupent leur son bruyant. On réalise alors que les sons de la section A n’ont jamais été interrompus, mais étaient masqués par la masse sonore de la section B.
-- Une élève propose d'ajouter le son  [boite à musique]. Idée acceptée et quelques élèves décident d'ajouter également ce son, en lecture droite ou inversée. À noter que ce son est dans la même tonalité majeure (autour de do) que l’arpège en [ostinato](../lexique.html#ostinato), toujours présent.
+- Une élève propose d'ajouter le son [boîte à musique]. Idée acceptée et quelques élèves décident d'ajouter également ce son, en lecture droite ou inversée. À noter que ce son est dans la même tonalité majeure (autour de do) que l’arpège en [ostinato](../lexique.html#ostinato), toujours présent.
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Rétroaction/objectivation
 
-- *Est-ce que l'idée d'opposition est bien rendue?*
-- *Le choix des sons était-il adéquat ?*
-- *L'exécution a t-elle été réussie?*
-- *Qu'est-ce qui pourrait être amélioré?*
+- *Est-ce que l'idée d'opposition est bien rendue ?*
+- *Le choix des sons était-il adéquat ?*
+- *L'exécution a-t-elle été réussie ?*
+- *Qu'est-ce qui pourrait être amélioré ?*
 
 Notions acquises : rupture, [masque](../lexique.html#masque)
 {: style="margin-left: 48px"}
