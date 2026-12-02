@@ -114,7 +114,4 @@ On réfléchit collectivement à la suite. Proposition adoptée : que chacun cho
 - *L'exécution a-t-elle été réussie ?*
 - *Qu'est-ce qui pourrait être amélioré ?*
 
-Notions acquises : rupture, [masque](../lexique.html#masque)
-{: style="margin-left: 48px"}
-
 </section>
