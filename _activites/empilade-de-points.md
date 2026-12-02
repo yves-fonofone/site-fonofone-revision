@@ -159,6 +159,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 ### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))
 
+<section class="texte-sons">
+<div class="texte-sons__texte" markdown="1">
+
 En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 les sons [tenue_sol_ré] et [mélopée].
 
 - Au bout du parcours des étapes 3 et 4, l'enseignant fait apparaître le son [tenue_sol_ré].
@@ -171,12 +174,16 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres?* (La texture «bambous» est itérative et sèche, les deux autres sont lisses et plus douces...).
 - *Quelles sont les caractéristiques associatives communes aux trois textures?* (le registre, l'harmonie consonante autour d'une même fondamentale, la douceur...).
 
+</div>
+<aside class="texte-sons__sons">
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">tenue_sol_re</span> <span class="playlist__duree">0:05</span>
     <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/tenue_sol_re.mp3"></audio></li>
   <li><span class="playlist__titre">mélopée</span> <span class="playlist__duree">0:05</span>
     <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/melopee-4.mp3"></audio></li>
 </ol>
+</aside>
+</section>
 
 ## Ouverture à la création
 

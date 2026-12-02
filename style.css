@@ -986,3 +986,7 @@ li.extrait p { margin: 0; }
 /* Lecteurs audio à barre plus foncée, plus visibles (ex. Accumulation-points) */
 audio.audio-fonce { filter: invert(1); background: #fff; border-radius: 0; height: 36px; } /* barre noire, commandes blanches (inversion du lecteur natif) */
 audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
+/* Texte à gauche (même largeur que Geste initial), sons à droite (ex. Accumulation-points, Une proposition de suite) */
+.fiche--fonofone .texte-sons { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 24px; align-items: start; padding: 0 22px; }
+.fiche--fonofone .texte-sons__sons .playlist--compacte { max-width: none; margin: 0; }
+@media (max-width: 800px) { .fiche--fonofone .texte-sons { grid-template-columns: minmax(0, 1fr); padding: 0; } }
