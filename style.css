@@ -984,5 +984,5 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .geste-banque__suite-audio audio { display: block; width: 100%; max-width: none; margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .geste-banque__suite { grid-template-columns: minmax(0, 1fr); } .fiche--fonofone .geste-banque__suite-audio { padding-top: 0; } }
 /* Lecteurs audio à barre plus foncée, plus visibles (ex. Accumulation-points) */
-audio.audio-fonce { filter: invert(1); background: #fff; border-radius: 0; } /* barre noire, commandes blanches (inversion du lecteur natif) */
+audio.audio-fonce { filter: invert(1); background: #fff; border-radius: 0; height: 36px; } /* barre noire, commandes blanches (inversion du lecteur natif) */
 audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
