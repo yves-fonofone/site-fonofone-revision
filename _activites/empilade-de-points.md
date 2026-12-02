@@ -216,7 +216,9 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - *Peut-on décrire l’intention ? La forme ?*
 
 </div>
-<div class="options__large" markdown="1">
+</section>
+
+<section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 <div class="titre-audio">
 <h4>Réalisation d'un groupe de 20 jeunes, <em>Camp Musical Père-Lindsay</em>, Val St-Côme, Québec, 2017</h4>
@@ -227,6 +229,5 @@ Les élèves ont choisi d'établir une toile de fond à partir des sons [mélop�
 
 La forme de cette section B reprend donc, avec moins de densité, le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
 
-</div>
 </section>
 

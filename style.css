@@ -996,3 +996,4 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .titre-audio h4 { margin: 0; }
 .fiche--fonofone .titre-audio audio { width: 100%; max-width: none; margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .titre-audio { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
+.fiche--fonofone .titre-audio h4 { color: #222; } /* titre en noir (Père-Lindsay) */
