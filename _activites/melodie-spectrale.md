@@ -92,16 +92,16 @@ Au terme de cette activité :
 
 #### Réalisation
 
-- L’enseignant (ou un élève désigné) dirige par un geste convenu les actions de passe-haut (montée vers la droite) ou passe-bas (montée vers la gauche). (Voir ci-dessous la proposition de réalisation).
+- L’enseignant (ou un élève désigné) dirige par un geste convenu les actions de passe-haut (montée vers la droite) ou de passe-bas (montée vers la gauche). (Voir ci-dessous la proposition de réalisation).
 
 </div>
 <div class="options__col" markdown="1">
 
 #### Rétroaction/objectivation
 
-- *Es-tu arrivé à créer deux voix distinctes, l'une grave et l'autre aiguë, en utilisant l'outil Filtre ?*
-- *Perçoit-on bien les deux voix ?*
-- *Arrives-tu, avec l'action résonante du filtre, à cerner des hauteurs précises et à faire "chanter" le son ?*
+- *Es-tu arrivé à créer deux voix distinctes, l'une grave et l'autre aiguë, en utilisant l'outil Filtre ?*
+- *Perçoit-on bien les deux voix ?*
+- *Arrives-tu, avec l'action résonante du filtre, à cerner des hauteurs précises et à faire "chanter" le son ?*
 
 </div>
 <div class="options__large">
@@ -118,7 +118,7 @@ Au terme de cette activité :
 
 - L'enseignant propose un son de type attaque-résonance.  
  Le son utilisé ici est [contrebasse], tiré de la banque "sons résonnants". Son attaque générant un spectre harmonique très large, il se prête bien à cette activité qui vise à faire "chanter" le son (filtre résonant).  
- Le métronome doit être utilisé pour contrecarrer la chute du son et produire un effet de son continu qui permettra de rendre plus audible l'action du filtre. Pour le départ, on règlera le métronome à ± 14, ce qui correspond à la durée originale du son. L'effet de son continu sera obtenu lors de l'accélération du tempo métronomique.
+ Le métronome doit être utilisé pour contrecarrer la chute du son et produire un effet de son continu qui permettra de rendre plus audible l'action du filtre. Pour le départ, on réglera le métronome à ± 14, ce qui correspond à la durée originale du son. L'effet de son continu sera obtenu lors de l'accélération du tempo métronomique.
 - L'enseignant divise le groupe en deux.
 
 #### Réalisation
@@ -134,9 +134,9 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec, 2018
 
 #### Rétroaction/objectivation
 
-- *Es-tu arrivé à créer deux voix distinctes, l'une grave et l'autre aiguë, en utilisant l'outil Filtre ?*
-- *Perçoit-on bien les deux voix ?*
-- *Arrives-tu, avec l'action résonante du filtre, à cerner des hauteurs précises et à faire "chanter" le son ?*
+- *Es-tu arrivé à créer deux voix distinctes, l'une grave et l'autre aiguë, en utilisant l'outil Filtre ?*
+- *Perçoit-on bien les deux voix ?*
+- *Arrives-tu, avec l'action résonante du filtre, à cerner des hauteurs précises et à faire "chanter" le son ?*
 
 </div>
 <div class="options__large">
@@ -148,9 +148,9 @@ Camp musical Père-Lindsay, Val-St-Côme, Québec, 2018
 
 #### Option Création
 
-Avec un groupe avancé, on peut partir de la « page blanche » :
+Avec un groupe avancé, on peut partir de la « page blanche » :
 
-- Créer ou trouver dans les banques de sons des sons dans le registre aigu et des sons dans le registre grave.
+- Créer, ou trouver dans les banques, des sons dans le registre aigu et des sons dans le registre grave.
 - Développer une pièce fondée sur l'opposition des registres.
 
 </section>
