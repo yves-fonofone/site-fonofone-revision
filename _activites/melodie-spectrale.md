@@ -121,16 +121,23 @@ Au terme de cette activité :
  Le métronome doit être utilisé pour contrecarrer la chute du son et produire un effet de son continu qui permettra de rendre plus audible l'action du filtre. Pour le départ, on réglera le métronome à ± 14, ce qui correspond à la durée originale du son. L'effet de son continu sera obtenu lors de l'accélération du tempo métronomique.
 - L'enseignant divise le groupe en deux.
 
+</div>
+<div class="options__col" markdown="1">
+
+<div class="video"><iframe src="https://player.vimeo.com/video/290058067?badge=0&amp;autopause=0&amp;dnt=1" title="Mélodie spectrale – Camp musical Père-Lindsay" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+
+Camp musical Père-Lindsay, St-Côme, Québec, 2018
+{: style="font-size: 14px"}
+
+</div>
+<div class="options__col" markdown="1">
+
 #### Réalisation
 
 - Suivre la partition ci-dessous.
 
 </div>
 <div class="options__col" markdown="1">
-
-<div class="video"><iframe src="https://player.vimeo.com/video/290058067?badge=0&amp;autopause=0&amp;dnt=1" title="Mélodie spectrale – Camp musical Père-Lindsay" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
-
-Camp musical Père-Lindsay, Val-St-Côme, Québec, 2018
 
 #### Rétroaction/objectivation
 
