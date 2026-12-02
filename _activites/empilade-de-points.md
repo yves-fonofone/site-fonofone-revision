@@ -133,9 +133,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 </ol>
 
 </aside>
-</section>
+<div class="geste-banque__suite" markdown="1">
 
-### pour aller plus loin...
+### Pour aller plus loin...
 
 (partition, sections 3 et 4)
 
@@ -150,6 +150,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - *Perçoit-on encore les mouvements dans l'espace?*
 - *Est-ce qu'on perçoit encore la séparation entre les sons?*
 - *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue)?*
+
+</div>
+</section>
 
 ### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))
 

@@ -978,3 +978,5 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .geste-banque__banque .playlist--compacte li { grid-template-columns: minmax(0, 1fr) auto; padding: 3px 8px; row-gap: 0; font-size: 12.5px; } /* rangées resserrées : la banque se termine à la hauteur de la 3e puce */
 .fiche--fonofone .geste-banque__banque .playlist--compacte audio { grid-column: 1 / -1; width: 100%; height: 26px; }
 @media (max-width: 800px) { .fiche--fonofone .geste-banque { grid-template-columns: minmax(0, 1fr); } }
+.fiche--fonofone .geste-banque__suite { grid-column: 1 / -1; margin-top: 50px; } /* Pour aller plus loin, intégré au cadre du Geste initial */
+.fiche--fonofone .geste-banque__suite h3 { margin-top: 0; }
