@@ -99,6 +99,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - Terminer,  ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
 
 #### Rétroaction/objectivation
+{: .vert}
 
 - *A t-on répondu avec précision aux gestes de direction?*
 - *A t-on réussi à éliminer graduellement la portion de silence du son?*
@@ -143,6 +144,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 ![accu-2](../images/2018/04/accu-2.jpg)
 
 #### Rétroaction/objectivation
+{: .vert}
 
 - *A t-on répondu avec précision aux gestes de direction?*
 - *Que se passe t-il quand le son est très accéléré?*
