@@ -134,10 +134,12 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 </ol>
 
 </aside>
-<div class="geste-banque__suite">
-<div class="geste-banque__suite-texte" markdown="1">
+</section>
 
 ### Pour aller plus loin...
+
+<section class="encadre encadre--blanc geste-banque">
+<div class="geste-banque__principal" markdown="1">
 
 (partition, sections 3 et 4)
 
@@ -153,10 +155,9 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue) ?*
 
 </div>
-<div class="geste-banque__suite-audio">
-<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" class="audio-fonce"></audio>
-</div>
-</div>
+<aside class="geste-banque__audio">
+<audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3"></audio>
+</aside>
 </section>
 
 ### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))

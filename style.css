@@ -1001,3 +1001,6 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .cadre-fonce { background: #0e6f6a; border-color: #0e6f6a; color: #fff; }
 .fiche--fonofone .cadre-fonce h4, .fiche--fonofone .cadre-fonce .titre-audio h4 { color: #fff; }
 .fiche--fonofone .cadre-fonce a { color: #fff; background: none; text-decoration: underline; }
+.fiche--fonofone .geste-banque__audio { padding-top: 40px; } /* Pour aller plus loin : lecteur à droite, aligné sur la partition */
+.fiche--fonofone .geste-banque__audio audio { display: block; width: 100%; max-width: none; margin: 0; }
+@media (max-width: 800px) { .fiche--fonofone .geste-banque__audio { padding-top: 0; } }
