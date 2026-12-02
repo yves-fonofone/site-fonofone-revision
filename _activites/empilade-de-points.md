@@ -49,7 +49,7 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 ### Intentions pédagogiques
 
-- Familiariser les élèves avec une ou ou quelques-unes des notions suivantes : accélération, [rythme aléatoire](../lexique.html#rythme-aleatoire), verticalité-horizontalité, densité, [spatialisation](../lexique.html#spatialisation), [glissando](../lexique.html#glissando).
+- Familiariser les élèves avec une ou quelques-unes des notions suivantes : accélération, [rythme aléatoire](../lexique.html#rythme-aleatoire), verticalité-horizontalité, densité, [spatialisation](../lexique.html#spatialisation), [glissando](../lexique.html#glissando).
 - Amener les élèves à connaître les types d’attaque sonore : ferme, douce, sèche, avec résonance.
 - Améliorer la réponse des élèves aux gestes de direction.
 
@@ -95,15 +95,15 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 Chaque élève choisit librement un son dans la banque [accu-points].
 
 - L'enseignant commande les départs en pointant un élève à la fois en prenant son temps pour amener les élèves à être attentifs aux silences, aux jeux rythmiques aléatoires et aux effets d’espace. Par exemple, commencer par un son à gauche, puis à droite, puis au centre…
-- Quand tous les élèves sont entrés, au signe du chef l'élève déplace lentement le curseur de l'outil de sélection dans un mouvement vertical à gauche, du haut vers le bas, de façon à éliminer graduellement la portion de silence du son, ce qui permet de produire ainsi accélération rythmique.
-- Terminer,  ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
+- Quand tous les élèves sont entrés, au signe du chef l'élève déplace lentement le curseur de l'outil de sélection dans un mouvement vertical à gauche, du haut vers le bas, de façon à éliminer graduellement la portion de silence du son, ce qui permet ainsi de produire une accélération rythmique.
+- Terminer, ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
 
 #### Rétroaction/objectivation
 {: .vert}
 
-- *A t-on répondu avec précision aux gestes de direction?*
-- *A t-on réussi à éliminer graduellement la portion de silence du son?*
-- *L'effet de resserrement (accélération rythmique) était-il perceptible ?*
+- *A-t-on répondu avec précision aux gestes de direction ?*
+- *A-t-on réussi à éliminer graduellement la portion de silence du son ?*
+- *L'effet de resserrement (accélération rythmique) était-il perceptible ?*
 
 </div>
 <aside class="geste-banque__banque" markdown="1">
@@ -146,11 +146,11 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 #### Rétroaction/objectivation
 {: .vert}
 
-- *A t-on répondu avec précision aux gestes de direction?*
-- *Que se passe t-il quand le son est très accéléré?*
-- *Perçoit-on encore les mouvements dans l'espace?*
-- *Est-ce qu'on perçoit encore la séparation entre les sons?*
-- *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue)?*
+- *A-t-on répondu avec précision aux gestes de direction ?*
+- *Que se passe-t-il quand le son est très accéléré ?*
+- *Perçoit-on encore les mouvements dans l'espace ?*
+- *Est-ce qu'on perçoit encore la séparation entre les sons ?*
+- *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue) ?*
 
 </div>
 <div class="geste-banque__suite-audio">
@@ -172,9 +172,9 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 #### Rétroaction/objectivation
 
-- *Qu'est-ce qui différencie chacune des trois textures?* (1-granuleuse, itérative, 2.-très lisse et régulière, 3- motivique et en décalé).
-- *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres?* (La texture «bambous» est itérative et sèche, les deux autres sont lisses et plus douces...).
-- *Quelles sont les caractéristiques associatives communes aux trois textures?* (le registre, l'harmonie consonante autour d'une même fondamentale, la douceur...).
+- *Qu'est-ce qui différencie chacune des trois textures ?* (1. granuleuse, itérative ; 2. très lisse et régulière ; 3. motivique et en décalé).
+- *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres ?* (La texture « bambous » est itérative et sèche, les deux autres sont lisses et plus douces...).
+- *Quelles sont les caractéristiques associatives communes aux trois textures ?* (le registre, l'harmonie consonante autour d'une même fondamentale, la douceur...).
 
 </div>
 <aside class="texte-sons__sons">
@@ -207,13 +207,13 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 - Diviser le groupe en quelques équipes.
 - En s'inspirant des activités précédentes, chaque équipe est invitée à composer une courte pièce autour du procédé d'[accumulation](../lexique.html#accumulation) : déterminer les sons, le scénario, et mettre en place l'exécution. L'enseignant incite les élèves à non pas reproduire les activités dirigées précédentes, mais à faire preuve d'imagination et d'inventivité.
-- Puis, chaque équipe exécute sa réalisation devant l'ensemble du goupe.
+- Puis, chaque équipe exécute sa réalisation devant l'ensemble du groupe.
 
 #### Rétroaction/objectivation
 
-- *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident?*
-- *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment)?*
-- *Peut-on décrire l’intention? La forme?*
+- *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident ?*
+- *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment) ?*
+- *Peut-on décrire l’intention ? La forme ?*
 
 </div>
 <div class="options__large" markdown="1">
@@ -223,9 +223,9 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/accu-Lindsay.mp3"></audio>
 </div>
 
-Les élèves ont choisi  d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
+Les élèves ont choisi d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
 
-La forme de cette section B reprend donc, avec moins de densité,  le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
+La forme de cette section B reprend donc, avec moins de densité, le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
 
 </div>
 </section>
