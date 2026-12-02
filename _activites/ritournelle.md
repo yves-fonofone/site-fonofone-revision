@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: forme ternaire
+titre: Forme ternaire
 sous_titre: "(A - B - A')"
 discipline: musique-tablette
 categorie: Procédés de composition
