@@ -52,8 +52,8 @@ Opposition entre deux caractères
 
 Au terme de cette activité :
 
-- L’élève sera capable d’établir des liens entre ce qu’il a ressenti et ce qu’il a observé.
-- L’élève sera capable d’identifier ou de différencier des éléments de langage.
+- L’élève sera capable de créer une forme ternaire.
+- L’élève sera capable de différencier clairement le A et le B par opposition de caractères.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
