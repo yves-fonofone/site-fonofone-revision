@@ -96,15 +96,15 @@ Guidés par les gestes du chef, les élèves affinent leur perception des hauteu
 - L'enseignant (ou l'élève désigné pour diriger) commande d'abord l'entrée successive du son de l'onglet 1 [cosmique] non transposé, en s'assurant qu'il ne soit pas trop fort (*p à mp*). Ce son-pédale restera présent jusqu'à la fin.
 - Le chef pointe une ou l'autre des équipes dont tous les membres installent doucement leur son transposé par crescendo (outil volume).
 - L'enseignant pointe une autre équipe et dirige un mouvement de crescendo. Et ainsi de suite...
-- Quand il le juge à propos, l'enseignant fait baisser ou monter le son transposé de telle ou telle équipe pour installer des couleurs harmoniques qu'il juge intéressantes et les varier presqu'à l'infini (combinaison de 2, 3, 4 sons...).
+- Quand il le juge à propos, l'enseignant fait baisser ou monter le son transposé de telle ou telle équipe pour installer des couleurs harmoniques qu'il juge intéressantes et les varier presque à l'infini (combinaison de 2, 3, 4 sons...).
 
 </div>
 <div class="options__col" markdown="1">
 
 #### Rétroaction/objectivation
 
-- *Quels furent les meilleurs moments, quels furent les moins intéressants? Pourquoi?*
-- *Est-ce que les enchainements harmoniques ont été fluides?*
+- *Quels furent les meilleurs moments, quels furent les moins intéressants ? Pourquoi ?*
+- *Est-ce que les enchaînements harmoniques ont été fluides ?*
 - *Expliquer ce qu'est une trame, un son-pédale.*
 
 </div>
