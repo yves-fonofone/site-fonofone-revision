@@ -141,7 +141,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 ![accu-2](../images/2018/04/accu-2.jpg)
 
-<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3"></audio>
+<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" style="max-width: none"></audio>
 
 #### Rétroaction
 
