@@ -97,7 +97,7 @@ Au terme de cette activité :
 
 #### Mise en place
 
-- L'enseignant divise le groupe en quelques équipes (de quatre à six) et demande à chaque élève de choisir un son soutenu de son choix dans les banques *Fonofone*.
+- L'enseignant divise le groupe en quelques équipes (de quatre à six) et demande à chaque élève de choisir un son soutenu dans les banques *Fonofone*.
 
 #### Réalisation
 
@@ -112,11 +112,11 @@ Au terme de cette activité :
 
 #### Rétroaction
 
-- *les sons choisis  étaient-ils adéquats?*
-- *Étaient-ils de nature à bien se fusionner?* (Écouter et analyser les choix de chacun).
-- *Les crescendo/decrescendo  étaient-ils bien exécutés?*
-- *Le passage d'une équipe à l'autre s'est-il bien opéré ?* (beaux mouvements de fondu/enchaîné, sans trou).
-- *Les consignes de l’enseignant ont-elles été bien suivies?*
+- *Les sons choisis étaient-ils adéquats ?*
+- *Étaient-ils de nature à bien se fusionner ?* (Écouter et analyser les choix de chacun).
+- *Les crescendo/decrescendo étaient-ils bien exécutés ?*
+- *Le passage d'une équipe à l'autre s'est-il bien opéré ?* (beaux mouvements de fondu-enchaîné, sans trou).
+- *Les consignes de l’enseignant ont-elles été bien suivies ?*
 
 </div>
 <div class="options__col" markdown="1">
@@ -130,7 +130,7 @@ On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la 
 
 #### Rétroaction
 
-- *Laquelle des deux réalisations est la plus convaincante? Pourquoi?*
+- *Laquelle des deux réalisations est la plus convaincante ? Pourquoi ?*
 
 </div>
 </section>
