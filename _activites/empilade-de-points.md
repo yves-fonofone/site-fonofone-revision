@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: accumulation-points
+titre: Accumulation-points
 discipline: musique-tablette
 categorie: Procédés de composition
 ordre: 12
