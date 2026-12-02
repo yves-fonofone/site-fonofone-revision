@@ -32,8 +32,8 @@ Opposition entre deux caractères
 
 ## Intentions pédagogiques
 
-- Examiner un extrait musical au regard d’éléments de contenu.
-- Explorer le répertoire.
+- Développer la compréhension de la forme ternaire.
+- Développer les notions de contraste, d'opposition de caractère.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
