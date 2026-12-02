@@ -143,7 +143,13 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 <audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3"></audio>
 
-- **Objectivation : a t-on répondu avec précision aux gestes de direction? Que se passe t-il quand le son est très accéléré? Perçoit-on encore les mouvements dans l'espace? Est-ce qu'on perçoit encore la séparation entre les sons? Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue)?**
+#### Rétroaction
+
+- *A t-on répondu avec précision aux gestes de direction?*
+- *Que se passe t-il quand le son est très accéléré?*
+- *Perçoit-on encore les mouvements dans l'espace?*
+- *Est-ce qu'on perçoit encore la séparation entre les sons?*
+- *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue)?*
 
 ### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))
 
@@ -152,12 +158,12 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - Au bout du parcours des étapes 3 et 4, l'enseignant fait apparaître le son [tenue_sol_ré].
 - Puis, le son [mélopée].
 - Il peut ensuite faire des mouvements de bascule entre les trois couches sonores.
-- **Objectivation : qu'est-ce qui différencie chacune des trois textures?**  
- **(1-granuleuse, itérative, 2.-très lisse et régulière, 3- motivique et en décalé).**  
- **Qu'est-ce qui différencie la texture 1 (bambous) des deux autres?**  
- **(La texture «bambous» est itérative et sèche, les deux autres sont lisses et plus douces...).**  
- **Quelles sont les caractéristiques associatives communes aux trois textures?**  
- **(le registre, l'harmonie consonante autour d'une même fondamentale, la douceur...).**
+
+#### Rétroaction
+
+- *Qu'est-ce qui différencie chacune des trois textures?* (1-granuleuse, itérative, 2.-très lisse et régulière, 3- motivique et en décalé).
+- *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres?* (La texture «bambous» est itérative et sèche, les deux autres sont lisses et plus douces...).
+- *Quelles sont les caractéristiques associatives communes aux trois textures?* (le registre, l'harmonie consonante autour d'une même fondamentale, la douceur...).
 
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">tenue_sol_re</span> <span class="playlist__duree">0:05</span>
@@ -191,7 +197,12 @@ La forme de cette section B reprend donc, avec moins de densité,  le procédé
 - Diviser le groupe en quelques équipes.
 - En s'inspirant des activités précédentes, chaque équipe est invitée à composer une courte pièce autour du procédé d'[accumulation](../lexique.html#accumulation) : déterminer les sons, le scénario, et mettre en place l'exécution. L'enseignant incite les élèves à non pas reproduire les activités dirigées précédentes, mais à faire preuve d'imagination et d'inventivité.
 - Puis, chaque équipe exécute sa réalisation devant l'ensemble du goupe.
-- **Objectivation : dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident? Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment)? Peut-on décrire l’intention? La forme?**
+
+#### Rétroaction
+
+- *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident?*
+- *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment)?*
+- *Peut-on décrire l’intention? La forme?*
 
 </section>
 
