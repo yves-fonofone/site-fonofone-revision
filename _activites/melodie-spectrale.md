@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: mélodie spectrale
+titre: Mélodie spectrale
 discipline: musique-tablette
 categorie: Procédés de composition
 ordre: 14
