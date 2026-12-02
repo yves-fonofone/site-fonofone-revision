@@ -20,7 +20,9 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Opposition entre deux caractères
+Cette activité amène les élèves à comprendre la forme ternaire (A - B - A') en créant eux-mêmes une pièce fondée sur l'opposition entre deux caractères.
+
+Ils y explorent la notion de contraste : la section B doit se démarquer clairement de la section A, avant que le caractère initial revienne en A'. Les élèves apprennent ainsi à différencier les sections d'une pièce et à faire du contraste un moyen de construire une forme musicale.
 
 </div>
 </section>
