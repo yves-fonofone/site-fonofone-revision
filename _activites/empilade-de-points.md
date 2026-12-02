@@ -141,7 +141,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 ![accu-2](../images/2018/04/accu-2.jpg)
 
-<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" style="max-width: none"></audio>
+<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" class="audio-fonce" style="width: 100%; max-width: none"></audio>
 
 #### Rétroaction
 
@@ -170,9 +170,9 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">tenue_sol_re</span> <span class="playlist__duree">0:05</span>
-    <audio controls preload="none" src="../audio/activites/empilade-de-points/tenue_sol_re.mp3"></audio></li>
+    <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/tenue_sol_re.mp3"></audio></li>
   <li><span class="playlist__titre">mélopée</span> <span class="playlist__duree">0:05</span>
-    <audio controls preload="none" src="../audio/activites/empilade-de-points/melopee-4.mp3"></audio></li>
+    <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/melopee-4.mp3"></audio></li>
 </ol>
 
 ## Ouverture à la création
@@ -187,7 +187,7 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 #### Une réalisation d'un groupe de 20 jeunes, au *Camp Musical Père-Lindsay,* région de Lanaudière, Québec, été 2017
 
-<audio controls preload="none" src="../audio/activites/empilade-de-points/accu-Lindsay.mp3"></audio>
+<audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/accu-Lindsay.mp3"></audio>
 
 Les élèves ont choisi  d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
 

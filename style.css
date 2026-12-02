@@ -980,3 +980,5 @@ li.extrait p { margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .geste-banque { grid-template-columns: minmax(0, 1fr); } }
 .fiche--fonofone .geste-banque__suite { grid-column: 1 / -1; margin-top: 50px; } /* Pour aller plus loin, intégré au cadre du Geste initial */
 .fiche--fonofone .geste-banque__suite h3 { margin-top: 0; }
+/* Lecteurs audio à barre plus foncée, plus visibles (ex. Accumulation-points) */
+audio.audio-fonce::-webkit-media-controls-panel { background-color: #9fb0c0; }
