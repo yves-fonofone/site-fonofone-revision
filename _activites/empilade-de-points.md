@@ -133,15 +133,14 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 </ol>
 
 </aside>
-<div class="geste-banque__suite" markdown="1">
+<div class="geste-banque__suite">
+<div class="geste-banque__suite-texte" markdown="1">
 
 ### Pour aller plus loin...
 
 (partition, sections 3 et 4)
 
 ![accu-2](../images/2018/04/accu-2.jpg)
-
-<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" class="audio-fonce" style="width: 100%; max-width: none"></audio>
 
 #### Rétroaction
 
@@ -151,6 +150,10 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - *Est-ce qu'on perçoit encore la séparation entre les sons?*
 - *Est-ce qu'on est encore dans la verticalité ou plutôt dans l'horizontalité (ligne continue)?*
 
+</div>
+<div class="geste-banque__suite-audio">
+<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-2.mp3" class="audio-fonce"></audio>
+</div>
 </div>
 </section>
 
