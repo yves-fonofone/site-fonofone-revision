@@ -189,7 +189,8 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 ## Ouverture à la création
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
 #### Proposition 1
 
@@ -197,13 +198,8 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - Se mettre d'accord collectivement sur l'ordre d'apparition des nouveaux sons et sur la forme générale.
 - Exécuter la pièce (on peut faire diriger par un élève).
 
-#### Une réalisation d'un groupe de 20 jeunes, au *Camp Musical Père-Lindsay,* région de Lanaudière, Québec, été 2017
-
-<audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/accu-Lindsay.mp3"></audio>
-
-Les élèves ont choisi  d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
-
-La forme de cette section B reprend donc, avec moins de densité,  le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
+</div>
+<div class="options__col" markdown="1">
 
 #### Proposition 2
 
@@ -219,5 +215,18 @@ La forme de cette section B reprend donc, avec moins de densité,  le procédé
 - *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment)?*
 - *Peut-on décrire l’intention? La forme?*
 
+</div>
+<div class="options__large" markdown="1">
+
+<div class="titre-audio">
+<h4>Réalisation d'un groupe de 20 jeunes, <em>Camp Musical Père-Lindsay</em>, Val St-Côme, Québec, 2017</h4>
+<audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/accu-Lindsay.mp3"></audio>
+</div>
+
+Les élèves ont choisi  d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
+
+La forme de cette section B reprend donc, avec moins de densité,  le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
+
+</div>
 </section>
 

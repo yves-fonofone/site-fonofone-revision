@@ -991,3 +991,8 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .texte-sons__sons .playlist--compacte { max-width: none; margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .texte-sons { grid-template-columns: minmax(0, 1fr); padding: 0; } }
 .fiche--fonofone .geste-banque h4.vert { color: #05b7ae; } /* Rétroaction/objectivation en vert dans le cadre du Geste initial */
+/* Titre à gauche, lecteur audio à droite sur la même ligne (ex. Accumulation-points, Père-Lindsay) */
+.fiche--fonofone .titre-audio { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; align-items: center; margin-top: 18px; }
+.fiche--fonofone .titre-audio h4 { margin: 0; }
+.fiche--fonofone .titre-audio audio { width: 100%; max-width: none; margin: 0; }
+@media (max-width: 800px) { .fiche--fonofone .titre-audio { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
