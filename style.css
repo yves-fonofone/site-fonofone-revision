@@ -997,3 +997,7 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .titre-audio audio { width: 100%; max-width: none; margin: 0; }
 @media (max-width: 800px) { .fiche--fonofone .titre-audio { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
 .fiche--fonofone .titre-audio h4 { color: #222; } /* titre en noir (Père-Lindsay) */
+/* Cadre sur fond sarcelle foncé, texte blanc (ex. Accumulation-points, réalisation Père-Lindsay) */
+.fiche--fonofone .cadre-fonce { background: #0e6f6a; border-color: #0e6f6a; color: #fff; }
+.fiche--fonofone .cadre-fonce h4, .fiche--fonofone .cadre-fonce .titre-audio h4 { color: #fff; }
+.fiche--fonofone .cadre-fonce a { color: #fff; background: none; text-decoration: underline; }

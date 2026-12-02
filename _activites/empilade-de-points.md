@@ -218,7 +218,7 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--bloc cadre-fonce" markdown="1">
 
 <div class="titre-audio">
 <h4>Réalisation d'un groupe de 20 jeunes, <em>Camp Musical Père-Lindsay</em>, Val St-Côme, Québec, 2017</h4>
