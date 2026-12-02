@@ -79,6 +79,8 @@ Pièce réalisée en 1 heure d'atelier
 
 ## Cheminement
 
+<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+
 Durant la phase préparatoire d'exploration libre, un élève a transformé le son [E_arpège] en le ralentissant et en le transposant de deux octaves dans les graves à l'aide du variateur de hauteur-vitesse.
 
 - L'enseignant propose que ce motif serve de base ([ostinato](../lexique.html#ostinato)) et qu'il soit le fil conducteur.
@@ -104,8 +106,6 @@ On réfléchit collectivement à la suite. Proposition adoptée : que chacun cho
 
 - Au signal du chef, tous coupent leur son bruyant. On réalise alors que les sons de la section A n’ont jamais été interrompus, mais étaient masqués par la masse sonore de la section B.
 - Une élève propose d'ajouter le son [boîte à musique]. Idée acceptée et quelques élèves décident d'ajouter également ce son, en lecture droite ou inversée. À noter que ce son est dans la même tonalité majeure (autour de do) que l’arpège en [ostinato](../lexique.html#ostinato), toujours présent.
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
 #### Rétroaction/objectivation
 
