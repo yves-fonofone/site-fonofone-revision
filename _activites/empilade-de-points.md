@@ -87,7 +87,7 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 <div class="geste-banque__partition">
 <img src="{{ page.image | relative_url }}" alt="Partition, sections 1 et 2 : préparation, entrées graduelles sur signe du chef, puis enlever lentement le silence">
-<audio controls preload="none" src="../audio/activites/empilade-de-points/empilade-1.mp3"></audio>
+<audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/empilade-1.mp3"></audio>
 </div>
 
 École Au-Coeur-des-Monts, St-Pie, Québec, août 2017
