@@ -180,9 +180,9 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 <aside class="texte-sons__sons">
 <ol class="playlist playlist--compacte">
   <li><span class="playlist__titre">tenue_sol_re</span> <span class="playlist__duree">0:05</span>
-    <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/tenue_sol_re.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/empilade-de-points/tenue_sol_re.mp3"></audio></li>
   <li><span class="playlist__titre">mélopée</span> <span class="playlist__duree">0:05</span>
-    <audio class="audio-fonce" controls preload="none" src="../audio/activites/empilade-de-points/melopee-4.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/empilade-de-points/melopee-4.mp3"></audio></li>
 </ol>
 </aside>
 </section>
