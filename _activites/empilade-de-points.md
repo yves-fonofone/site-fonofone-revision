@@ -162,8 +162,8 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 ### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))
 
-<section class="texte-sons">
-<div class="texte-sons__texte" markdown="1">
+<section class="encadre encadre--blanc geste-banque">
+<div class="geste-banque__principal" markdown="1">
 
 En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 les sons [tenue_sol_ré] et [mélopée].
 
@@ -172,6 +172,7 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - Il peut ensuite faire des mouvements de bascule entre les trois couches sonores.
 
 #### Rétroaction/objectivation
+{: .vert}
 
 - *Qu'est-ce qui différencie chacune des trois textures ?* (1. granuleuse, itérative ; 2. très lisse et régulière ; 3. motivique et en décalé).
 - *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres ?* (La texture « bambous » est itérative et sèche, les deux autres sont lisses et plus douces...).
