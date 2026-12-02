@@ -98,7 +98,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 - Quand tous les élèves sont entrés, au signe du chef l'élève déplace lentement le curseur de l'outil de sélection dans un mouvement vertical à gauche, du haut vers le bas, de façon à éliminer graduellement la portion de silence du son, ce qui permet de produire ainsi accélération rythmique.
 - Terminer,  ou trouver collectivement une suite, ou réaliser les étapes 3 et 4.
 
-#### Rétroaction
+#### Rétroaction/objectivation
 
 - *A t-on répondu avec précision aux gestes de direction?*
 - *A t-on réussi à éliminer graduellement la portion de silence du son?*
@@ -142,7 +142,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 
 ![accu-2](../images/2018/04/accu-2.jpg)
 
-#### Rétroaction
+#### Rétroaction/objectivation
 
 - *A t-on répondu avec précision aux gestes de direction?*
 - *Que se passe t-il quand le son est très accéléré?*
@@ -165,7 +165,7 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 - Puis, le son [mélopée].
 - Il peut ensuite faire des mouvements de bascule entre les trois couches sonores.
 
-#### Rétroaction
+#### Rétroaction/objectivation
 
 - *Qu'est-ce qui différencie chacune des trois textures?* (1-granuleuse, itérative, 2.-très lisse et régulière, 3- motivique et en décalé).
 - *Qu'est-ce qui différencie la texture 1 (bambous) des deux autres?* (La texture «bambous» est itérative et sèche, les deux autres sont lisses et plus douces...).
@@ -204,7 +204,7 @@ La forme de cette section B reprend donc, avec moins de densité,  le procédé
 - En s'inspirant des activités précédentes, chaque équipe est invitée à composer une courte pièce autour du procédé d'[accumulation](../lexique.html#accumulation) : déterminer les sons, le scénario, et mettre en place l'exécution. L'enseignant incite les élèves à non pas reproduire les activités dirigées précédentes, mais à faire preuve d'imagination et d'inventivité.
 - Puis, chaque équipe exécute sa réalisation devant l'ensemble du goupe.
 
-#### Rétroaction
+#### Rétroaction/objectivation
 
 - *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident?*
 - *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment)?*
