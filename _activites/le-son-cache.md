@@ -19,8 +19,8 @@ etiquette: "Musique-tablette"
 
 <section class="fiche-intro">
 <ul class="fiche-chapeau">
-<li>Réalisation individuelle ou au TNI</li>
 <li>À partir du 1er cycle du primaire</li>
+<li>Réalisation individuelle ou au TNI</li>
 <li>15 minutes</li>
 </ul>
 <img src="../images/2018/04/genoux.jpg" alt="Élèves assis côte à côte, tablette sur les genoux" style="display: block; width: 100%; height: auto; margin: 0">
