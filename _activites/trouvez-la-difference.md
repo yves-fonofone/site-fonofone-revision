@@ -31,7 +31,7 @@ Télécharger les deux activités, mais téléverser uniquement la version «&nb
 </section>
 
 <div style="display: flex; align-items: center; gap: 20px; margin: 0 0 24px">
-<img src="https://fonofone.org/wp-content/uploads/2018/04/trouvez-la-difference.png" alt="Code QR de l'activité" width="110" style="flex: none">
+<img src="../images/qr/qr-trouvez-la-difference.png" alt="Code QR de l'activité" width="110" style="flex: none">
 <p style="margin: 0">À l'aide du code QR, vous pouvez projeter l'activité au tableau numérique interactif.</p>
 </div>
 
