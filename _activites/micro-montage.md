@@ -5,66 +5,120 @@ discipline: musique-tablette
 categorie: Procédés de composition
 ordre: 16
 gratuite: true
-realisation: "Travail individuel, puis collectif"
+niveau: "À partir du 3e cycle du primaire"
+realisation: "Réalisation individuelle et en collectif"
+duree: "1 période"
 mise_en_page: fonofone
 etiquette: "Musique-tablette"
 ---
 
+## Description
+
+<section class="encadre encadre--blanc encadre--description" markdown="1">
+<div class="encadre__texte" markdown="1">
+
+Cette activité initie les élèves au [micro-montage](../lexique.html#micro-montage) : en enchaînant très rapidement deux ou trois sons différents, chacun fabrique un nouvel objet sonore.
+
+Les élèves y affinent leur discrimination auditive et leur habileté à improviser des gestes, puis mettent leurs réalisations en commun dans un petit jeu d'improvisation dirigé.
+
+Activité connexe : [Explosions](eclats.html)
+
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
+
+</div>
+</section>
+
 {% include consoles.html %}
 
-## Contenu principal : objet sonore hybride
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
 
-### Objectif pédagogique
+## Intentions pédagogiques
 
-L'élève est capable de combiner deux ou trois sons différents afin de fabriquer un nouveau son par enchaînement très serré.
-
-### Intentions pédagogiques
-
-- Familiariser les élèves avec le concept de micro-montage.
-- L'élève développe son habileté à créer des séquences-jeu (gestes improvisés).
+- Familiariser les élèves avec le concept de [micro-montage](../lexique.html#micro-montage).
+- Développer l'habileté à créer des séquences-jeu (gestes improvisés).
 - Améliorer la discrimination auditive des élèves.
-- Améliorer la dextérité des élèves (lecture en piqué et mélangeur).
+
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
+
+### Niveau suggéré
+
+- À partir du 3e cycle du primaire
+
+</aside>
+</section>
+
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
+
+## Objectifs d'apprentissage
+
+Au terme de cette activité :
+
+- L'élève sera capable de combiner deux ou trois sons différents afin de fabriquer un nouveau son par enchaînement très serré.
+
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
+
+### Savoirs essentiels
+
+- Éléments de langage relatifs à l'intensité, au timbre, au contraste
+- Notions d'horizontalité/verticalité
+- Compréhension du timbre
+
+</aside>
+</section>
 
 ## Outils
 
-[![](../images/divers/outil-mixeur.png) mélangeur](../outils.html)
+<section class="encadre encadre--blanc outils-photo outils-photo--serre">
+<div class="outils-photo__liste">
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-pique.png" alt="">lecture en piqué</a>
+</div>
+</section>
 
-[![](../images/divers/outil-pique.png) lecture en piqué](../outils.html)
+<h2 id="realisation">Suggestion de réalisation</h2>
 
-## Déroulement
+<section class="encadre encadre--blanc encadre--options">
+<div class="options__col" markdown="1">
 
-### [travail individuel]
+#### Individuelle
 
-- L'enseignant analyse avec les élèves les deux exemples de micro-montage et s'assure que tous ont compris la démarche de réalisation, du choix des sons jusqu'à l'enregistrement.
-- L'enseignant demande à chacun de réaliser un premier micro-montage. Il écoute individuellement les réalisations des élèves, à mesure qu'ils ont terminé. S'il est satisfait du résultat, il peut demander à l'élève d'en produire un nouveau.
-- Quand la période de temps allouée est terminée, on passe à l'écoute collective des réalisations.
-- **Objectivation : est-ce que les réalisations respectent les critères de réussite du micro-montage (production d'un nouveau son hybride) ? Est-ce qu'on perçoit les trois sons d'origine ? Forment-ils un bloc compact ou une phrase serrée ? Quelle est la « valeur ajoutée » par rapport aux sons d'origine ?**
+- L'enseignant analyse avec les élèves les deux exemples de [micro-montage](../lexique.html#micro-montage) et s'assure que tous ont compris la démarche de réalisation, du choix des sons jusqu'à l'enregistrement.
+- L'enseignant demande à chacun de réaliser un premier micro-montage. Il écoute individuellement les réalisations des élèves, à mesure qu'ils ont terminé.
 
-### [travail collectif]
+#### Petit jeu d'improvisation
 
-Cette étape peut donner lieu à l'exploration de la notion de verticalité :
+- L'enseignant (ou un élève) dirige le déclenchement des micro-montages en pointant aléatoirement tel ou tel élève, ou plusieurs simultanément.
 
-- L'enseignant divise le groupe en petites équipes de 2 ou 3 élèves.
-- L'enseignant (ou un élève) dirige librement le déclenchement des micro-montages réalisés en pointant tour à tour ou simultanément les équipes.
+</div>
+<div class="options__col" markdown="1">
 
-### Exemples de micro-montages
+#### Rétroaction/objectivation
+
+- *Est-ce que les réalisations respectent les critères de réussite du micro-montage (production d'un nouveau son hybride)&nbsp;?*
+- *Est-ce qu'on perçoit les trois sons d'origine&nbsp;? Forment-ils un bloc compact ou une phrase serrée&nbsp;?*
+- *Quelle est la «&nbsp;valeur ajoutée&nbsp;» par rapport aux sons d'origine&nbsp;?*
+
+#### Exemples de micro-montages
 
 - [Hé !](../trucs/he.html)
 - [piano-train](../trucs/463.html)
 
-## Activités connexes
-
-[éclats](eclats.html)
+</div>
+</section>
 
 ## Ouverture à la création
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--bloc cadre-fonce cadre-fonce--bleu" markdown="1">
 
-Concevoir une pièce fondée sur l'opposition entre une trame de sons continus et des interventions verticales et brèves (les micro-montages réalisés précédemment) qui viennent l'entrecouper (peut-être de plus en plus jusqu'à occuper tout l'espace...).
+- Demander aux élèves de créer, ou de trouver dans les banques de sons, un son tenu doux.
+- Collectivement, concevoir une pièce fondée sur l'opposition entre une trame continue de sons doux et des éclats verticaux (les micro-montages réalisés préalablement) qui viennent l'entrecouper.
 
-### Exemples du répertoire
+Exemple du répertoire :
 
-« [The Unanswered Question](https://www.youtube.com/watch?v=vXD4tIp59L0) », du compositeur américain [Charles Ives](https://fr.wikipedia.org/wiki/Charles_Ives), qui illustre bien l'approche formelle consistant à opposer deux discours qui cheminent en parallèle.
+«&nbsp;[The Unanswered Question](https://www.youtube.com/watch?v=vXD4tIp59L0)&nbsp;», du compositeur américain [Charles Ives](https://fr.wikipedia.org/wiki/Charles_Ives), qui illustre bien l'approche formelle consistant à opposer deux discours qui cheminent en parallèle.
 
 </section>
-
