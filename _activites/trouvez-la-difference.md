@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: "trouvez la différence-prof"
+titre: "Trouvez la différence"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
