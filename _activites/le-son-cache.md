@@ -1,6 +1,6 @@
 ---
 titre_bas: true
-titre: "intrus"
+titre: "Intrus"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
