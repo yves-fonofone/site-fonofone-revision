@@ -31,8 +31,6 @@ L'élève est capable de combiner deux ou trois sons différents afin de fabriqu
 
 [![](../images/divers/outil-pique.png) lecture en piqué](../outils.html)
 
-![](../images/2018/04/pique-mixeur-1.png)
-
 ## Déroulement
 
 ### [travail individuel]
