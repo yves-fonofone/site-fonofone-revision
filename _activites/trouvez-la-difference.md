@@ -21,7 +21,7 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Jeu de formation auditive consistant à saisir la différence entre un son original (**Trouvez la différence-enseignant**) et sa copie légèrement modifiée (**[Trouvez la différence-élèves](trouvez-la-difference-e.html)**).
+Jeu de formation auditive consistant à saisir la différence entre un son original et sa copie légèrement modifiée.
 
 Dans l'application Fonofone, en mode Maestro, vous devez charger la version enseignant (trouvez la différence-prof) et la version élèves ([trouvez la différence-élèves](trouvez-la-difference-e.html)). La version «&nbsp;enseignant&nbsp;» contient toute l'information requise pour le jeu. La version «&nbsp;élèves&nbsp;» contient uniquement les sons modifiés. Une fois téléchargée dans votre tablette, vous pourrez téléverser celle-ci dans les tablettes de vos élèves.
 
