@@ -30,10 +30,7 @@ Télécharger les deux activités, mais téléverser uniquement la version «&nb
 </div>
 </section>
 
-<div style="display: flex; align-items: center; gap: 20px; margin: 0 0 24px">
-<img src="../images/qr/qr-trouvez-la-difference.png" alt="Code QR de l'activité" width="110" style="flex: none">
-<p style="margin: 0">À l'aide du code QR, vous pouvez projeter l'activité au tableau numérique interactif.</p>
-</div>
+<img src="../images/qr/qr-trouvez-la-difference.png" alt="Code QR de l'activité" width="110" style="display: block; margin: 24px 0 24px">
 
 {% include consoles.html %}
 
