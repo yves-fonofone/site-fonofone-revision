@@ -21,7 +21,9 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Créer un effet de [masque](../lexique.html#masque), chaos, rupture et contraste.
+Cette activité collective initie les élèves au procédé de [masque](../lexique.html#masque) : un son doux et calme est d'abord caché par un son bruiteux et fort, puis révélé par l'arrêt brusque de ce dernier.
+
+En passant ainsi du chaos au calme, les élèves découvrent les procédés de rupture et de contraste, apprennent à différencier des sons et des climats opposés, et affinent leur réponse aux gestes de direction.
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
