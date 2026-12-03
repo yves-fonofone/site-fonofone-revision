@@ -87,58 +87,58 @@ Au terme de cette activité, l'élève sera capable :
 <h4>Sons originaux (enseignant)</h4>
 <ol class="playlist playlist--empilee">
   <li><span class="playlist__titre">P_arpege</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_arpege.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_arpege.mp3"></audio></li>
   <li><span class="playlist__titre">P_attq_b_mus</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_attq_b_mus.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_attq_b_mus.mp3"></audio></li>
   <li><span class="playlist__titre">P_attq_grain</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_attq_grain.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_attq_grain.mp3"></audio></li>
   <li><span class="playlist__titre">P_balle_iter</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_balle_iter.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_balle_iter.mp3"></audio></li>
   <li><span class="playlist__titre">P_beat_electro</span> <span class="playlist__duree">0:04</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_beat_electro.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_beat_electro.mp3"></audio></li>
   <li><span class="playlist__titre">P_biououip</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_biououip.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_biououip.mp3"></audio></li>
   <li><span class="playlist__titre">P_bonjour</span> <span class="playlist__duree">0:03</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_bonjour.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_bonjour.mp3"></audio></li>
   <li><span class="playlist__titre">P_cloch</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_cloch_sol.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_cloch_sol.mp3"></audio></li>
   <li><span class="playlist__titre">P_crapaud</span> <span class="playlist__duree">0:01</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_crapaud.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_crapaud.mp3"></audio></li>
   <li><span class="playlist__titre">P_glis-desc-mel</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_glis-desc-mel.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_glis-desc-mel.mp3"></audio></li>
   <li><span class="playlist__titre">P_p-pong</span> <span class="playlist__duree">0:04</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_p-pong.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_p-pong.mp3"></audio></li>
   <li><span class="playlist__titre">P_poule</span> <span class="playlist__duree">0:03</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/P_poule.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/P_poule.mp3"></audio></li>
 </ol>
 </div>
 <div class="options__col">
 <h4>Sons modifiés (élèves)</h4>
 <ol class="playlist playlist--empilee">
   <li><span class="playlist__titre">E_arpege</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_arpege.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_arpege.mp3"></audio></li>
   <li><span class="playlist__titre">E_attq_b_mus</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_attq_b_mus.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_attq_b_mus.mp3"></audio></li>
   <li><span class="playlist__titre">E_attq_grain</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_attq_grain.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_attq_grain.mp3"></audio></li>
   <li><span class="playlist__titre">E_balle_ite</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_balle_ite.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_balle_ite.mp3"></audio></li>
   <li><span class="playlist__titre">E_beat_electro</span> <span class="playlist__duree">0:04</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_beat_electro.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_beat_electro.mp3"></audio></li>
   <li><span class="playlist__titre">E_biououip</span> <span class="playlist__duree">0:03</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_biououip.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_biououip.mp3"></audio></li>
   <li><span class="playlist__titre">E_bonjour</span> <span class="playlist__duree">0:03</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_bonjour.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_bonjour.mp3"></audio></li>
   <li><span class="playlist__titre">E_cloch</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_cloch_sol.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_cloch_sol.mp3"></audio></li>
   <li><span class="playlist__titre">E_crapaud</span> <span class="playlist__duree">0:01</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_crapaud.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_crapaud.mp3"></audio></li>
   <li><span class="playlist__titre">E_glis-desc-mel</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_glis-desc-mel.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_glis-desc-mel.mp3"></audio></li>
   <li><span class="playlist__titre">E_p-pong</span> <span class="playlist__duree">0:04</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_p-pong.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_p-pong.mp3"></audio></li>
   <li><span class="playlist__titre">E_poule</span> <span class="playlist__duree">0:02</span>
-    <audio controls preload="none" src="https://fonofone.org/wp-content/uploads/2018/04/E_poule.mp3"></audio></li>
+    <audio controls preload="none" src="../audio/activites/trouvez-la-difference/E_poule.mp3"></audio></li>
 </ol>
 </div>
 <div class="options__col">
