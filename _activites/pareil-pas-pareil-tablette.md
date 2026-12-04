@@ -23,6 +23,10 @@ etiquette: "Musique-tablette"
 
 ### Association/opposition entre les sons
 
+À partir d'un son modèle, les élèves choisissent un son qui lui ressemble et un autre qui s'y oppose, puis justifient leurs choix devant la classe.
+
+Ils découvrent ainsi qu'un même son peut être perçu et exploité de différentes manières selon le trait distinctif retenu (hauteur, timbre, rythme, profil dynamique...). L'activité affine leur discrimination auditive et les amène à décrire les sons avec un vocabulaire musical de plus en plus précis.
+
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Réalisation</a></h4>
 
 </div>
