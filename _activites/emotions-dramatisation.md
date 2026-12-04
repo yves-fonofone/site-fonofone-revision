@@ -4,6 +4,7 @@ discipline: art-dramatique
 categorie: Langage dramatique
 ordre: 5
 image: /images/2023/03/fiche-equipe-300x179.png
+tuile_sans_image: true
 console_nom: Fono-image
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679931875.fnmg
 qr_code: /images/2023/01/histoire-emotions.png
