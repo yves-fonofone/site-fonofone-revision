@@ -20,17 +20,18 @@ etiquette: "Art dramatique"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
+<section class="encadre encadre--description encadre--description-video encadre--description-aligne" markdown="1">
 <div class="encadre__texte" markdown="1">
 
 Autour du thème du banc public, cette activité permet à l’élève d’explorer un personnage en interaction avec les autres élèves et en réaction au parcours sonore sur la console Fono-image.
 
 [< Propositions de réalisation](#realisation)
 
-École de L'Altitude, Pierrefonds, Québec
-
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<div class="video"><iframe src="https://player.vimeo.com/video/816367573?h=fbf5ce9475&amp;badge=0&amp;autopause=0&amp;dnt=1" title="Banc public – École de L'Altitude" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<figcaption>École de L'Altitude, Pierrefonds, Québec</figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
