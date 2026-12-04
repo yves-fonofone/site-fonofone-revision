@@ -8,7 +8,7 @@ auteurs: Francis Lépine, enseignant en art dramatique et cinéma. L'image a ét
   par Karine Blanchette, enseignante en arts plastiques.
 realisation: Réalisation en équipe
 niveau: À partir du 3e cycle du primaire
-duree: 2 périodes Tableau numérique interactif requis
+duree: "2 périodes<br>Tableau numérique interactif requis"
 qr_code: /images/qr/qr-banc-public.png
 console_nom: Fono-image
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1683747698.fnmg
