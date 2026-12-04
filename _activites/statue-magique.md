@@ -12,6 +12,7 @@ niveau: "À partir du 1er cycle du primaire"
 realisation: "Réalisation collective ou en équipe"
 duree: "1 ou 2 périodes"
 mise_en_page: fonofone
+sans_chapeau: true
 bandeau: /images/bandeaux/danseuses.jpg
 etiquette: "Danse"
 ---
