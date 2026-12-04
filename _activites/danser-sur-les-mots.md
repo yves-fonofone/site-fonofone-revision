@@ -146,16 +146,16 @@ Nécessite de la part des enseignant.es et des élèves une connaissance approfo
 
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<div class="options__col" markdown="1">
 
 #### Préparation
 
 - En collaboration avec l'enseignant.e de danse, l’enseignant·e de français détermine la stratégie pour l'écriture et le choix des poèmes. Piste :  
  Dans chaque équipe, les élèves lisent et analysent le poème écrit par chacun des membres. Puis, les membres de l'équipe s'entendent pour choisir l'un des poèmes ou en recomposent un nouveau à partir de fragments de tirés de chaque poème.
 
-</section>
 
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+</div>
 <div class="options__col" markdown="1">
 
 #### Réalisation
