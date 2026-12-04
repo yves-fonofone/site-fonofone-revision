@@ -9,7 +9,7 @@
 {%- assign groupe = acts | where: "categorie", rubrique -%}
 {%- if groupe.size > 0 %}
 <h2>{{ rubrique }}</h2>
-<div class="tiles">
+<div class="tiles{% if page.tuiles_hauteur_libre %} tiles--hauteur-libre{% endif %}">
 {%- for a in groupe %}
 {% include tuile.html activite=a %}
 {%- endfor %}
@@ -22,7 +22,7 @@
 {%- endfor -%}
 {%- if autres.size > 0 %}
 <h2>Autres activités</h2>
-<div class="tiles">
+<div class="tiles{% if page.tuiles_hauteur_libre %} tiles--hauteur-libre{% endif %}">
 {%- for a in autres %}
 {% include tuile.html activite=a %}
 {%- endfor %}

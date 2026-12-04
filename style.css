@@ -1025,3 +1025,5 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 @media (min-width: 901px) {
   .fiche--fonofone .encadre--description-aligne { grid-template-columns: calc((100% + 16px) * 2 / 3 - 24px) 1fr; column-gap: 32px; padding-left: 24px; padding-right: 24px; }
 }
+/* Tuile sans image à côté d'une tuile avec image : garde sa hauteur naturelle (ex. Les émotions, page Art dramatique) */
+.tiles--hauteur-libre:has(> .tile img) > .tile:not(:has(img)) { align-self: start; }
