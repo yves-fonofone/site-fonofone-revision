@@ -86,17 +86,17 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-[<Shakespeare](https://fr.wikipedia.org/wiki/William_Shakespeare)
+[<Shakespeare](https://fr.wikipedia.org/wiki/William_Shakespeare){:target="_blank" rel="noopener"}
 
-[< Roméo et Juliette](https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette)
+[< Roméo et Juliette](https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette){:target="_blank" rel="noopener"}
 
-[< Hamlet](https://fr.wikipedia.org/wiki/Hamlet)
+[< Hamlet](https://fr.wikipedia.org/wiki/Hamlet){:target="_blank" rel="noopener"}
 
-[< Mesure pour mesure](https://fr.wikipedia.org/wiki/Mesure_pour_mesure)
+[< Mesure pour mesure](https://fr.wikipedia.org/wiki/Mesure_pour_mesure){:target="_blank" rel="noopener"}
 
-[< Macbeth](https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare))
+[< Macbeth](https://fr.wikipedia.org/wiki/Macbeth_(Shakespeare)){:target="_blank" rel="noopener"}
 
-[< Augusto Boal](https://etincelle-theatre-forum.com/a-lorigine-du-theatre-forum-augusto-boal/)
+[< Augusto Boal](https://etincelle-theatre-forum.com/a-lorigine-du-theatre-forum-augusto-boal/){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -108,12 +108,12 @@ Au terme de cette activité:
 
 - Présenter très sommairement Augusto Boal.
 
-- Présenter la technique du théâtre-image développée par Boal  (Voir le document d'accompagnement : < [***L’oppression-Shakespeare***](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf)
+- Présenter la technique du théâtre-image développée par Boal  (Voir le document d'accompagnement : < [***L’oppression-Shakespeare***](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf){:target="_blank" rel="noopener"}
 
-- Animer l’exercice :  *Les sculptures humaines (* Voir le document : < [***L’oppression-Shakespeare***](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf)
-- Présenter sommairement Shakespeare et le théâtre élisabéthain (document < *[L’oppression-Shakespeare](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf))*
+- Animer l’exercice :  *Les sculptures humaines (* Voir le document : < [***L’oppression-Shakespeare***](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf){:target="_blank" rel="noopener"}
+- Présenter sommairement Shakespeare et le théâtre élisabéthain (document < *[L’oppression-Shakespeare](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf){:target="_blank" rel="noopener"})*
 
-On devra consacrer une bonne partie de période à la démonstration de l'application web Fonofone (Fono-image et mini-studio Fonofone). On pourra s'appuyer sur les différents tutoriels offerts [**ici**](https://fonofone.org/art-dramatique/jeux-dinitiation/)et également sur la page tutoriel de la.
+On devra consacrer une bonne partie de période à la démonstration de l'application web Fonofone (Fono-image et mini-studio Fonofone). On pourra s'appuyer sur les différents tutoriels offerts [**ici**](https://fonofone.org/art-dramatique/jeux-dinitiation/){:target="_blank" rel="noopener"}et également sur la page tutoriel de la.
 
 </section>
 
@@ -143,9 +143,9 @@ On devra consacrer une bonne partie de période à la démonstration de l'applic
 - On ajoute des effets de chœur (répétitions de bout de réplique, ajouts de voix, modulation (cris, murmures), onomatopées, etc.)
 - On réalise la captation sonore du texte de la tirade et de tous les éléments de chœur.
 - On ouvre l’application web Fono-image et on y insère les photos et les sons vocaux enregistrés. 
-- Au besoin, utiliser les outils du [**mini-studio Fonofone**](../outils.html) pour modifier les effets de chœur.  
+- Au besoin, utiliser les outils du [**mini-studio Fonofone**](../outils.html){:target="_blank" rel="noopener"} pour modifier les effets de chœur.  
  *(Astuce : on peut insérer le même effet de chœur plusieurs fois, mais le traiter différemment, par exemple en variant la hauteur).*
-- Mettre en scène (orchestrer) un parcours sonore  pour la présentation devant la classe (il peut être [**automatisé**](https://fonofone.org/activite/automatisation/)).
+- Mettre en scène (orchestrer) un parcours sonore  pour la présentation devant la classe (il peut être [**automatisé**](https://fonofone.org/activite/automatisation/){:target="_blank" rel="noopener"}).
 - Chaque équipe présente au TNI sa réalisation devant le groupe.
 
 </div>
@@ -163,8 +163,8 @@ On devra consacrer une bonne partie de période à la démonstration de l'applic
 
 Voir les documents :
 
-- [**L’oppression-Shakespeare**](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf)
-- [**Grille 2e cycle secondaire**](../documents/2024/12/grille-2e-cycle-secondaire.pdf)
+- [**L’oppression-Shakespeare**](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf){:target="_blank" rel="noopener"}
+- [**Grille 2e cycle secondaire**](../documents/2024/12/grille-2e-cycle-secondaire.pdf){:target="_blank" rel="noopener"}
 
 </div>
 </section>
