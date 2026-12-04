@@ -23,10 +23,6 @@ etiquette: "Danse"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation collective ou en équipe 
-- À partir du 2e cycle du primaire
-- De 1 ou 4 périodes
-
 **Mise en situation**  
  *Un terrible virus, le* MD2023 X *, a provoqué une pandémie mondiale. Le docteur Terreur pense avoir trouvé le remède miracle  permettant enfin aux personnes atteintes de retourner sans crainte à leur quotidien. Or,  il s'avère que certains sons de l'environnement provoquent chez ces personnes d'étranges comportements...*
 
