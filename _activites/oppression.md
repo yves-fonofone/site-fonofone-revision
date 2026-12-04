@@ -158,17 +158,14 @@ On devra consacrer une bonne partie de période à la démonstration de l'applic
 - Es-tu satisfait du parcours (déroulement de l'histoire) réalisé sur le Fono-image?
 - *Si tu as utilisé des accessoires, en quoi ont-ils contribué à exprimer les personnages?*
 
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Critères ou grille d'évaluation
+{: style="margin-top: 36px"}
 
 Voir les documents :
 
 - [**L’oppression-Shakespeare**](../documents/2024/12/theatre-loppression-shakespeare-accompagnement.pdf)
 - [**Grille 2e cycle secondaire**](../documents/2024/12/grille-2e-cycle-secondaire.pdf)
 
+</div>
 </section>
 
