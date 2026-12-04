@@ -151,6 +151,10 @@ Voir : [**Grille d'évaluation**](../documents/2023/04/vol-au-musee-grille-eval.
 
 ## Pour aller plus loin
 
+<section class="encadre encadre--blanc encadre--bloc cadre-fonce cadre-fonce--bleu" markdown="1">
+
 Pour élèves déjà bien initiés aux outils Fono-image et Fonofone :
 
-- L'équipe invente une histoire à partir d'un thème de son choix et élabore le F *ono-image*  approprié (choix d'une image et des sons  à partir des banques Fonofone ou de la banque des archives des effets sonores de la BBC).
+- L'équipe invente une histoire à partir d'un thème de son choix et élabore le *Fono-image* approprié (choix d'une image et des sons  à partir des banques Fonofone ou de la banque des archives des effets sonores de la BBC).
+
+</section>
