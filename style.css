@@ -1012,3 +1012,6 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .playlist--empilee li { grid-template-columns: minmax(0, 1fr) auto 130px; gap: 6px; padding: 2px 8px; align-items: center; }
 .prose .fiche--fonofone .playlist--empilee audio, .fiche--fonofone .playlist--empilee audio { grid-column: auto; width: 130px; height: 26px; }
 .fiche--fonofone .fiche-contenu ol.reponses { margin: 12px 0; padding-left: 24px; line-height: 1.9; }
+/* Volet numéroté dans un cadre de réalisation : grand chiffre saumon + titre (ex. Promenade en forêt) */
+.fiche--fonofone h3.volet { display: flex; align-items: baseline; gap: 14px; margin: 28px 0 0; font-size: 22px; }
+.fiche--fonofone h3.volet .volet__num { font-size: 52px; line-height: 1; color: #f39a8b; font-weight: 600; }

@@ -5,9 +5,9 @@ discipline: musique-tablette
 section: projets
 categorie: "Projets disciplinaires"
 ordre: 1
-realisation: "Réalisation collective"
-niveau: "Du 1er cycle primaire au 2e cycle secondaire"
-duree: "De 1 à 3 périodes (selon l’option)"
+niveau: "À partir du 3e cycle du primaire"
+realisation: "Réalisation en équipe"
+duree: "De 1 à 4 périodes"
 image: "/images/2018/06/capture-decran-2019-08-21-a-17-41-22.png"
 gratuite: true
 source: https://fonofone.org/activite/la-foret-etrange/
@@ -16,84 +16,145 @@ bandeau: /images/bandeaux/capture-decran-2019-08-21-a-17-41-22.jpg
 etiquette: "Musique-tablette"
 ---
 
+## Description
+
+<section class="encadre encadre--blanc encadre--description" markdown="1">
+<div class="encadre__texte" markdown="1">
+
+#### Création libre autour du thème de la forêt
+
+En deux volets, selon le temps dont on dispose et le niveau de connaissance de Fonofone du groupe :
+
+1. composition d'une pièce descriptive (représentation réaliste avec des sons de la nature) ;
+2. composition d'une pièce imaginaire à partir des sons réalistes transposés et/ou de sons inventés.
+
+Cette création amènera les élèves à développer leur sens de la forme et leur créativité. Elle leur permettra également d'améliorer leur capacité de collaboration en équipe.
+
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Réalisation</a></h4>
+
+</div>
+</section>
+
 {% include consoles.html %}
 
-## Contenu principal : fondu enchaîné
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
 
-### Objectifs pédagogiques
+## Intentions pédagogiques
 
-- L’élève est capable de choisir des sons pertinents au regard de la proposition de création.
-- L’élève est capable d’appliquer aux sons des transformations pertinentes au regard de la proposition de création.
+- Développer la compréhension de la forme
+- Développer la créativité
+- Développer la capacité de travailler en équipe
 
-### Intention pédagogique
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
 
-- Développer la capacité d’évocation poétique des élèves.
+### Niveau suggéré
 
-![piqué-mixeur](../images/2018/04/pique-mixeur-1.png)
+- À partir du 3e cycle du primaire
 
-## Outils
+</aside>
+</section>
 
-- [mélangeur (et tout autre outil au choix de l'élève)](../outils.html)
+<section class="rangee" markdown="1">
+<div class="rangee__principal" markdown="1">
 
-## Déroulement
+## Objectifs d'apprentissage
 
-## 1
+Au terme de cette activité :
 
-### Représentation réaliste d'une forêt
+- L'élève sera capable d'élaborer une forme.
+- L'élève sera capable de faire preuve d'imagination.
+- L'élève aura développé sa capacité à travailler en équipe.
 
-Amorce
+</div>
+<aside class="encadre encadre--blanc" markdown="1">
 
-- L’enseignant demande aux élèves de nommer des sons qu’on entend dans une forêt. Est-ce qu’on entend les mêmes sons le jour et la nuit ? Est-ce qu’il y a beaucoup de sons ? Est-ce qu'il y a des sons étranges?
+### Savoirs essentiels
 
-Préparation
+- Éléments de langage relatifs à la forme
 
-- L’enseignant demande aux élèves de choisir dans la banque de sons un son qui évoque la forêt.
+</aside>
+</section>
+
+<h2 id="realisation">Réalisation</h2>
+
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<div class="options__large">
+<h3 class="volet"><span class="volet__num">1</span> Représentation réaliste d'une forêt</h3>
+</div>
+<div class="options__col" markdown="1">
+
+#### Amorce
+
+- L'enseignant demande aux élèves de nommer des sons qu'on entend dans une forêt. Est-ce qu'on entend les mêmes sons le jour et la nuit&nbsp;? Est-ce qu'il y a beaucoup de sons&nbsp;? Est-ce qu'il y a des sons étranges&nbsp;?
+
+#### Préparation
+
+- L'enseignant demande aux élèves de choisir dans la banque de sons un son qui évoque la forêt.
 - On écoute les sons de chacun.
-- L’enseignant peut proposer de regrouper dans la classe les élèves par familles de sons, par exemple les sons d’eau à gauche, des bruits de feuilles ou craquements à droite, des pas dans les feuilles au centre, les oiseaux et les vents disséminés à travers le groupe...
 
-Réalisation
+</div>
+<div class="options__col" markdown="1">
 
-- L’enseignant commande graduellement les départs de chaque famille de sons.
-- Au signe du chef, l’élève monte doucement le volume du son en se fusionnant bien à l’ensemble.
-- Quand le paysage est bien installé, l’enseignant peut inviter les élèves par groupes de 2 ou 3 à venir en avant pour écouter l’effet global.
-- On termine.
+#### Réalisation
 
-Objectivation : le paysage était-il crédible : est-ce qu’on se sentait dans une forêt? Était-elle réaliste ou évocatrice ? Qu’est-ce qui peut être amélioré ?
-
-<div class="video"><iframe src="https://player.vimeo.com/video/399540079?dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-
-## 2
-
-### Représentation imaginaire d'une forêt
-
-Amorce
-
-- On s’entend sur une thématique : forêt mystérieuse, inquiétante, enchanteresse, merveilleuse, etc.)
-
-Préparation
-
-- L’enseignant demande aux élèves d’installer un second son qui évoque la forêt imaginaire, dans le sens de la thématique choisie. Ce peut être la transformation du son 1 ou un nouveau son de la banque, transformé ou pas.
-
-Réalisation
-
-- On refait le parcours précédent : installation du paysage réaliste.
-- L’enseignant pointe les élèves un à un. L’élève pointé doit faire lentement un [fondu enchaîné](../lexique.html#fondu-enchaine) entre le son réaliste et le son transposé. On passe ainsi graduellement d’une image réaliste à une évocation stylisée et poétique de la forêt.
-- Terminer.
-
-Objectivation : est-ce que les sons 2 étaient pertinents au regard de la thématique? Est-ce que le passage s’est bien opéré? A t-on bien perçu le glissement de la forêt réaliste à la forêt imaginaire? Quelles impressions a t-on ressenti lors du passage à la forêt imaginaire ? Qu’est-ce qui pourrait être amélioré pour accentuer le contraste entre les deux représentations de la forêt ?
-
-Si l’espace (et le temps dont on dispose le permet), on peut réaliser cette activité en équipes de 4 à 6 élèves.
-
-Objectif : composer une petite pièce bien formée, d’environ deux minutes.
-
-En fonction du niveau des élèves et de leur pratique de fonofone, on peut réaliser soit uniquement le paysage réaliste (proposition 1), soit uniquement un paysage imaginaire (à thème, chaque équipe choisissant son thème), ou la totalité de la proposition 2.
-
-Réalisation
-
-- L’enseignant explique les consignes:
-- dans chaque équipe, se mettre d’accord sur les sons et les répartir entre les membres de l’équipe;
-- établir le scénario (la forme) : commencement- développement - conclusion.
-- Pratiquer l’enchaînement.
-- L’enseignant accorde le temps nécessaire à la conception et la réalisation du projet de chaque équipe.
+- Dans chaque équipe, se mettre d'accord sur les sons et les répartir entre les membres de l'équipe.
+- Établir le scénario (la forme) : commencement - développement - conclusion.
+- Pratiquer l'enchaînement.
 - Chaque équipe présente et commente sa réalisation.
-- Objectivation : pour chaque pièce, l’exécution a t-elle été bien réussie? A t-on bien senti la différence entre le tableau réaliste et le tableau transposé? Le passage de l’un à l’autre s’est-il bien opéré? A t-on bien perçu la thématique du tableau transposé?
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
+- *Le paysage était-il crédible : est-ce qu'on se sentait dans une forêt&nbsp;?*
+- *Était-elle réaliste ou évocatrice&nbsp;?*
+- *Qu'est-ce qui peut être amélioré&nbsp;?*
+
+</div>
+<div class="options__large">
+<h3 class="volet"><span class="volet__num">2</span> Représentation imaginaire d'une forêt</h3>
+</div>
+<div class="options__col" markdown="1">
+
+#### Préparation
+
+- L'enseignant énonce la proposition :  
+ *«&nbsp;Qu'est-ce que vous ressentez dans une forêt&nbsp;?&nbsp;»*  
+ *«&nbsp;Définissez le sentiment que vous voulez exprimer (forêt mystérieuse, inquiétante, enchanteresse, merveilleuse, etc.).&nbsp;»*
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Réalisation
+
+- On s'entend sur une thématique.
+- On établit la forme (par exemple, commencer avec des sons réalistes et amener graduellement des sons transformés...).
+- On choisit et travaille les sons, et on les répartit entre les membres de l'équipe.
+- On pratique l'enchaînement.
+- Présentation devant le groupe.
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
+- *Est-ce que vos sons étaient pertinents au regard de votre thématique&nbsp;?*
+- *Est-ce que le sentiment ou l'impression que vous avez voulu exprimer est bien perceptible&nbsp;?*
+- *Est-ce que le déroulement formel est clair&nbsp;?*
+- *Qu'est-ce qui pourrait être amélioré&nbsp;?*
+
+</div>
+<div class="options__large" markdown="1">
+
+#### Un exemple de réalisation où les deux volets s'enchaînent
+
+Camp musical Père-Lindsay, St-Côme, Québec, 2018
+{: style="font-size: 14px"}
+
+<div class="video" style="max-width: 700px"><iframe src="https://player.vimeo.com/video/399540079?dnt=1" allow="fullscreen; picture-in-picture" loading="lazy" title="Promenade en forêt – Camp musical Père-Lindsay"></iframe></div>
+
+</div>
+</section>
