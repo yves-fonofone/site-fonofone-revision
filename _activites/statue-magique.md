@@ -18,24 +18,21 @@ etiquette: "Danse"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
-<div class="encadre__texte" markdown="1">
-
-- Réalisation en collectif
-- À partir du 1er cycle du primaire
-- De 1 à 2 périodes  
- Tableau numérique interactif requis
-
-Cette activité vise à développer l'imagination gestuelle en intelligence avec les propositions sonores.  
- Les élèves sont disséminés dans le local en position figée (statue). Ils doivent réagir au son (Fono-image projeté au TNI) en créant un mouvement répétitif.
-
-[< Propositions de réalisation](#realisation)
-
-Réalisation à l'école primaire Le Plateau, Montréal, Québec   
- Enseignante : Audrey Bellerose-Battaglini
-
+<section class="encadre encadre--description encadre--description-video" style="border: 2px solid #d63031">
+<div class="encadre__texte">
+<ul class="puces puces--gras">
+<li>Réalisation en collectif</li>
+<li>À partir du 1er cycle du primaire</li>
+<li>De 1 à 2 périodes<br>Tableau numérique interactif requis</li>
+</ul>
+<p>Cette activité vise à développer l'imagination gestuelle en intelligence avec les propositions sonores.<br>
+Les élèves sont disséminés dans le local en position figée (statue). Ils doivent réagir au son (Fono-image projeté au TNI) en créant un mouvement répétitif.</p>
+<p style="margin-top: 16px"><a href="#realisation" style="color: #2674aa; text-decoration: underline; font-weight: 600; font-size: 18px">&lt; Propositions de réalisation</a></p>
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<div class="video"><iframe src="https://player.vimeo.com/video/918500784?badge=0&amp;autopause=0&amp;dnt=1" title="Les statues magiques – École Le Plateau" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<figcaption>Réalisation à l'école primaire Le Plateau, Montréal, Québec<br>Enseignante : Audrey Bellerose-Battaglini</figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
