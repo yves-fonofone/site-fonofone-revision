@@ -1015,3 +1015,9 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 /* Volet numéroté dans un cadre de réalisation : grand chiffre saumon + titre (ex. Promenade en forêt) */
 .fiche--fonofone h3.volet { display: flex; align-items: baseline; gap: 14px; margin: 28px 0 0; font-size: 22px; }
 .fiche--fonofone h3.volet .volet__num { font-size: 52px; line-height: 1; color: #f39a8b; font-weight: 600; }
+/* Cadres d'options à bordure rouge, sous-titres rouges (ex. Radioactifs) */
+.fiche--fonofone .encadre--rouge { border: 1.5px solid #d63031; }
+.fiche--fonofone .encadre--rouge h4 { color: #d63031; }
+.fiche--fonofone h3.option-titre { margin: 18px 0 4px; font: 500 17px/1.35 Poppins, sans-serif; color: #222; }
+.fiche--fonofone h3.option-titre--rouge { color: #d63031; font-size: 22px; margin-top: 8px; }
+.fiche--fonofone .option-intro { margin: 4px 0 0 20px; font-size: 14px; }

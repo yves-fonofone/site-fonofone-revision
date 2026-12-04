@@ -104,36 +104,31 @@ Au terme de l'activité:
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-Option 1 : le même parcours pour toutes les équipes
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options encadre--options-3 encadre--rouge">
+<div class="options__large">
+<h3 class="option-titre">Option 1 : le même parcours pour toutes les équipes</h3>
+</div>
+<div class="options__col" markdown="1">
 
 #### Préparation - danse
 
 - L'enseignant.e présente la thématique et projette au TNI la console "fono-image".
 - Une première séance sera consacrée à travailler dans de courtes improvisations dirigées chacun des types d'efforts correspondant aux quatre zones de la console "fono-image".
 
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
 #### Préparation - trame sonore
 
 Le Fono-image "Radioactifs" est prêt à être utilisé (sonorisation par défaut des zones et parcours automatisé). Mais nous suggérons fortement d'intégrer les élèves dans la création de la trame sonore :
 
-- L'enseignant.e amène les élèves à s'entendre sur le choix des sons pour chaque zone (à partir de la banque de sons [local].
+- L'enseignant.e amène les élèves à s'entendre sur le choix des sons pour chaque zone (à partir de la banque de sons \[local\]).
 - L'enseignant.e amène les élèves à s'entendre sur l'automatisation du parcours (ordre et durée), qui sera le même pour toutes les équipes.
-- L'enseignant.e réalise l'automatisation du parcours choisi [(voir le tutoriel).](https://fonofone.org/activite/automatisation/)
+- L'enseignant.e réalise l'automatisation du parcours choisi [(voir le tutoriel)](https://fonofone.org/activite/automatisation/).
 
-</section>
-
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+</div>
 <div class="options__col" markdown="1">
 
 #### Réalisation
 
 - L'enseignant.e divise le groupe en équipes (4 à 6 élèves). Chaque équipe reçoit un "journal de bord" pour y consigner les détails de sa création.
-
 - Pour chaque zone, les élèves doivent créer entre 1 et 5 mouvements répondant au type d'effort prescrit pour chacune.
 - Les élèves créent un enchaînement de leurs mouvements en fonction du parcours automatisé des quatre zones (types d'efforts).
 - Les élèves doivent danser à l'unisson et peuvent utiliser le procédé de composition de la *répétition* pour reprendre en boucle un même mouvement.
@@ -151,21 +146,22 @@ Le Fono-image "Radioactifs" est prêt à être utilisé (sonorisation par défau
 - *Quelles stratégies avez-vous utilisées pour organiser vos mouvements en phrases?*
 - *Comment avez-vous procédé pour coordonner votre chorégraphie entre vous?*
 
-Option 2 : création par les élèves du parcours à travers l'image
-
-Chaque équipe devra idéalement disposer d'un ordinateur ou tablette. Si on ne dispose que d'un TNI, inviter les équipes, à tour de rôle,  
- à venir y automatiser son parcours, puis à l'enregistrer.    [Voir le < tutoriel](https://fonofone.org/activite/automatisation/)
-
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+<section class="encadre encadre--blanc encadre--options encadre--rouge">
+<div class="options__large" markdown="1">
+<h3 class="option-titre">Option 2 : création par les élèves du parcours à travers l'image</h3>
+
+Chaque équipe devra idéalement disposer d'un ordinateur ou tablette. Si on ne dispose que d'un TNI, inviter les équipes, à tour de rôle, à venir y automatiser son parcours, puis à l'enregistrer. &nbsp; [Voir le < tutoriel](https://fonofone.org/activite/automatisation/){: style="color: #2674aa; text-decoration: underline"}
+{: .option-intro}
+
+</div>
 <div class="options__col" markdown="1">
 
 #### Réalisation
 
 - L'enseignant.e invite les équipes à créer et automatiser leur propre parcours.
-
 - Les quatre zones doivent être visitées au moins une fois. Prévoir entre 10 et 20 secondes par zone.
 
 </div>
@@ -179,19 +175,22 @@ plus :
 
 - *Peux-tu expliquer le choix de ton parcours?* (ordre et durée)
 
-Option 3 : chaque équipe choisit ou crée les sons et  détermine le parcours à travers l'image.
-
-(Chaque équipe devra disposer d'un ordinateur ou d'une tablette).
-
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+<section class="encadre encadre--blanc encadre--options encadre--rouge">
+<div class="options__large" markdown="1">
+<h3 class="option-titre">Option 3 : chaque équipe choisit ou crée les sons et détermine le parcours à travers l'image.</h3>
+
+(Chaque équipe devra disposer d'un ordinateur ou d'une tablette).
+{: .option-intro}
+
+</div>
 <div class="options__col" markdown="1">
 
 #### Réalisation
 
-- L'enseignant.e ajoute un niveau de créativité supplémentaire en demandant aux élèves de choisir les sons de chaque "zone-effort", soit parmi ceux suggérés dans la banque " **local** ", soit en parcourant les diverses banques de Fonofone.  
+- L'enseignant.e ajoute un niveau de créativité supplémentaire en demandant aux élèves de choisir les sons de chaque "zone-effort", soit parmi ceux suggérés dans la banque "**local**", soit en parcourant les diverses banques de Fonofone.  
  (Il faudra sans doute prévoir une période supplémentaire).
 - Les sons peuvent être transformés.
 
@@ -209,9 +208,9 @@ plus :
 </div>
 </section>
 
-### Options pluridisciplinaires
+<section class="encadre encadre--blanc encadre--bloc encadre--rouge" markdown="1">
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<h3 class="option-titre option-titre--rouge">Options pluridisciplinaires</h3>
 
 - Faire appel à la classe de musique (de son école ou d'une autre école) pour créer la sonorisation.  
  Voir "Radioactifs-Musique"
@@ -219,4 +218,3 @@ plus :
  Voir "Radiactifs-arts plastiques"
 
 </section>
-
