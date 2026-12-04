@@ -42,7 +42,7 @@ L'élève se familiarisera avec l'usage de l'outil "mélangeur".
 
 - Initier les élèves aux notions d’intensité et de nuance.
 - Initier les élèves aux procédés de crescendo-decrescendo et de rupture.
-- Initier les élèves à l'effet de [masque](../lexique.html#masque).
+- Initier les élèves à l'effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -63,7 +63,7 @@ Au terme de l'activité:
 
 - L’élève sera capable de différencier les sons doux des sons forts.
 - L'élève sera capable d'interpréter un crescendo/decrescendo et un effet de rupture.
-- L'élève sera capable de réaliser un effet de [masque](../lexique.html#masque).
+- L'élève sera capable de réaliser un effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -71,7 +71,7 @@ Au terme de l'activité:
 ### Savoirs essentiels
 
 - Langage musical : intensités (doux/fort), nuances (crescendo/decrescendo)
-- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque)
+- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}
 
 </aside>
 </section>
@@ -135,7 +135,7 @@ Au terme de l'activité:
 <div class="exemples-3col" markdown="1">
 <div markdown="1">
 
-**Contraste, rupture et effet de [masque](../lexique.html#masque)**
+**Contraste, rupture et effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}**
 
 ![](../images/2022/03/dx-fort-3-300x146.png)
 

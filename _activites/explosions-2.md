@@ -33,8 +33,8 @@ etiquette: "L'Oiseau de Feu (OM)"
 
 #### Outils
 
-[![](../images/divers/outil-lecture.png) lecture continue](../outils.html)
+[![](../images/divers/outil-lecture.png){:target="_blank" rel="noopener"} lecture continue](../outils.html)
 
-[![](../images/divers/outil-pique.png) lecture en piqué](../outils.html)
+[![](../images/divers/outil-pique.png){:target="_blank" rel="noopener"} lecture en piqué](../outils.html)
 
-[![](../images/divers/outil-variateur.png) variateur](../outils.html)
+[![](../images/divers/outil-variateur.png){:target="_blank" rel="noopener"} variateur](../outils.html)

@@ -27,9 +27,9 @@ etiquette: "Musique-en ligne"
 <div class="voir-aussi">
 <p><strong>Voir aussi :</strong></p>
 <ul>
-<li><a href="doux-fort-avance.html">doux/fort avancé</a></li>
-<li><a href="doux-fort-creation.html">doux/fort, création</a></li>
-<li><a href="proche-loin-web.html">proche/loin</a></li>
+<li><a href="doux-fort-avance.html" target="_blank" rel="noopener">doux/fort avancé</a></li>
+<li><a href="doux-fort-creation.html" target="_blank" rel="noopener">doux/fort, création</a></li>
+<li><a href="proche-loin-web.html" target="_blank" rel="noopener">proche/loin</a></li>
 </ul>
 </div>
 </div>
@@ -77,7 +77,7 @@ Au terme de l'activité:
 ### Savoirs essentiels
 
 - Langage musical : intensités (doux/fort), nuances (crescendo/decrescendo)
-- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque)
+- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}
 
 </aside>
 </section>
@@ -86,13 +86,13 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Ana Sokolović](https://www.osm.ca/fr/ana-sokolovic/)
+### [Ana Sokolović](https://www.osm.ca/fr/ana-sokolovic/){:target="_blank" rel="noopener"}
 
-[Géométrie sentimentale (1997)](https://fonofone.org/illustration/geometrie-sentimentale/)
+[Géométrie sentimentale (1997)](https://fonofone.org/illustration/geometrie-sentimentale/){:target="_blank" rel="noopener"}
 
-### [Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)
+### [Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven){:target="_blank" rel="noopener"}
 
-[Sonate "Pathétique", introduction (1799)](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq)
+[Sonate "Pathétique", introduction (1799)](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq){:target="_blank" rel="noopener"}
 
 </section>
 

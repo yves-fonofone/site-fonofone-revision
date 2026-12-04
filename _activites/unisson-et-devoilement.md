@@ -28,6 +28,6 @@ En démarrant l'activité à partir d'un accord tenu (sans variation mélodique)
 
 #### Outils
 
-[![](../images/divers/outil-lecture.png) lecture continue](../outils.html)
+[![](../images/divers/outil-lecture.png){:target="_blank" rel="noopener"} lecture continue](../outils.html)
 
-[![](../images/divers/outil-fragmenteur.png) outil de sélection](../outils.html)
+[![](../images/divers/outil-fragmenteur.png){:target="_blank" rel="noopener"} outil de sélection](../outils.html)

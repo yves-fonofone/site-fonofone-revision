@@ -22,7 +22,7 @@ etiquette: "Musique-tablette"
 
 Voici une activité très simple à réaliser qui permettra à l'élève de s'initier aux mouvements de  crescendo/decrescendo et à la notion de fondu-enchaîné. Elle constitue un excellent exercice d'écoute et contribue au développement de l'acuité auditive.
 
-L'élève découvrira également la notion de [spatialisation](../lexique.html#spatialisation) (le son se déplace dans l'espace).
+L'élève découvrira également la notion de [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"} (le son se déplace dans l'espace).
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
@@ -36,7 +36,7 @@ L'élève découvrira également la notion de [spatialisation](../lexique.html#s
 
 ## Intentions pédagogiques
 
-- Familiariser les élèves avec les concepts de fondu-enchaîné, de [fusion](../lexique.html#fusion) et de [spatialisation](../lexique.html#spatialisation). 
+- Familiariser les élèves avec les concepts de fondu-enchaîné, de [fusion](../lexique.html#fusion){:target="_blank" rel="noopener"} et de [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}. 
 - Développer l'acuité auditive et l'attention aux autres.
 - Améliorer la réponse des élèves aux gestes de direction.
 
@@ -82,7 +82,7 @@ Au terme de cette activité :
 - On s'entend sur le son (par défaut, le son [souffle <>] est installé dans l'activité).
 - L'enseignant.e divise le groupe en quelques équipes de 3 ou 4 élèves.
 - OPTION  
- Dans chaque équipe, à l'aide du variateur de [hauteur/vitesse](../outils.html), les élèves s'entendent sur une même transposition du son (non excessive!) ce qui ajoutera une richesse timbrale dans le passage d'une équipe à l'autre.
+ Dans chaque équipe, à l'aide du variateur de [hauteur/vitesse](../outils.html){:target="_blank" rel="noopener"}, les élèves s'entendent sur une même transposition du son (non excessive!) ce qui ajoutera une richesse timbrale dans le passage d'une équipe à l'autre.
 
 </div>
 <div class="options__col" markdown="1">
@@ -120,9 +120,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
 
-- [la vague-sources multiples](https://fonofone.org/la-vague/)
-- [effet de masque](https://fonofone.org/effet-de-masque/)
-- [chorale](https://fonofone.org/trame-tonique/)
+- [la vague-sources multiples](https://fonofone.org/la-vague/){:target="_blank" rel="noopener"}
+- [effet de masque](https://fonofone.org/effet-de-masque/){:target="_blank" rel="noopener"}
+- [chorale](https://fonofone.org/trame-tonique/){:target="_blank" rel="noopener"}
 
 </section>
 

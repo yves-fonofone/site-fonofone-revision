@@ -40,7 +40,7 @@ Nous proposons trois niveaux d'exécution, sollicitant de plus en plus la prise 
 
 [< Propositions de réalisation](#realisation)
 
-[![](../images/2023/07/radioactifs-journal-300x171.png)](../documents/2023/08/radioactifs-journal-de-bord.pdf)
+[![](../images/2023/07/radioactifs-journal-300x171.png){:target="_blank" rel="noopener"}](../documents/2023/08/radioactifs-journal-de-bord.pdf)
 
 </div>
 {% include fiche-media.html %}
@@ -94,11 +94,11 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [**L'effort** (Télé-Québec en classe)](https://enclasse.telequebec.tv/contenu/Leffort-en-danse/2329)
+#### [**L'effort** (Télé-Québec en classe)](https://enclasse.telequebec.tv/contenu/Leffort-en-danse/2329){:target="_blank" rel="noopener"}
 
-#### [**Marie Curie** - Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/histoire/marie-curie-1867-1934-d1022)
+#### [**Marie Curie** - Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/histoire/marie-curie-1867-1934-d1022){:target="_blank" rel="noopener"}
 
-#### [**Marie Curie** - Ohdio (Radio-Canada)](https://ici.radio-canada.ca/ohdio/premiere/emissions/les-annees-lumiere/segments/reportage/99534/science-radium-polonium-curie)
+#### [**Marie Curie** - Ohdio (Radio-Canada)](https://ici.radio-canada.ca/ohdio/premiere/emissions/les-annees-lumiere/segments/reportage/99534/science-radium-polonium-curie){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -121,7 +121,7 @@ Le Fono-image "Radioactifs" est prêt à être utilisé (sonorisation par défau
 
 - L'enseignant.e amène les élèves à s'entendre sur le choix des sons pour chaque zone (à partir de la banque de sons \[local\]).
 - L'enseignant.e amène les élèves à s'entendre sur l'automatisation du parcours (ordre et durée), qui sera le même pour toutes les équipes.
-- L'enseignant.e réalise l'automatisation du parcours choisi [(voir le tutoriel)](https://fonofone.org/activite/automatisation/).
+- L'enseignant.e réalise l'automatisation du parcours choisi [(voir le tutoriel)](https://fonofone.org/activite/automatisation/){:target="_blank" rel="noopener"}.
 
 </div>
 <div class="options__col" markdown="1">
@@ -153,7 +153,7 @@ Le Fono-image "Radioactifs" est prêt à être utilisé (sonorisation par défau
 <div class="options__large" markdown="1">
 <h3 class="option-titre">Option 2 : création par les élèves du parcours à travers l'image</h3>
 
-Chaque équipe devra idéalement disposer d'un ordinateur ou tablette. Si on ne dispose que d'un TNI, inviter les équipes, à tour de rôle, à venir y automatiser son parcours, puis à l'enregistrer. &nbsp; [Voir le < tutoriel](https://fonofone.org/activite/automatisation/){: style="color: #2674aa; text-decoration: underline"}
+Chaque équipe devra idéalement disposer d'un ordinateur ou tablette. Si on ne dispose que d'un TNI, inviter les équipes, à tour de rôle, à venir y automatiser son parcours, puis à l'enregistrer. &nbsp; [Voir le < tutoriel](https://fonofone.org/activite/automatisation/){: style="color: #2674aa; text-decoration: underline" target="_blank" rel="noopener"}
 {: .option-intro}
 
 </div>

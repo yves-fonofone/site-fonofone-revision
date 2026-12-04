@@ -72,9 +72,9 @@ Guidés par les gestes du chef, les élèves affinent leur perception des hauteu
 ## Outils
 
 <div class="outils-cartes outils-cartes--3">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-variateur.png" alt="">variateur de hauteur/vitesse</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-variateur.png" alt="">variateur de hauteur/vitesse</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
 </div>
 
 <h2 id="realisation">Suggestion de réalisation</h2>

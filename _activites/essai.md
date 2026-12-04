@@ -77,7 +77,7 @@ Au terme de cette activité, l'élève sera capable :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-- [Titre d'une œuvre ou d'un artiste](https://exemple.org)
+- [Titre d'une œuvre ou d'un artiste](https://exemple.org){:target="_blank" rel="noopener"}
 
 </section>
 

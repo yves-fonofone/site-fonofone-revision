@@ -73,21 +73,21 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte encadre--reperes-cols" markdown="1">
 
-#### [Léo Delibes](https://fr.wikipedia.org/wiki/L%C3%A9o_Delibes)
+#### [Léo Delibes](https://fr.wikipedia.org/wiki/L%C3%A9o_Delibes){:target="_blank" rel="noopener"}
 
-[**Sylvia-Pizzicato**](https://www.youtube.com/watch?v=N8X21sB_kck&ab_channel=BerlinerSymphoniker)
+[**Sylvia-Pizzicato**](https://www.youtube.com/watch?v=N8X21sB_kck&ab_channel=BerlinerSymphoniker){:target="_blank" rel="noopener"}
 
-#### [Serge Garant](https://smcq.qc.ca/smcq/fr/artiste/garant_se/Serge_Garant/biographie)
+#### [Serge Garant](https://smcq.qc.ca/smcq/fr/artiste/garant_se/Serge_Garant/biographie){:target="_blank" rel="noopener"}
 
-[**Circuits extrait**](https://fonofone.org/illustration/circuits-1-9/)
+[**Circuits extrait**](https://fonofone.org/illustration/circuits-1-9/){:target="_blank" rel="noopener"}
 
-### [Alistair Macdonald](https://electrocd.com/en/artiste/macdonald_al/alistair-macdonald)
+### [Alistair Macdonald](https://electrocd.com/en/artiste/macdonald_al/alistair-macdonald){:target="_blank" rel="noopener"}
 
-[**Scintilla**](https://electrocd.com/en/album/5849/Alistair_MacDonald/Cabinets_de_curiosit%C3%A9)
+[**Scintilla**](https://electrocd.com/en/album/5849/Alistair_MacDonald/Cabinets_de_curiosit%C3%A9){:target="_blank" rel="noopener"}
 
-### [Francis Dhomont](https://electrocd.com/en/artiste/dhomont_fr/francis-dhomont)
+### [Francis Dhomont](https://electrocd.com/en/artiste/dhomont_fr/francis-dhomont){:target="_blank" rel="noopener"}
 
-[**Artifices**](https://electrocd.com/en/album/4443/various-artists/halogenes)
+[**Artifices**](https://electrocd.com/en/album/4443/various-artists/halogenes){:target="_blank" rel="noopener"}
 
 </section>
 

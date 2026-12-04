@@ -80,9 +80,9 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [Club Théâtre Sciences Po Aix](https://www.youtube.com/watch?v=37nn7hsZsdI&ab_channel=ClubTh%C3%A9%C3%A2treSciencesPoAix)
+#### [Club Théâtre Sciences Po Aix](https://www.youtube.com/watch?v=37nn7hsZsdI&ab_channel=ClubTh%C3%A9%C3%A2treSciencesPoAix){:target="_blank" rel="noopener"}
 
-#### [Match d'impro France - Suisse](https://www.youtube.com/watch?v=wME994tThMc&ab_channel=IMPROAlsace)
+#### [Match d'impro France - Suisse](https://www.youtube.com/watch?v=wME994tThMc&ab_channel=IMPROAlsace){:target="_blank" rel="noopener"}
 
 </section>
 

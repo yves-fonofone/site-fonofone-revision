@@ -17,11 +17,11 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Cette activité initie les élèves au [micro-montage](../lexique.html#micro-montage) : en enchaînant très rapidement deux ou trois sons différents, chacun fabrique un nouvel objet sonore.
+Cette activité initie les élèves au [micro-montage](../lexique.html#micro-montage){:target="_blank" rel="noopener"} : en enchaînant très rapidement deux ou trois sons différents, chacun fabrique un nouvel objet sonore.
 
 Les élèves y affinent leur discrimination auditive et leur habileté à improviser des gestes, puis mettent leurs réalisations en commun dans un petit jeu d'improvisation dirigé.
 
-Activité connexe : [Explosions](eclats.html)
+Activité connexe : [Explosions](eclats.html){:target="_blank" rel="noopener"}
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
@@ -35,7 +35,7 @@ Activité connexe : [Explosions](eclats.html)
 
 ## Intentions pédagogiques
 
-- Familiariser les élèves avec le concept de [micro-montage](../lexique.html#micro-montage).
+- Familiariser les élèves avec le concept de [micro-montage](../lexique.html#micro-montage){:target="_blank" rel="noopener"}.
 - Développer l'habileté à créer des séquences-jeu (gestes improvisés).
 - Améliorer la discrimination auditive des élèves.
 
@@ -74,8 +74,8 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc outils-photo outils-photo--serre">
 <div class="outils-photo__liste">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-pique.png" alt="">lecture en piqué</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-pique.png" alt="">lecture en piqué</a>
 </div>
 </section>
 
@@ -86,7 +86,7 @@ Au terme de cette activité :
 
 #### Individuelle
 
-- L'enseignant analyse avec les élèves les deux exemples de [micro-montage](../lexique.html#micro-montage) et s'assure que tous ont compris la démarche de réalisation, du choix des sons jusqu'à l'enregistrement.
+- L'enseignant analyse avec les élèves les deux exemples de [micro-montage](../lexique.html#micro-montage){:target="_blank" rel="noopener"} et s'assure que tous ont compris la démarche de réalisation, du choix des sons jusqu'à l'enregistrement.
 - L'enseignant demande à chacun de réaliser un premier micro-montage. Il écoute individuellement les réalisations des élèves, à mesure qu'ils ont terminé.
 
 #### Petit jeu d'improvisation
@@ -104,8 +104,8 @@ Au terme de cette activité :
 
 #### Exemples de micro-montages
 
-- [Hé !](../trucs/he.html)
-- [piano-train](../trucs/463.html)
+- [Hé !](../trucs/he.html){:target="_blank" rel="noopener"}
+- [piano-train](../trucs/463.html){:target="_blank" rel="noopener"}
 
 </div>
 </section>
@@ -119,6 +119,6 @@ Au terme de cette activité :
 
 Exemple du répertoire :
 
-«&nbsp;[The Unanswered Question](https://www.youtube.com/watch?v=vXD4tIp59L0)&nbsp;», du compositeur américain [Charles Ives](https://fr.wikipedia.org/wiki/Charles_Ives), qui illustre bien l'approche formelle consistant à opposer deux discours qui cheminent en parallèle.
+«&nbsp;[The Unanswered Question](https://www.youtube.com/watch?v=vXD4tIp59L0){:target="_blank" rel="noopener"}&nbsp;», du compositeur américain [Charles Ives](https://fr.wikipedia.org/wiki/Charles_Ives){:target="_blank" rel="noopener"}, qui illustre bien l'approche formelle consistant à opposer deux discours qui cheminent en parallèle.
 
 </section>

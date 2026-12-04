@@ -23,7 +23,7 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-À travers cette activité, l'élève s'initiera au procédé d'[accumulation](../lexique.html#accumulation), utilisé dans les musiques de toutes traditions (voir [**< procédés formels**](https://fonofone.org/ressources-pedagogiques/illustrations-musicales/)).  
+À travers cette activité, l'élève s'initiera au procédé d'[accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"}, utilisé dans les musiques de toutes traditions (voir [**< procédés formels**](https://fonofone.org/ressources-pedagogiques/illustrations-musicales/){:target="_blank" rel="noopener"}).  
  Il/elle se familiarisera également avec des techniques d'accélération rythmique. Ce pourra être également l'occasion d'aborder la notion de polyphonie.
 
 L'activité peut se décliner en plusieurs étapes cumulatives, en fonction du temps dont vous disposez, du niveau de vos élèves et des notions que vous voulez approfondir.
@@ -31,7 +31,7 @@ L'activité peut se décliner en plusieurs étapes cumulatives, en fonction du t
 <div class="etapes-cartes">
 <div class="etape-carte">
 <p class="etape-carte__titre"><a href="#etape-1">&lt; Étape 1 (C2)</a></p>
-<p>- <a href="../lexique.html#accumulation">Accumulation</a> par entrées successives<br>
+<p>- <a href="../lexique.html#accumulation" target="_blank" rel="noopener">Accumulation</a> par entrées successives<br>
 - accélération du rythme</p>
 </div>
 <div class="etape-carte">
@@ -63,7 +63,7 @@ Pour une suite, aller à : [[Accumulation-création]](accumulation-creation.html
 
 ## Intentions pédagogiques
 
-- Familiariser l'élève avec les procédés d'[accumulation](../lexique.html#accumulation) et d'accélération rythmique.
+- Familiariser l'élève avec les procédés d'[accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} et d'accélération rythmique.
 - En option, introduire l'élève à la notion de polyphonie (superposition de voix distinctes).
 - Améliorer la réponse de l'élève aux gestes de direction.
 
@@ -92,7 +92,7 @@ Au terme de l'activité:
 
 ### Savoirs essentiels
 
-- [Accumulation](../lexique.html#accumulation), [rythme aléatoire](../lexique.html#rythme-aleatoire), [spatialisation](../lexique.html#spatialisation), [glissando](../lexique.html#glissando), polyphonie
+- [Accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"}, [rythme aléatoire](../lexique.html#rythme-aleatoire){:target="_blank" rel="noopener"}, [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}, [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"}, polyphonie
 - Règles de musique d'ensemble
 
 </aside>
@@ -103,21 +103,21 @@ Au terme de l'activité:
 <section class="encadre encadre--blanc encadre--reperes-texte encadre--reperes-audio">
 <div class="reperes-audio__texte" markdown="1">
 
-### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann)
+### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann){:target="_blank" rel="noopener"}
 
-[Symphonie #4, en ré mineur, op. 120](https://www.youtube.com/clip/Ugkxo3btobg7FeUHhQYGm6tFr6mtK8Xr1jx2)
+[Symphonie #4, en ré mineur, op. 120](https://www.youtube.com/clip/Ugkxo3btobg7FeUHhQYGm6tFr6mtK8Xr1jx2){:target="_blank" rel="noopener"}
 
-### [Maurice Ravel](https://fr.wikipedia.org/wiki/Maurice_Ravel)
+### [Maurice Ravel](https://fr.wikipedia.org/wiki/Maurice_Ravel){:target="_blank" rel="noopener"}
 
-[Boléro](https://www.youtube.com/watch?v=6NDwT6SCfk4&ab_channel=FranceMusiqueconcerts)
+[Boléro](https://www.youtube.com/watch?v=6NDwT6SCfk4&ab_channel=FranceMusiqueconcerts){:target="_blank" rel="noopener"}
 
-### [Denys Bouliane](https://www.mcgill.ca/music/denys-bouliane)
+### [Denys Bouliane](https://www.mcgill.ca/music/denys-bouliane){:target="_blank" rel="noopener"}
 
-[Jeux de société (Le jeu du téléphone)](https://www.discogs.com/artist/1268076-Ensemble-K%F6ln)
+[Jeux de société (Le jeu du téléphone)](https://www.discogs.com/artist/1268076-Ensemble-K%F6ln){:target="_blank" rel="noopener"}
 
-### [Stéphane Roy](https://electrocd.com/fr/artiste/roy_st/stephane-roy)
+### [Stéphane Roy](https://electrocd.com/fr/artiste/roy_st/stephane-roy){:target="_blank" rel="noopener"}
 
-[Migrations, Appartenances (thème celte)](https://electrocd.com/fr/album/2335/stephane-roy/migrations)
+[Migrations, Appartenances (thème celte)](https://electrocd.com/fr/album/2335/stephane-roy/migrations){:target="_blank" rel="noopener"}
 
 </div>
 <div class="reperes-audio__sons">
@@ -141,9 +141,9 @@ Au terme de l'activité:
 #### Réalisation
 
 - Chaque élève choisit librement un son dans la banque [local]
-- L'enseignant.e commande les départs un à un, en prenant son temps pour que les élèves saisissent bien la valeur musicale du silence et des rythmes aléatoires. Varier les départs entre la gauche, la droite, le centre du groupe de façon à sensibiliser les élèves à l'effet de [spatialisation](../lexique.html#spatialisation).
+- L'enseignant.e commande les départs un à un, en prenant son temps pour que les élèves saisissent bien la valeur musicale du silence et des rythmes aléatoires. Varier les départs entre la gauche, la droite, le centre du groupe de façon à sensibiliser les élèves à l'effet de [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}.
 - Quand on a atteint le "Tutti", faire un long point d'orgue en invitant les élèves à bien écouter.
-- Puis l'enseignant.e, par un geste clair, invite les élèves à réduire graduellement la portion silence de leur son de façon à accentuer l'effet d'[accumulation](../lexique.html#accumulation).
+- Puis l'enseignant.e, par un geste clair, invite les élèves à réduire graduellement la portion silence de leur son de façon à accentuer l'effet d'[accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"}.
 - Terminer par un decrescendo ou enchaîner avec l'étape 2.
 
 ![Accum-3](../images/2022/05/accum-3.jpg)
@@ -177,7 +177,7 @@ Ajout du [variateur de hauteur/vitesse]
 
 - Chaque élève transpose le son en choisissant une hauteur à son choix, dans les graves ou les aigus.
 - Observer une bonne pause pour bien prendre le temps d'écouter les rapports harmoniques.
-- Par un geste bien identifiable, l'enseignant.e commande un lent mouvement de [glissando](../lexique.html#glissando) de tout le groupe vers l'extrême aigu.
+- Par un geste bien identifiable, l'enseignant.e commande un lent mouvement de [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"} de tout le groupe vers l'extrême aigu.
 - On termine par un decrescendo ou on enchaine avec l'étape 3.
 
 **Suggestion :**

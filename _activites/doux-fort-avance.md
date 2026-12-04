@@ -20,7 +20,7 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Cette activité permet l'approfondissement de la compréhension des notions d'intensité et de nuance et des procédés de composition contraste, rupture, [masque](../lexique.html#masque). Similaire à l'activité [[doux/fort facile](doux-fort-facile.html)] elle s'adresse à des élèves plus avancés et plus habiles dans la pratique de Fonofone.
+Cette activité permet l'approfondissement de la compréhension des notions d'intensité et de nuance et des procédés de composition contraste, rupture, [masque](../lexique.html#masque){:target="_blank" rel="noopener"}. Similaire à l'activité [[doux/fort facile](doux-fort-facile.html){:target="_blank" rel="noopener"}] elle s'adresse à des élèves plus avancés et plus habiles dans la pratique de Fonofone.
 
 Pour donner une suite créative à cette activité, aller à : [[doux/fort-création]](doux-fort-creation.html)
 
@@ -38,7 +38,7 @@ Pour donner une suite créative à cette activité, aller à : [[doux/fort-créa
 ## Intentions pédagogiques
 
 - Améliorer chez les élèves la perception des intensités et des nuances.
-- Initier les élèves aux procédés de composition liés à l'intensité et aux nuances (rupture, fondus, [masque](../lexique.html#masque)).
+- Initier les élèves aux procédés de composition liés à l'intensité et aux nuances (rupture, fondus, [masque](../lexique.html#masque){:target="_blank" rel="noopener"}).
 - Initier les élèves à la manipulation des outils appropriés.
 
 </div>
@@ -67,7 +67,7 @@ Au terme de l'activité:
 
 ### Savoirs essentiels
 
-- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque).
+- Procédés de composition : contraste, rupture, effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}.
 - Langage musical : intensités (doux/fort) et nuances (crescendo/decrescendo)
 - Technique de manipulation
 
@@ -78,17 +78,17 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/) (1770-1827)
+#### [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/){:target="_blank" rel="noopener"} (1770-1827)
 
-[*Sonate n* *o* *8* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq)
+[*Sonate n* *o* *8* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq){:target="_blank" rel="noopener"}
 
-[*Symphonie n* *o* *7 en* la *majeur*, op. 92, Allegretto (2e mouvement)](https://www.youtube.com/clip/UgkxRoElTH1m30fR0DMfQHpduxnlNb7CrAlA)
+[*Symphonie n* *o* *7 en* la *majeur*, op. 92, Allegretto (2e mouvement)](https://www.youtube.com/clip/UgkxRoElTH1m30fR0DMfQHpduxnlNb7CrAlA){:target="_blank" rel="noopener"}
 
-[Sonate "HammerKlavier", op. 106 (2è mouvement)](https://youtube.com/clip/UgkxTLJGmucE4lw75weiI5WCfzomB5r_MICe)
+[Sonate "HammerKlavier", op. 106 (2è mouvement)](https://youtube.com/clip/UgkxTLJGmucE4lw75weiI5WCfzomB5r_MICe){:target="_blank" rel="noopener"}
 
-#### [**Gilles Gobeil**](https://electrocd.com/fr/artiste/gobeil_gi/gilles-gobeil)
+#### [**Gilles Gobeil**](https://electrocd.com/fr/artiste/gobeil_gi/gilles-gobeil){:target="_blank" rel="noopener"}
 
-[Le vertige inconnu](https://www.youtube.com/watch?v=1D1H3JwuigY&ab_channel=sexisoverrated)
+[Le vertige inconnu](https://www.youtube.com/watch?v=1D1H3JwuigY&ab_channel=sexisoverrated){:target="_blank" rel="noopener"}
 
 
 </section>
@@ -125,7 +125,7 @@ Option : pointer tour à tour un élève, qui doit faire ressortir un peu son br
 #### Réalisation
 
 - Faire venir un élève au tableau et l'inviter à choisir dans les banques de sons Fonofone un son doux et un son fort.
-- Lui demander de déclencher d'abord le son fort, puis d'ajouter le son doux : que remarque t-il ? Si le choix des sons est judicieux, on n'entendra plus le son doux (effet de [masque](../lexique.html#masque)).
+- Lui demander de déclencher d'abord le son fort, puis d'ajouter le son doux : que remarque t-il ? Si le choix des sons est judicieux, on n'entendra plus le son doux (effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}).
 - Lui demander d'arrêter le son fort : que remarque t-il ?
 - Inviter un autre élève à refaire l'expérience en choisissant d'autres sons.
 

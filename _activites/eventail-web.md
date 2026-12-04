@@ -49,8 +49,8 @@ etiquette: "Musique-en ligne"
 
 ## Intentions pédagogiques
 
-- Initier les élèves aux notions d'unisson, octave, [cluster](../lexique.html#cluster), micro-intervalles, consonance/dissonance.
-- Familiariser les élèves avec le procédé de [glissando.](../lexique.html#glissando)
+- Initier les élèves aux notions d'unisson, octave, [cluster](../lexique.html#cluster){:target="_blank" rel="noopener"}, micro-intervalles, consonance/dissonance.
+- Familiariser les élèves avec le procédé de [glissando.](../lexique.html#glissando){:target="_blank" rel="noopener"}
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -90,13 +90,13 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte encadre--reperes-liens-18" markdown="1">
 
-### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann)
+### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann){:target="_blank" rel="noopener"}
 
-[Kreisleriana](https://youtu.be/J5FayGAxTf0?t=253) pour piano - 1838 
+[Kreisleriana](https://youtu.be/J5FayGAxTf0?t=253){:target="_blank" rel="noopener"} pour piano - 1838 
 
-### [Iannis Xenakis](https://fr.wikipedia.org/wiki/Iannis_Xenakis) - 1922 / 2001
+### [Iannis Xenakis](https://fr.wikipedia.org/wiki/Iannis_Xenakis){:target="_blank" rel="noopener"} - 1922 / 2001
 
-[Metastasis, pour 60 musiciens](https://www.youtube.com/clip/Ugkx4jJaVNNpeNbDhoCUrUlArlnSkNiiwLL7) - 1953/54
+[Metastasis, pour 60 musiciens](https://www.youtube.com/clip/Ugkx4jJaVNNpeNbDhoCUrUlArlnSkNiiwLL7){:target="_blank" rel="noopener"} - 1953/54
 
 </section>
 
@@ -130,8 +130,8 @@ Option : On active le **[métronome]**, et on le règle entre 20 et 40, ce qui g
 
 - *As-tu bien observé les consignes de préparation?*
 - *Dans quelle mesure as-tu bien suivi les mouvements du chef?*  
- *- Ton [glissando](../lexique.html#glissando) était-il bien exécuté?  - Que ferais-tu la prochaine fois pour mieux le réussir ?*
-- *Dans le déroulement de l’activité à quel moment a t-on a été dans une relation d'[unisson](../lexique.html#unisson), de micro-intervalles,  d'octave?*
+ *- Ton [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"} était-il bien exécuté?  - Que ferais-tu la prochaine fois pour mieux le réussir ?*
+- *Dans le déroulement de l’activité à quel moment a t-on a été dans une relation d'[unisson](../lexique.html#unisson){:target="_blank" rel="noopener"}, de micro-intervalles,  d'octave?*
 - *Quels étaient les moments de dissonance et ceux de consonance?*
 
 </div>

@@ -25,7 +25,7 @@ etiquette: "Musique-en ligne"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Suite à la réalisation de l'activité [Promenade en forêt](foret-descriptive-web.html), les élèves seront ici amenés à passer du descriptif à l'imaginaire en exprimant par la transformation des sons ce que l'image provoque : sensation de mystère ? de magie ? d'inquiétude ? de merveilleux ?
+Suite à la réalisation de l'activité [Promenade en forêt](foret-descriptive-web.html){:target="_blank" rel="noopener"}, les élèves seront ici amenés à passer du descriptif à l'imaginaire en exprimant par la transformation des sons ce que l'image provoque : sensation de mystère ? de magie ? d'inquiétude ? de merveilleux ?
 
 On peut appliquer cette démarche à d'autres environnements, par exemple une image de centre-ville, réaliste et transformée.
 
@@ -65,7 +65,7 @@ Au terme de cette activité :
 générer des idées, les structurer, établir un discours musical, expérimenter ce discours, le finaliser.
 - L'élève sera capable d'appliquer des stratégies propres à l'élaboration d'une forme :
  - ABA, ABACA, etc.
- - montée de tension, [rupture, ](doux-fort-creation.html)[accumulation ](accumulation-creation.html)
+ - montée de tension, [rupture, ](doux-fort-creation.html){:target="_blank" rel="noopener"}[accumulation ](accumulation-creation.html){:target="_blank" rel="noopener"}
  - éléments-surprise
 
 </div>
@@ -83,9 +83,9 @@ générer des idées, les structurer, établir un discours musical, expérimente
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann)
+### [Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann){:target="_blank" rel="noopener"}
 
-[Scènes de la forêt - L'oiseau prophète](https://youtube.com/clip/UgkxB1PO4IPrzLqXLxp12lEmqnVAcE7sb9D2)
+[Scènes de la forêt - L'oiseau prophète](https://youtube.com/clip/UgkxB1PO4IPrzLqXLxp12lEmqnVAcE7sb9D2){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -101,7 +101,7 @@ générer des idées, les structurer, établir un discours musical, expérimente
  - réfléchir aux caractéristiques des sons qu'ils entendent en relation à leur thème et les qualifier (*ex. sons aigus, agressifs, très doux, transposés dans le grave glissés, etc.*)
 - On en discute en collectif.
 - On peut imposer des règles, par exemple une durée, une forme (comme A - B - C - D - A), un son obligé...
-- Si on a d'abord réalisé l'activité "[Promenade en forêt](foret-descriptive-web.html)", l'enseignant.e peut recommander aux élèves d'utiliser les mêmes sons en les transformant.
+- Si on a d'abord réalisé l'activité "[Promenade en forêt](foret-descriptive-web.html){:target="_blank" rel="noopener"}", l'enseignant.e peut recommander aux élèves d'utiliser les mêmes sons en les transformant.
 
 </div>
 <div class="options__col" markdown="1">

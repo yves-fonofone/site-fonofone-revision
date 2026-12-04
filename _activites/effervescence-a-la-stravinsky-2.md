@@ -26,21 +26,21 @@ La musique de Stravinsky comporte souvent des moments de grande effervescence et
 
 ### Déroulement :
 
-- En suivant l'enseignant, les élèves procèdent à un lent [fondu enchaîné](../lexique.html#fondu-enchaine) durant lequel chacun fait entendre son propre fragment à tour de rôle en montant et redescendant son volume.
+- En suivant l'enseignant, les élèves procèdent à un lent [fondu enchaîné](../lexique.html#fondu-enchaine){:target="_blank" rel="noopener"} durant lequel chacun fait entendre son propre fragment à tour de rôle en montant et redescendant son volume.
 
 #### Variantes
 
 - On pourra s'amuser à faire jouer tout le monde ensemble et juger du degré de cacophonie.
-- On pourra aussi séparer la classe en quatre groupes et faire des mouvements de [fondu enchaîné](../lexique.html#fondu-enchaine) d'un groupe à l'autre.
+- On pourra aussi séparer la classe en quatre groupes et faire des mouvements de [fondu enchaîné](../lexique.html#fondu-enchaine){:target="_blank" rel="noopener"} d'un groupe à l'autre.
 
 #### Outils
 
-[![](../images/divers/outil-lecture.png) lecture continue](../outils.html)
+[![](../images/divers/outil-lecture.png){:target="_blank" rel="noopener"} lecture continue](../outils.html)
 
-[![](../images/divers/outil-fragmenteur.png) outil de sélection](../outils.html)
+[![](../images/divers/outil-fragmenteur.png){:target="_blank" rel="noopener"} outil de sélection](../outils.html)
 
-[![](../images/divers/outil-reverb.png) réverbérateur](../outils.html)
+[![](../images/divers/outil-reverb.png){:target="_blank" rel="noopener"} réverbérateur](../outils.html)
 
-[![](../images/divers/outil-transpositeur.png) transpositeur](../outils.html)
+[![](../images/divers/outil-transpositeur.png){:target="_blank" rel="noopener"} transpositeur](../outils.html)
 
-[![](../images/divers/outil-volume.png) volume](../outils.html)
+[![](../images/divers/outil-volume.png){:target="_blank" rel="noopener"} volume](../outils.html)

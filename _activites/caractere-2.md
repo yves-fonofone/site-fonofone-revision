@@ -26,7 +26,7 @@ Cette activité amène les élèves en travail d'équipe à composer et interpr�
 
 Idéalement, chaque élève disposera d'une tablette ou d'un Chromebook.
 
-Il est fortement recommandé de réaliser en préalable l'activité  **[Caractères (émotions)](caractere.html)**
+Il est fortement recommandé de réaliser en préalable l'activité  **[Caractères (émotions)](caractere.html){:target="_blank" rel="noopener"}**
 
 [< Propositions de réalisation](#realisation)
 
@@ -88,15 +88,15 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Le caractère en musique](https://fr.wikipedia.org/wiki/Caract%C3%A8re_(musique))
+### [Le caractère en musique](https://fr.wikipedia.org/wiki/Caract%C3%A8re_(musique)){:target="_blank" rel="noopener"}
 
-### **[Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann)**
+### **[Robert Schumann](https://fr.wikipedia.org/wiki/Robert_Schumann){:target="_blank" rel="noopener"}**
 
-[Scènes d'enfants, op 15 - Fürchtenmachen](https://www.youtube.com/watch?v=0zxLqNg6OfQ)
+[Scènes d'enfants, op 15 - Fürchtenmachen](https://www.youtube.com/watch?v=0zxLqNg6OfQ){:target="_blank" rel="noopener"}
 
-### [Modeste Moussorgsky](https://fr.wikipedia.org/wiki/Modeste_Moussorgski)
+### [Modeste Moussorgsky](https://fr.wikipedia.org/wiki/Modeste_Moussorgski){:target="_blank" rel="noopener"}
 
-[Tableaux d'une exposition - le Gnome](https://www.youtube.com/watch?v=WzYRzv8V1Fk&ab_channel=scottbrothersduo)
+[Tableaux d'une exposition - le Gnome](https://www.youtube.com/watch?v=WzYRzv8V1Fk&ab_channel=scottbrothersduo){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -107,12 +107,12 @@ Au terme de cette activité:
 
 #### Préparation
 
-Il est recommandé de réaliser d'abord l'activité **[Caractère 1](caractere.html)**
+Il est recommandé de réaliser d'abord l'activité **[Caractère 1](caractere.html){:target="_blank" rel="noopener"}**
 
 **Caractère 2 :**
 
 - L'enseignant.e explique aux élèves ce qu'est une forme A-B-A et les invite à proposer des variantes.
-- Revenir ensuite sur la notion de caractère. L'emploi d'émoticônes est une piste intéressante (voir la vidéo). Nous suggérons également l'article suivant : [<Indications de caractères.](https://fr.wikipedia.org/wiki/Caract%C3%A8re_(musique))
+- Revenir ensuite sur la notion de caractère. L'emploi d'émoticônes est une piste intéressante (voir la vidéo). Nous suggérons également l'article suivant : [<Indications de caractères.](https://fr.wikipedia.org/wiki/Caract%C3%A8re_(musique)){:target="_blank" rel="noopener"}
 
 </div>
 <div class="options__col" markdown="1">

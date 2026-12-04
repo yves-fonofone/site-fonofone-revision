@@ -30,7 +30,7 @@ Idéalement, les élèves auront travaillé en préalable les notions suivantes 
 
 [< Propositions de réalisation](#realisation)
 
-[< Proposition de SAÉ](../documents/2024/06/sae-beau-sublime.pdf)
+[< Proposition de SAÉ](../documents/2024/06/sae-beau-sublime.pdf){:target="_blank" rel="noopener"}
 
 </div>
 {% include fiche-media.html %}
@@ -115,7 +115,7 @@ Langage plastique :
 
 #### Préparation - Arts plastiques
 
-- L'enseignant.e présente la thématique et amène les élèves par des exemples à saisir la distinction entre le Beau et le Sublime. Projeter le document :[**Beau et Sublime.**](https://www.canva.com/design/DAF6Ew_SiGk/led1o1NoMTIKv9myO494qw/edit)
+- L'enseignant.e présente la thématique et amène les élèves par des exemples à saisir la distinction entre le Beau et le Sublime. Projeter le document :[**Beau et Sublime.**](https://www.canva.com/design/DAF6Ew_SiGk/led1o1NoMTIKv9myO494qw/edit){:target="_blank" rel="noopener"}
 
 </div>
 <div class="options__col" markdown="1">
@@ -130,11 +130,11 @@ Langage plastique :
 
 #### Cahier de l'élève
 
-#### [< Révision](../documents/2024/05/revision-lp.pdf)
+#### [< Révision](../documents/2024/05/revision-lp.pdf){:target="_blank" rel="noopener"}
 
-[< Exercice- "Sublime/Beau"](../documents/2024/05/exercice-sublime-beau.pdf)
+[< Exercice- "Sublime/Beau"](../documents/2024/05/exercice-sublime-beau.pdf){:target="_blank" rel="noopener"}
 
-[< Schéma - "Sublime"](../documents/2024/05/schema-sublime.pdf)
+[< Schéma - "Sublime"](../documents/2024/05/schema-sublime.pdf){:target="_blank" rel="noopener"}
 
 </div>
 </section>
@@ -203,7 +203,7 @@ Langage plastique :
 </div>
 </section>
 
-### [< Liste et évaluation](../documents/2024/05/liste-et-evaluation.pdf)
+### [< Liste et évaluation](../documents/2024/05/liste-et-evaluation.pdf){:target="_blank" rel="noopener"}
 
 ## Options pluridisciplinaires
 

@@ -23,7 +23,7 @@ etiquette: "Danse"
 
 Créer en équipe une chorégraphie sur un poème.
 
-On peut soit utiliser l'extrait intégré du poème de [St-Denys Garneau,](https://fr.wikipedia.org/wiki/Hector_de_Saint-Denys_Garneau) ["Regards et Jeux dans l'espace"](https://bibliotheque-mobile.quebec/saint-denys-garneau-regards-et-jeux-dans-lespace), (voix de [Julie Daoust)](https://www.francoislegault.ca/resume/julie-daoust/)
+On peut soit utiliser l'extrait intégré du poème de [St-Denys Garneau,](https://fr.wikipedia.org/wiki/Hector_de_Saint-Denys_Garneau){:target="_blank" rel="noopener"} ["Regards et Jeux dans l'espace"](https://bibliotheque-mobile.quebec/saint-denys-garneau-regards-et-jeux-dans-lespace){:target="_blank" rel="noopener"}, (voix de [Julie Daoust)](https://www.francoislegault.ca/resume/julie-daoust/){:target="_blank" rel="noopener"}
 
 soit, en collaboration avec l'enseignant.e de français, inviter les élèves à composer leur propre poème et à l'intégrer au Fono-image selon le modèle proposé.
 
@@ -90,13 +90,13 @@ Au terme de cette activité, l’élève sera capable de :
 
 #### Caroline Carlson
 
-[**La poésie en gestes**](https://www.youtube.com/watch?v=jtA-ojc-ti0&ab_channel=FranceCulture)
+[**La poésie en gestes**](https://www.youtube.com/watch?v=jtA-ojc-ti0&ab_channel=FranceCulture){:target="_blank" rel="noopener"}
 
-[**Biographie**](https://fr.wikipedia.org/wiki/Carolyn_Carlson)
+[**Biographie**](https://fr.wikipedia.org/wiki/Carolyn_Carlson){:target="_blank" rel="noopener"}
 
-#### [Hélène Blackburn](https://www.facebook.com/caspublic/videos/entrevue-avec-h%C3%A9l%C3%A8ne-blackburn/10154771617777491/)
+#### [Hélène Blackburn](https://www.facebook.com/caspublic/videos/entrevue-avec-h%C3%A9l%C3%A8ne-blackburn/10154771617777491/){:target="_blank" rel="noopener"}
 
-[**Cie "Cas public"**](http://caspublic.org)
+[**Cie "Cas public"**](http://caspublic.org){:target="_blank" rel="noopener"}
 
 </section>
 

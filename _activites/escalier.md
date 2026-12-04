@@ -20,7 +20,7 @@ etiquette: "Musique-tablette"
 
 Cette activité vise à développer la perception des nuances, du plus doux au plus fort.
 
-Après avoir choisi un son percussif et court, l'élève construira, à l'aide de l'outil [**arpégiateur**](../outils.html), une échelle de huit nuances en cherchant à créer une progression la plus régulière possible
+Après avoir choisi un son percussif et court, l'élève construira, à l'aide de l'outil [**arpégiateur**](../outils.html){:target="_blank" rel="noopener"}, une échelle de huit nuances en cherchant à créer une progression la plus régulière possible
 
 <h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="text-decoration: underline">Suggestion de réalisation</a></h4>
 
@@ -38,7 +38,7 @@ Après avoir choisi un son percussif et court, l'élève construira, à l'aide d
 ## Intentions pédagogiques
 
 - Améliorer chez les élèves la perception des nuances.
-- Familiariser les élèves avec l' outil[arpégiateur.](../outils.html)
+- Familiariser les élèves avec l' outil[arpégiateur.](../outils.html){:target="_blank" rel="noopener"}
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -57,7 +57,7 @@ Après avoir choisi un son percussif et court, l'élève construira, à l'aide d
 
 Au terme de l'activité:
 
-- L’élève sera capable de programmer une séquence de huit pas en crescendo avec l’[arpégiateur.](../outils.html)
+- L’élève sera capable de programmer une séquence de huit pas en crescendo avec l’[arpégiateur.](../outils.html){:target="_blank" rel="noopener"}
 - L’élève sera capable de coupler le métronome à l’arpégiateur.
 - L’élève sera capable d’activer la lecture en répondant avec précision aux gestes de direction.
 

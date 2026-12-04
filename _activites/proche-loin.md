@@ -21,7 +21,7 @@ etiquette: "Musique-tablette"
 
 Cette activité vise à développer la perception auditive de l'élève et son habileté à percevoir et créer des plans selon les différents paramètres du son : volume sonore, hauteur, timbre, qualité, durée. Elle contribuera également au développement du sens de la polyphonie.
 
-S'inscrit dans la suite de l'activité <[doux/fort.](doux-fort.html)
+S'inscrit dans la suite de l'activité <[doux/fort.](doux-fort.html){:target="_blank" rel="noopener"}
 
 Elle peut être réalisée individuellement ou en petites équipes.
 
@@ -41,7 +41,7 @@ Elle peut être réalisée individuellement ou en petites équipes.
 ## Intentions pédagogiques
 
 - Familiariser l'élève avec les concepts de plan sonore et de perspective sonore.
-- L'amener à prendre conscience des éléments qui influencent sa perception de la localisation d’un son dans l’espace (timbre, intensité, [réverbération](../lexique.html#reverberation), etc.) et à enrichir ou remettre en question ses représentations initiales par l’analyse comparée des sons.
+- L'amener à prendre conscience des éléments qui influencent sa perception de la localisation d’un son dans l’espace (timbre, intensité, [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}, etc.) et à enrichir ou remettre en question ses représentations initiales par l’analyse comparée des sons.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -87,7 +87,7 @@ Au terme de cette activité :
 
 - Écouter et analyser la vidéo : qu'est-ce qui distingue les deux sons? Lequel sonne proche? Lequel sonne loin ? Pourquoi?
 - Faire jouer les sons de la banque [proche-loin] liée à l'activité en demandant aux élèves lesquels sonnent proche et lesquels sonnent loin.
-- Donner des exemples d'éloignement du son par l'emploi d'un outil : par exemple réduire le volume, ajouter de la [réverbération](../lexique.html#reverberation), utiliser le [filtre](../outils.html)...
+- Donner des exemples d'éloignement du son par l'emploi d'un outil : par exemple réduire le volume, ajouter de la [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}, utiliser le [filtre](../outils.html){:target="_blank" rel="noopener"}...
 
 </div>
 <div class="options__col" markdown="1">
@@ -95,7 +95,7 @@ Au terme de cette activité :
 #### Réalisation
 
 - Demander à l'élève de choisir dans la banque [proche-loin] un son qui lui  semble proche et un autre qui lui semble loin.
-- L'élève fait jouer ensemble ses deux sons et à l’aide du [mélangeur](../outils.html) il  ajuste les niveaux, si nécessaire, de façon à entendre distinctement  l’un et l’autre tout en percevant  clairement deux plans distincts, un plan rapproché et un plan éloigné.
+- L'élève fait jouer ensemble ses deux sons et à l’aide du [mélangeur](../outils.html){:target="_blank" rel="noopener"} il  ajuste les niveaux, si nécessaire, de façon à entendre distinctement  l’un et l’autre tout en percevant  clairement deux plans distincts, un plan rapproché et un plan éloigné.
 - L'enseignant.e invite quelques élèves à présenter et commenter leur réalisation à l'ensemble du groupe.
 
 </div>
@@ -169,7 +169,7 @@ Chaque équipe doit réaliser une "image" sonore constituée de plusieurs plans.
 - On écoute et analyse <l'exemple ci-dessous.
 - On choisit et se répartit les sons entre les membres de l'équipe.
 - On se met d'accord sur la forme, sur le déroulement.  
- (Exemple : au début, tous les sons très doux et se confondant. Puis, tour à tour, on porte en avant un des ses sons, en montant le volume, en supprimant graduellement la [réverbération](../lexique.html#reverberation), ou tout autres procédés).
+ (Exemple : au début, tous les sons très doux et se confondant. Puis, tour à tour, on porte en avant un des ses sons, en montant le volume, en supprimant graduellement la [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}, ou tout autres procédés).
 
 </div>
 <div class="options__col" markdown="1">

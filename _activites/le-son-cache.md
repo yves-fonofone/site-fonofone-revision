@@ -48,7 +48,7 @@ Ce défi amusant aiguise la capacité d'écoute et d'attention de l'élève et l
 ## Intentions pédagogiques
 
 - Développer la perception auditive
-- Se familiariser avec l'[outil de sélection](https://fonofone.org/video/les-outils-fonofone-outil-de-selection/) et avec le métronome (option)
+- Se familiariser avec l'[outil de sélection](https://fonofone.org/video/les-outils-fonofone-outil-de-selection/){:target="_blank" rel="noopener"} et avec le métronome (option)
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
@@ -97,8 +97,8 @@ L'enseignant(e) montre préalablement à l'élève comment utiliser le métronom
 <div>
 <h4>Outils</h4>
 <div class="outils-photo__liste" style="gap: 10px">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
 </div>
 </div>
 <div class="solutions">

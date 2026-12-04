@@ -85,7 +85,7 @@ Pièce réalisée en 1 heure d'atelier
 
 Durant la phase préparatoire d'exploration libre, un élève a transformé le son [E_arpège] en le ralentissant et en le transposant de deux octaves dans les graves à l'aide du variateur de hauteur-vitesse.
 
-- L'enseignant propose que ce motif serve de base ([ostinato](../lexique.html#ostinato)) et qu'il soit le fil conducteur.
+- L'enseignant propose que ce motif serve de base ([ostinato](../lexique.html#ostinato){:target="_blank" rel="noopener"}) et qu'il soit le fil conducteur.
 - Les élèves se mettent d'accord pour accompagner ce motif de sons doux, pris exclusivement dans la banque "nature".
 
 **A. Douceur, calme, harmonie**
@@ -103,11 +103,11 @@ On réfléchit collectivement à la suite. Proposition adoptée : que chacun cho
 - Chacun choisit un son bruyant, devant se démarquer nettement des sons de la section A.
 - Au signe du chef, entrée simultanée de tous, sans transition.
 
-**A’. Douceur, calme, harmonie**. Procédé de rupture et de [masque](../lexique.html#masque)
+**A’. Douceur, calme, harmonie**. Procédé de rupture et de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}
 {: style="margin-top: 36px"}
 
 - Au signal du chef, tous coupent leur son bruyant. On réalise alors que les sons de la section A n’ont jamais été interrompus, mais étaient masqués par la masse sonore de la section B.
-- Une élève propose d'ajouter le son [boîte à musique]. Idée acceptée et quelques élèves décident d'ajouter également ce son, en lecture droite ou inversée. À noter que ce son est dans la même tonalité majeure (autour de do) que l’arpège en [ostinato](../lexique.html#ostinato), toujours présent.
+- Une élève propose d'ajouter le son [boîte à musique]. Idée acceptée et quelques élèves décident d'ajouter également ce son, en lecture droite ou inversée. À noter que ce son est dans la même tonalité majeure (autour de do) que l’arpège en [ostinato](../lexique.html#ostinato){:target="_blank" rel="noopener"}, toujours présent.
 
 #### Rétroaction/objectivation
 

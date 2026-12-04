@@ -22,7 +22,7 @@ etiquette: "Musique-tablette"
 
 Cette activité est une variante de l'activité [[Glissando]](glissando-tablette.html).
 
-Elle fait référence au mythe biblique de la [Tour de Babel](https://fr.wikipedia.org/wiki/Tour_de_Babel)qui, au sens figuré, signifie " *endroit où règne une grande confusion, où tout le monde parle sans pouvoir s'entendre"* Larousse). Traduit en musique, c'est le principe d'opposition entre ordre/désordre (flou tonal, tension harmonique, rythmique...).
+Elle fait référence au mythe biblique de la [Tour de Babel](https://fr.wikipedia.org/wiki/Tour_de_Babel){:target="_blank" rel="noopener"}qui, au sens figuré, signifie " *endroit où règne une grande confusion, où tout le monde parle sans pouvoir s'entendre"* Larousse). Traduit en musique, c'est le principe d'opposition entre ordre/désordre (flou tonal, tension harmonique, rythmique...).
 
 Le geste collectif de glissé vers les aigus puis vers les graves vient organiser le chaos initial provoqué par le mélange incohérent des souhaits de bonne journée dans plusieurs langues. Il structure le chaos, tout comme y contribuent les mouvements de decrescendo/crescendo, illustrés dans la présentation vidéo.
 
@@ -41,7 +41,7 @@ Après avoir expliqué aux élèves le mythe de la Tour de Babel et et le sens f
 ## Intentions pédagogiques
 
 - Sensibiliser les élèves aux notions d'ordre et de désordre en musique.
-- Initier les élèves aux techniques de [glissando](../lexique.html#glissando) et de [réverbération](../lexique.html#reverberation).
+- Initier les élèves aux techniques de [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"} et de [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}.
 - Améliorer la réponse des élèves aux gestes de direction.
 
 </div>
@@ -62,7 +62,7 @@ Après avoir expliqué aux élèves le mythe de la Tour de Babel et et le sens f
 Au terme de cette activité :
 
 - L'élève aura pris conscience du rapport entre tension et détente en musique.
-- L’élève sera capable de produire avec fluidité un [glissando](../lexique.html#glissando).
+- L’élève sera capable de produire avec fluidité un [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"}.
 - L’élève sera capable de répondre de manière précise aux gestes de direction.
 
 </div>
@@ -81,9 +81,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### **[Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven)**
+### **[Ludwig van Beethoven](https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven){:target="_blank" rel="noopener"}**
 
-<p style="padding-left: 2em"><a href="https://www.google.com/search?client=safari&amp;sca_esv=3bcdb22a83598c7d&amp;cs=0&amp;q=Beethoven+Symphony+9+movement+4&amp;sa=X&amp;ved=2ahUKEwiDlMOy0YyLAxWhCnkGHaBKOqkQpboHKAB6BAgBEAI&amp;biw=1799&amp;bih=1335&amp;dpr=2#fpstate=ive&amp;vld=cid:d2ac3056,vid:ChygZLpJDNE,st:0">Symphonie #9, 4e mvt</a></p>
+<p style="padding-left: 2em"><a href="https://www.google.com/search?client=safari&amp;sca_esv=3bcdb22a83598c7d&amp;cs=0&amp;q=Beethoven+Symphony+9+movement+4&amp;sa=X&amp;ved=2ahUKEwiDlMOy0YyLAxWhCnkGHaBKOqkQpboHKAB6BAgBEAI&amp;biw=1799&amp;bih=1335&amp;dpr=2#fpstate=ive&amp;vld=cid:d2ac3056,vid:ChygZLpJDNE,st:0" target="_blank" rel="noopener">Symphonie #9, 4e mvt</a></p>
 
 </section>
 
@@ -121,7 +121,7 @@ L'enseignant.e fait entendre chacun des souhaits de bonne journée en demandant 
 - En suivant le geste du chef, l'élève fait glisser le son vers l'extrême aigu à l'aide du variateur de hauteur / vitesse. 
 - Le chef dirige des mouvements de crescendo/decrescendo.
 - Puis, le chef commande un mouvement de glissé vers les extrêmes graves.
-- Ajouter la [réverbération](../lexique.html#reverberation) et conclure par un arrêt sec ou un decrescendo. 
+- Ajouter la [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"} et conclure par un arrêt sec ou un decrescendo. 
 
 </div>
 <div class="options__col" markdown="1">

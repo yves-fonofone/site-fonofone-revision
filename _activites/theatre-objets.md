@@ -22,7 +22,7 @@ qr_code: /images/2024/06/objets-animes.png
 <section class="rangee--egale">
 <div class="encadre encadre--blanc" markdown="1">
 
-Projet réalisé par [Karine St-Arnaud](https://www.theatresouslamain.com/theatresouslamain.com/Accueil.html), comédienne et marionnettiste, et [Yves Daoust](https://electrocd.com/fr/artiste/daoust_yv/yves-daoust), compositeur.
+Projet réalisé par [Karine St-Arnaud](https://www.theatresouslamain.com/theatresouslamain.com/Accueil.html){:target="_blank" rel="noopener"}, comédienne et marionnettiste, et [Yves Daoust](https://electrocd.com/fr/artiste/daoust_yv/yves-daoust){:target="_blank" rel="noopener"}, compositeur.
 
 </div>
 <div>
@@ -118,9 +118,9 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Donner vie à un objet - Benjamin Déziel](https://www.youtube.com/watch?v=WJB3H_leJUY)
+### [Donner vie à un objet - Benjamin Déziel](https://www.youtube.com/watch?v=WJB3H_leJUY){:target="_blank" rel="noopener"}
 
-### [Contes ZEN - Théâtre de la pire espèce](https://pire-espece.com/spectacles/contes-zen-du-potager/)
+### [Contes ZEN - Théâtre de la pire espèce](https://pire-espece.com/spectacles/contes-zen-du-potager/){:target="_blank" rel="noopener"}
 
 </section>
 

@@ -59,14 +59,14 @@ Réalisation au Camp musical Père-Lindsay, Val-St-Côme, Québec
 Au terme de cette activité :
 
 - L’élève sera capable d'identifier/différencier/utiliser les nuances
-- L’élève sera capable de réaliser les mouvements de crescendo/decrescendo appropriés et, en option, des gestes fluides de [glissando](../lexique.html#glissando).
+- L’élève sera capable de réaliser les mouvements de crescendo/decrescendo appropriés et, en option, des gestes fluides de [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"}.
 
 </div>
 <aside class="encadre encadre--blanc" markdown="1">
 
 ### Savoirs essentiels
 
-- Crescendo/decrescendo, [glissando](../lexique.html#glissando)
+- Crescendo/decrescendo, [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"}
 - Technique de manipulation appropriée
 - Réponse aux indications du chef
 

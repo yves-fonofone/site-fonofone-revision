@@ -76,8 +76,8 @@ Au terme de cette activité :
 #### Outils
 
 <div class="outils-cartes">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
 </div>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
@@ -90,7 +90,7 @@ Au terme de cette activité :
 - L'animateur choisit un segment et demande à l'élève de l'installer dans l'onglet 1.
 - L'élève cherche les deux autres segments et les installe dans les deux onglets inoccupés.
 - L'animateur désigne un élève qui pense avoir trouvé la réponse.
-- En utilisant l'outil "[mélangeur](../outils.html)", l'élève doit enchaîner dans l'ordre les trois segments, et le plus précisément possible.<br>**La boucle doit être désactivée.**
+- En utilisant l'outil "[mélangeur](../outils.html){:target="_blank" rel="noopener"}", l'élève doit enchaîner dans l'ordre les trois segments, et le plus précisément possible.<br>**La boucle doit être désactivée.**
 
 OPTION
 

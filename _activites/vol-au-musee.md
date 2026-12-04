@@ -87,11 +87,11 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [Couronne royale de Bavière](https://fr.wikipedia.org/wiki/Couronne_royale_de_Bavi%C3%A8re)
+#### [Couronne royale de Bavière](https://fr.wikipedia.org/wiki/Couronne_royale_de_Bavi%C3%A8re){:target="_blank" rel="noopener"}
 
-#### [Joyaux de la Couronne de Bavière](https://fr.wikipedia.org/wiki/Joyaux_de_la_Couronne_de_Bavi%C3%A8re)
+#### [Joyaux de la Couronne de Bavière](https://fr.wikipedia.org/wiki/Joyaux_de_la_Couronne_de_Bavi%C3%A8re){:target="_blank" rel="noopener"}
 
-#### [Résidence de Munich](https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_Munich)
+#### [Résidence de Munich](https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_Munich){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -142,7 +142,7 @@ Dans chaque équipe :
 - Animer une discussion en grand groupe à propos des présentations des élèves.
 - Modeler l’appréciation et l’utilisation du vocabulaire disciplinaire en reformulant certains commentaires ou en demandant aux élèves de préciser leur pensée.
 
-Voir : [**Grille d'évaluation**](../documents/2023/04/vol-au-musee-grille-eval.pdf)
+Voir : [**Grille d'évaluation**](../documents/2023/04/vol-au-musee-grille-eval.pdf){:target="_blank" rel="noopener"}
 
  Proposée par Émilie Poirier
 

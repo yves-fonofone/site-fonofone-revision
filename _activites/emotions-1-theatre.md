@@ -24,7 +24,7 @@ Cette activité permet à l’élève d'apprendre à exprimer ses émotions par 
 
 ***Cette première phase d'exploration des émotions pourra être suivie d'une seconde phase, plus créative,  où les élèves seront amenés à inventer une histoire en liaison avec l'expression sonore des émotions.***
 
-Voir : **["Une histoire pleine d'émotions"](emotions-dramatisation.html)**
+Voir : **["Une histoire pleine d'émotions"](emotions-dramatisation.html){:target="_blank" rel="noopener"}**
 
 École de L'Altitude, Pierrefonds, Québec
 
@@ -93,11 +93,11 @@ Au terme de l’activité
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### **[Qu'est-ce qu'une émotion](https://actintheatre.com/fr/qu_est_ce_qu_une_emotion_sentiment)**
+#### **[Qu'est-ce qu'une émotion](https://actintheatre.com/fr/qu_est_ce_qu_une_emotion_sentiment){:target="_blank" rel="noopener"}**
 
-#### [L'exagération et le jeu clownesque](https://squat.telequebec.tv/videos/11079)
+#### [L'exagération et le jeu clownesque](https://squat.telequebec.tv/videos/11079){:target="_blank" rel="noopener"}
 
-#### **"[C'est pas sorcier"](https://www.youtube.com/watch?v=pyeXvjCVfy8&ab_channel=C%27estpassorcier)**
+#### **"[C'est pas sorcier"](https://www.youtube.com/watch?v=pyeXvjCVfy8&ab_channel=C%27estpassorcier){:target="_blank" rel="noopener"}**
 
 </section>
 

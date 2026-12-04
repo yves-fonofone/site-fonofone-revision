@@ -84,21 +84,21 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [**Lucinda Childs**](https://fr.wikipedia.org/wiki/Lucinda_Childs)
+#### [**Lucinda Childs**](https://fr.wikipedia.org/wiki/Lucinda_Childs){:target="_blank" rel="noopener"}
 
-[**Solo for "Dance"**](https://www.paris-art.com/dance-2/)
+[**Solo for "Dance"**](https://www.paris-art.com/dance-2/){:target="_blank" rel="noopener"}
 
-#### [**Anne Teresa De Keersmaeker**](https://www.youtube.com/watch?v=WogmINpL_4Y)
+#### [**Anne Teresa De Keersmaeker**](https://www.youtube.com/watch?v=WogmINpL_4Y){:target="_blank" rel="noopener"}
 
-#### [**Steve Reich**](https://fr.wikipedia.org/wiki/Steve_Reich)
+#### [**Steve Reich**](https://fr.wikipedia.org/wiki/Steve_Reich){:target="_blank" rel="noopener"}
 
-#### [**Philip Glass**](https://fr.wikipedia.org/wiki/Philip_Glass)
+#### [**Philip Glass**](https://fr.wikipedia.org/wiki/Philip_Glass){:target="_blank" rel="noopener"}
 
 </section>
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-Cliquer **[ICI](https://vimeo.com/948747705/de95ed1a30?share=copy)** pour visionner une réalisation avec un groupe de niveau secondaire. L'enseignante a adapté l'activité en utilisant une image et des sons de son choix.
+Cliquer **[ICI](https://vimeo.com/948747705/de95ed1a30?share=copy){:target="_blank" rel="noopener"}** pour visionner une réalisation avec un groupe de niveau secondaire. L'enseignante a adapté l'activité en utilisant une image et des sons de son choix.
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">

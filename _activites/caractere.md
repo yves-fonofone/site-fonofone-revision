@@ -20,7 +20,7 @@ etiquette: Musique-en ligne
 <section class="encadre encadre--description">
   <div class="encadre__texte">
     <p>Cette activité amène l'élève à identifier et exprimer les sensations, impressions, émotions ou sentiments qu'il ressent à l'écoute d'une musique et à les associer à un élément de langage.</p>
-    <p>Elle peut servir de préparation à un travail plus élaboré de création et de performance en équipes (voir &lt; <a href="caractere-2.html">Caractère 2</a>).</p>
+    <p>Elle peut servir de préparation à un travail plus élaboré de création et de performance en équipes (voir &lt; <a href="caractere-2.html" target="_blank" rel="noopener">Caractère 2</a>).</p>
     <p>À noter qu'on peut faire (ou refaire) cette activité selon d'autres éléments langagiers,<br>
     par exemple : - le tempo (lent, modéré, rapide...) - l'intensité (ppp, mf, fff...) - la tonalité (pour des élèves très avancés).</p>
     <p><a href="#preparation">&lt; Proposition de réalisation</a></p>
@@ -156,7 +156,7 @@ etiquette: Musique-en ligne
     <ul class="puces">
       <li>Si le travail se fait en équipe, les élèves se mettent d'accord sur le choix des extraits en fonction du critère d'association ou d'opposition sur lequel il y a entente.<br>
       Exemples : <em>« c'est triste… c'est joyeux, ça va vite… c'est calme parce que c'est lent… »</em></li>
-      <li>On pratique l'enchaînement (idéalement les élèves auront fait préalablement un exercice de <a href="../lexique.html#fondu-enchaine">fondu/enchaîné</a>).</li>
+      <li>On pratique l'enchaînement (idéalement les élèves auront fait préalablement un exercice de <a href="../lexique.html#fondu-enchaine" target="_blank" rel="noopener">fondu/enchaîné</a>).</li>
       <li>Les équipes font entendre leur enchaînement à la classe en identifiant l'émotion de chaque extrait et en l'associant à un élément de langage.</li>
       <li>Inviter les autres élèves à commenter.</li>
     </ul>

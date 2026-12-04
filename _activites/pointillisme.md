@@ -124,7 +124,7 @@ L'enseignant.e peut énoncer des règles, par exemple :
  - demander qu'elles s'entrecroisent (fondu-enchaîné),  
  -  exiger qu'il y ait au moins un son transformé
 
-- L'élève détermine le parcours du curseur à travers son dessin et peut l'automatiser. ([voir tutoriel](https://fonofone.org/activite/automatisation/))
+- L'élève détermine le parcours du curseur à travers son dessin et peut l'automatiser. ([voir tutoriel](https://fonofone.org/activite/automatisation/){:target="_blank" rel="noopener"})
 - Présentation devant la classe.
 
 </div>

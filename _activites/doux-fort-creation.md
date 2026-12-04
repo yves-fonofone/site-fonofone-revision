@@ -64,7 +64,7 @@ Au terme de l'activité:
 
 ### Savoirs essentiels
 
-- Procédé de composition (contraste, rupture, effet de [masque](../lexique.html#masque))
+- Procédé de composition (contraste, rupture, effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"})
 - Forme personnelle : phrase musicale
 - Règles de musique d'ensemble
 
@@ -75,17 +75,17 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/) (1770-1827)
+#### [**Ludwig Van Beethoven**](https://www.enthroned.be/beethoven-par-ou-commencer-avec-sa-musique/){:target="_blank" rel="noopener"} (1770-1827)
 
-[*Sonate* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq)
+[*Sonate* « Pathétique », op. 13, Introduction](https://youtube.com/clip/UgkxwRJNHWHxZlfXFCE7Vg4B9LAGlpELufNq){:target="_blank" rel="noopener"}
 
-[*Symphonie n* *o* *7 en* la *majeur*, op. 92, Allegretto (2e mouvement)](https://www.youtube.com/clip/UgkxRoElTH1m30fR0DMfQHpduxnlNb7CrAlA)
+[*Symphonie n* *o* *7 en* la *majeur*, op. 92, Allegretto (2e mouvement)](https://www.youtube.com/clip/UgkxRoElTH1m30fR0DMfQHpduxnlNb7CrAlA){:target="_blank" rel="noopener"}
 
-[Sonate "HammerKlavier", op. 106 (2è mouvement)](https://youtube.com/clip/UgkxTLJGmucE4lw75weiI5WCfzomB5r_MICe)
+[Sonate "HammerKlavier", op. 106 (2è mouvement)](https://youtube.com/clip/UgkxTLJGmucE4lw75weiI5WCfzomB5r_MICe){:target="_blank" rel="noopener"}
 
-#### [**Gilles Gobeil**](https://electrocd.com/fr/artiste/gobeil_gi/gilles-gobeil)
+#### [**Gilles Gobeil**](https://electrocd.com/fr/artiste/gobeil_gi/gilles-gobeil){:target="_blank" rel="noopener"}
 
-[Le vertige inconnu](https://www.youtube.com/watch?v=1D1H3JwuigY&ab_channel=sexisoverrated)
+[Le vertige inconnu](https://www.youtube.com/watch?v=1D1H3JwuigY&ab_channel=sexisoverrated){:target="_blank" rel="noopener"}
 
 
 </section>

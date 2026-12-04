@@ -18,7 +18,7 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Cette activité collective initie les élèves à la technique du filtre et les amène à produire une [mélodie de timbre](../lexique.html#melodie-de-timbre), c'est-à-dire à faire évoluer un son en agissant sur sa couleur plutôt que sur sa hauteur.
+Cette activité collective initie les élèves à la technique du filtre et les amène à produire une [mélodie de timbre](../lexique.html#melodie-de-timbre){:target="_blank" rel="noopener"}, c'est-à-dire à faire évoluer un son en agissant sur sa couleur plutôt que sur sa hauteur.
 
 En isolant tantôt les zones graves, tantôt les zones aiguës du spectre, les élèves créent deux voix distinctes et se familiarisent avec les notions de timbre, de zone spectrale et de polyphonie.
 
@@ -54,7 +54,7 @@ En isolant tantôt les zones graves, tantôt les zones aiguës du spectre, les �
 
 Au terme de cette activité :
 
-- L'élève sera capable de produire une [mélodie de timbre](../lexique.html#melodie-de-timbre) à l'aide du filtre.
+- L'élève sera capable de produire une [mélodie de timbre](../lexique.html#melodie-de-timbre){:target="_blank" rel="noopener"} à l'aide du filtre.
 - L’élève sera capable d’identifier ou de différencier des éléments de langage.
 
 </div>
@@ -71,9 +71,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc outils-photo outils-photo--serre">
 <div class="outils-photo__liste">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-filtre.png" alt="">filtre</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-filtre.png" alt="">filtre</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
 </div>
 </section>
 

@@ -79,9 +79,9 @@ Au terme de l’activité
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-- [Qu'est-ce qu'une émotion](https://fondation-lamap.org/documentation-scientifique/qu-est-ce-que-les-emotions)
-- [L'exagération et le jeu clownesque](https://squat.telequebec.tv/videos/11079)
-- ["C'est pas sorcier"](https://www.youtube.com/watch?v=pyeXvjCVfy8&ab_channel=C%27estpassorcier)
+- [Qu'est-ce qu'une émotion](https://fondation-lamap.org/documentation-scientifique/qu-est-ce-que-les-emotions){:target="_blank" rel="noopener"}
+- [L'exagération et le jeu clownesque](https://squat.telequebec.tv/videos/11079){:target="_blank" rel="noopener"}
+- ["C'est pas sorcier"](https://www.youtube.com/watch?v=pyeXvjCVfy8&ab_channel=C%27estpassorcier){:target="_blank" rel="noopener"}
 
 #### Réalisation-scénario
 

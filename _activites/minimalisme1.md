@@ -70,7 +70,7 @@ Elle permet également d’initier les élèves à différents procédés de com
 
 Au terme de cette activité:
 
-- L'élève sera capable d'utiliser le procédé d'[ostinato](../lexique.html#ostinato).
+- L'élève sera capable d'utiliser le procédé d'[ostinato](../lexique.html#ostinato){:target="_blank" rel="noopener"}.
 - L’élève sera capable de se synchroniser à une pulsation.
 
 - L’élève sera capable de construire son idée musicale en appliquant un procédé.
@@ -82,7 +82,7 @@ Au terme de cette activité:
 
 - Pulsation rythmique
 - Mesure
-- Procédé de composition : [accumulation](../lexique.html#accumulation) et [ostinato](../lexique.html#ostinato)
+- Procédé de composition : [accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} et [ostinato](../lexique.html#ostinato){:target="_blank" rel="noopener"}
 
 </aside>
 </section>
@@ -91,15 +91,15 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [Steve Reich](https://fr.wikipedia.org/wiki/Steve_Reich)
+#### [Steve Reich](https://fr.wikipedia.org/wiki/Steve_Reich){:target="_blank" rel="noopener"}
 
-[Music for pieces of wood](https://www.google.com/search?q=music+for+6+pieces+of+wood&oq=music+for+6+pieces+of+wood&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIKCAIQIRgWGB0YHjIKCAMQIRgWGB0YHjIKCAQQIRgWGB0YHjIKCAUQIRgWGB0YHjIKCAYQIRgWGB0YHjIKCAcQIRgWGB0YHjIKCAgQIRgWGB0YHjIKCAkQIRgWGB0YHtIBCTE1NzU5ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:3ad6b200,vid:i4JQD0cy87I)
+[Music for pieces of wood](https://www.google.com/search?q=music+for+6+pieces+of+wood&oq=music+for+6+pieces+of+wood&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIKCAIQIRgWGB0YHjIKCAMQIRgWGB0YHjIKCAQQIRgWGB0YHjIKCAUQIRgWGB0YHjIKCAYQIRgWGB0YHjIKCAcQIRgWGB0YHjIKCAgQIRgWGB0YHjIKCAkQIRgWGB0YHtIBCTE1NzU5ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:3ad6b200,vid:i4JQD0cy87I){:target="_blank" rel="noopener"}
 
-[Drumming](https://www.youtube.com/watch?v=vZEcwHBBQhI&list=RDEMnsb0qGcZrToUPskSooohCQ&index=9)
+[Drumming](https://www.youtube.com/watch?v=vZEcwHBBQhI&list=RDEMnsb0qGcZrToUPskSooohCQ&index=9){:target="_blank" rel="noopener"}
 
-#### [Érik Satie](https://fr.wikipedia.org/wiki/Erik_Satie)
+#### [Érik Satie](https://fr.wikipedia.org/wiki/Erik_Satie){:target="_blank" rel="noopener"}
 
-[Entr'Acte](https://www.bing.com/videos/riverview/relatedvideo?&q=Satie+Entr%22acte&&mid=6AB05380E68882E686EA6AB05380E68882E686EA&&FORM=VRDGAR)
+[Entr'Acte](https://www.bing.com/videos/riverview/relatedvideo?&q=Satie+Entr%22acte&&mid=6AB05380E68882E686EA6AB05380E68882E686EA&&FORM=VRDGAR){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -114,7 +114,7 @@ Au terme de cette activité:
 #### Préparation
 
 - L'élève choisit un son dans la banque [sons brefs] ou [sons résonnants] et l'installe dans Fonofone 1 et 2.
-- L'élève va à [l'arpégiateur](https://fonofone.org/video/arpegiateur-web/) de la première console "Fonofone"  et crée un relief mélodique en ajustant chaque pas à la hauteur souhaitée.
+- L'élève va à [l'arpégiateur](https://fonofone.org/video/arpegiateur-web/){:target="_blank" rel="noopener"} de la première console "Fonofone"  et crée un relief mélodique en ajustant chaque pas à la hauteur souhaitée.
 - Puis, il/elle refait l'opération pour la seconde console "Fonofone".
 - Si on utilise Fonofone en version web, bien s'assurer que les métronomes sont activés et réglés à la même valeur de pulsation.
 - **ATTENTION !** Quand cette préparation est terminée, ne pas oublier de bien remettre à **0** tous les boutons de volume des deux arpégiateurs, puis désactiver la lecture.

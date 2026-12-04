@@ -32,8 +32,8 @@ L'activité peut également être réalisée en mode individuel.
 [< Propositions de réalisation](#realisation)
 
 <div class="ligne-qr">
-<h4>Activité connexe : <a href="proche-loin-web.html">&lt; proche-loin</a></h4>
-<a href="proche-loin-web.html"><img src="../images/2022/05/proche-loin-1.png" alt="Code QR : console de l’activité proche-loin" class="qr"></a>
+<h4>Activité connexe : <a href="proche-loin-web.html" target="_blank" rel="noopener">&lt; proche-loin</a></h4>
+<a href="proche-loin-web.html" target="_blank" rel="noopener"><img src="../images/2022/05/proche-loin-1.png" alt="Code QR : console de l’activité proche-loin" class="qr"></a>
 </div>
 
 </div>
@@ -90,7 +90,7 @@ Au terme de cette activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [L'histoire de l'ntensité en musique](https://fr.wikipedia.org/wiki/Nuance_(musique))
+### [L'histoire de l'ntensité en musique](https://fr.wikipedia.org/wiki/Nuance_(musique)){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -121,7 +121,7 @@ Variantes :
 
 - L'élève choisit son propre son ou extrait musical qu'il installe dans chaque zone.
 - (Intéressant au casque d'écoute)  
- Ajouter un mouvement de [panoramisation](../lexique.html#panoramisation) en plaçant dans chaque zone le bouton de volume dans une position différente, de gauche à droite.
+ Ajouter un mouvement de [panoramisation](../lexique.html#panoramisation){:target="_blank" rel="noopener"} en plaçant dans chaque zone le bouton de volume dans une position différente, de gauche à droite.
 
 </div>
 <div class="options__col" markdown="1">

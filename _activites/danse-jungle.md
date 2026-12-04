@@ -96,9 +96,9 @@ Au terme de cette activité, l’élève sera capable :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-####  < [La faune et la flore en Amazonie](https://awe-amazonia.com/index.php/la-faune-et-la-flore-en-amazonie/)
+####  < [La faune et la flore en Amazonie](https://awe-amazonia.com/index.php/la-faune-et-la-flore-en-amazonie/){:target="_blank" rel="noopener"}
 
-#### [< L'explorateur Jacques Cousteau en Amazonie](https://www.google.com/search?q=Cousteau+Amazonie&oq=Cousteau+Amazonie&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIICAEQABgWGB7SAQg1NDk2ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:08c86f80,vid:d0gQSKXiOis,st:0)
+#### [< L'explorateur Jacques Cousteau en Amazonie](https://www.google.com/search?q=Cousteau+Amazonie&oq=Cousteau+Amazonie&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIICAEQABgWGB7SAQg1NDk2ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:08c86f80,vid:d0gQSKXiOis,st:0){:target="_blank" rel="noopener"}
 
 #### dans la jungle
 

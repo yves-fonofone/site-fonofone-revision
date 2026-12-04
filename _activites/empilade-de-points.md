@@ -20,9 +20,9 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Dans cette activité collective, les élèves construisent une [accumulation](../lexique.html#accumulation) en multipliant des sons brefs, entrés un à un au signe du chef. En réduisant peu à peu le silence de leur son, ils produisent une accélération rythmique qui fait glisser la texture de la verticalité vers l'horizontalité.
+Dans cette activité collective, les élèves construisent une [accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} en multipliant des sons brefs, entrés un à un au signe du chef. En réduisant peu à peu le silence de leur son, ils produisent une accélération rythmique qui fait glisser la texture de la verticalité vers l'horizontalité.
 
-Les élèves se familiarisent ainsi avec les notions de densité, de [rythme aléatoire](../lexique.html#rythme-aleatoire) et de [spatialisation](../lexique.html#spatialisation), découvrent les différents types d'attaque sonore (ferme, douce, sèche, avec résonance) et apprennent à répondre avec précision aux gestes de direction.
+Les élèves se familiarisent ainsi avec les notions de densité, de [rythme aléatoire](../lexique.html#rythme-aleatoire){:target="_blank" rel="noopener"} et de [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}, découvrent les différents types d'attaque sonore (ferme, douce, sèche, avec résonance) et apprennent à répondre avec précision aux gestes de direction.
 
 </div>
 </section>
@@ -49,7 +49,7 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 ### Intentions pédagogiques
 
-- Familiariser les élèves avec une ou quelques-unes des notions suivantes : accélération, [rythme aléatoire](../lexique.html#rythme-aleatoire), verticalité-horizontalité, densité, [spatialisation](../lexique.html#spatialisation), [glissando](../lexique.html#glissando).
+- Familiariser les élèves avec une ou quelques-unes des notions suivantes : accélération, [rythme aléatoire](../lexique.html#rythme-aleatoire){:target="_blank" rel="noopener"}, verticalité-horizontalité, densité, [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}, [glissando](../lexique.html#glissando){:target="_blank" rel="noopener"}.
 - Amener les élèves à connaître les types d’attaque sonore : ferme, douce, sèche, avec résonance.
 - Améliorer la réponse des élèves aux gestes de direction.
 
@@ -68,9 +68,9 @@ L'élève est capable de répondre avec précision aux gestes de direction.
 
 <section class="encadre encadre--blanc outils-photo outils-photo--serre">
 <div class="outils-photo__liste">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-variateur.png" alt="">variateur de hauteur/vitesse</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-variateur.png" alt="">variateur de hauteur/vitesse</a>
 </div>
 </section>
 
@@ -160,7 +160,7 @@ Chaque élève choisit librement un son dans la banque [accu-points].
 </aside>
 </section>
 
-### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/))
+### Une proposition de suite ([visionner la vidéo](https://fonofone.org/video/accumulation-de-points/){:target="_blank" rel="noopener"})
 
 <section class="encadre encadre--blanc geste-banque">
 <div class="geste-banque__principal" markdown="1">
@@ -208,12 +208,12 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 (Période d'une heure, ou plus...)
 
 - Diviser le groupe en quelques équipes.
-- En s'inspirant des activités précédentes, chaque équipe est invitée à composer une courte pièce autour du procédé d'[accumulation](../lexique.html#accumulation) : déterminer les sons, le scénario, et mettre en place l'exécution. L'enseignant incite les élèves à non pas reproduire les activités dirigées précédentes, mais à faire preuve d'imagination et d'inventivité.
+- En s'inspirant des activités précédentes, chaque équipe est invitée à composer une courte pièce autour du procédé d'[accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} : déterminer les sons, le scénario, et mettre en place l'exécution. L'enseignant incite les élèves à non pas reproduire les activités dirigées précédentes, mais à faire preuve d'imagination et d'inventivité.
 - Puis, chaque équipe exécute sa réalisation devant l'ensemble du groupe.
 
 #### Rétroaction/objectivation
 
-- *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation) est-il évident ?*
+- *Dans chaque pièce, le procédé d'[accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} est-il évident ?*
 - *Quel est dans chacune d'elles l'élément original qui se démarque des modèles (activités dirigées réalisées précédemment) ?*
 - *Peut-on décrire l’intention ? La forme ?*
 
@@ -229,7 +229,7 @@ En plus du son de bambou, chaque élève sélectionne dans les onglets 2 et 3 le
 
 Les élèves ont choisi d'établir une toile de fond à partir des sons [mélopée] et [ritournelle], présents jusqu'à la fin. Différents sons se sont empilés graduellement, créant en avant-plan un joli paysage sonore s'estompant graduellement à la fin pour laisser place à la trame de fond, accompagnée de quelques sons de bambou.
 
-La forme de cette section B reprend donc, avec moins de densité, le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation) de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
+La forme de cette section B reprend donc, avec moins de densité, le procédé compositionnel de la section A ([accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"} de sons de bambous) avec cette fois-ci des sources sonores hétérogènes.
 
 </section>
 

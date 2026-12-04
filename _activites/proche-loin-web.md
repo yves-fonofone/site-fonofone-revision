@@ -41,7 +41,7 @@ Cette activité permet d'explorer cette approche de manière plus "cinématograp
 
 ## Intentions pédagogiques
 
-- Éveiller l'élève à la perception de la [perspective sonore](https://www.cairn.info/revue-communications-2009-2-page-139.htm) (plans ou couches sonores situées è des distances relatives les unes des autres).  Il/elle prend conscience des éléments qui influencent sa perception de la localisation d’un son dans l’espace (timbre, intensité, [réverbération](../lexique.html#reverberation), etc.) et enrichit ou remet en question ses représentations initiales par l’analyse comparée des sons.
+- Éveiller l'élève à la perception de la [perspective sonore](https://www.cairn.info/revue-communications-2009-2-page-139.htm){:target="_blank" rel="noopener"} (plans ou couches sonores situées è des distances relatives les unes des autres).  Il/elle prend conscience des éléments qui influencent sa perception de la localisation d’un son dans l’espace (timbre, intensité, [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}, etc.) et enrichit ou remet en question ses représentations initiales par l’analyse comparée des sons.
 
 - Développer l’habileté de l'élève à créer un effet de perspective sonore.
 - Développer l'habileté de l'élève à manipuler les outils Fonofone.
@@ -55,7 +55,7 @@ Cette activité permet d'explorer cette approche de manière plus "cinématograp
 
 #### Préalables
 
-Connaissance requise des outils [ **volume** ] - [ **filtre** ] - [ **[réverbération](../lexique.html#reverberation)** ]
+Connaissance requise des outils [ **volume** ] - [ **filtre** ] - [ **[réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"}** ]
 
 </aside>
 </section>
@@ -89,9 +89,9 @@ Au terme de l'activité:
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-### [Claude Debussy](https://fr.wikipedia.org/wiki/Claude_Debussy)
+### [Claude Debussy](https://fr.wikipedia.org/wiki/Claude_Debussy){:target="_blank" rel="noopener"}
 
-[**Préludes, Livre 2,1. Brouillards**](https://youtube.com/clip/Ugkxfi6UjkyvGD2lRY__UUXhCJz9Cli90rrl)
+[**Préludes, Livre 2,1. Brouillards**](https://youtube.com/clip/Ugkxfi6UjkyvGD2lRY__UUXhCJz9Cli90rrl){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -103,7 +103,7 @@ Au terme de l'activité:
 - Faire écouter quelques-uns des sons en demandant aux élèves s'ils sonnent proche ou loin:  
  -  volume sonore (*ff, mp,   pp )* - qualité du son (sonne "plein", riche, ou filtré)  - sec/réverbéré ? -  lieu intérieur ou extérieur ?          
 - Est-ce qu’un son lointain peut être plus fort qu’un son proche ?  
-      Analyser le son[< train-feuilles](../audio/activites/proche-loin-web/train-feuilles.m4a):  
+      Analyser le son[< train-feuilles](../audio/activites/proche-loin-web/train-feuilles.m4a){:target="_blank" rel="noopener"}:  
  le son du train est plus fort que le son des feuilles.  
  Pourtant, on perçoit bien que le train est plus loin. **Pourquoi ?**
 
@@ -179,7 +179,7 @@ Au terme de l'activité:
 - *Est-ce tu entends bien les deux sons? Si oui/non pourquoi ?*
 - *Est-ce que tu perçois bien le son proche et le son lointain? Si oui, pourquoi? Qu’est-ce qui les distingue ? Sinon, à ton avis qu'est-ce qui ne va pas?*
 
-*Quelques critères : précision (bien défini/flou) - couleur - volume - pourcentage sec/réfléchi ([réverbération](../lexique.html#reverberation))...*
+*Quelques critères : précision (bien défini/flou) - couleur - volume - pourcentage sec/réfléchi ([réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"})...*
 
 </div>
 </section>
@@ -209,7 +209,7 @@ Au terme de l'activité:
 - *Est-ce tu entends bien les deux sons? Si oui/non pourquoi ?*
 - *Est-ce que tu perçois bien le son proche et le son lointain? Si oui, pourquoi? Qu’est-ce qui les distingue ? Sinon, à ton avis qu'est-ce qui ne va pas?*
 
-*Quelques critères : précision (bien défini/flou) - couleur - volume - pourcentage sec/réfléchi ([réverbération](../lexique.html#reverberation))...*
+*Quelques critères : précision (bien défini/flou) - couleur - volume - pourcentage sec/réfléchi ([réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"})...*
 
 </div>
 </section>

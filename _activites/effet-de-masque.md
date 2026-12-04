@@ -21,7 +21,7 @@ etiquette: "Musique-tablette"
 <section class="encadre encadre--blanc encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-Cette activité collective initie les élèves au procédé de [masque](../lexique.html#masque) : un son doux et calme est d'abord caché par un son bruiteux et fort, puis révélé par l'arrêt brusque de ce dernier.
+Cette activité collective initie les élèves au procédé de [masque](../lexique.html#masque){:target="_blank" rel="noopener"} : un son doux et calme est d'abord caché par un son bruiteux et fort, puis révélé par l'arrêt brusque de ce dernier.
 
 En passant ainsi du chaos au calme, les élèves découvrent les procédés de rupture et de contraste, apprennent à différencier des sons et des climats opposés, et affinent leur réponse aux gestes de direction.
 
@@ -37,7 +37,7 @@ En passant ainsi du chaos au calme, les élèves découvrent les procédés de r
 
 ## Intentions pédagogiques
 
-- Initier les élèves aux procédés de [masque](../lexique.html#masque), de rupture et de contraste.
+- Initier les élèves aux procédés de [masque](../lexique.html#masque){:target="_blank" rel="noopener"}, de rupture et de contraste.
 - Familiariser les élèves avec les procédés compositionnels de rupture et de contraste (de sons, de climats, d'affects).
 - Améliorer la réponse des élèves aux gestes de direction.
 
@@ -58,7 +58,7 @@ En passant ainsi du chaos au calme, les élèves découvrent les procédés de r
 
 Au terme de cette activité :
 
-- L'élève sera capable de réaliser un effet de [masque](../lexique.html#masque) avec deux sons.
+- L'élève sera capable de réaliser un effet de [masque](../lexique.html#masque){:target="_blank" rel="noopener"} avec deux sons.
 - L'élève sera capable de différencier un son bruiteux et fort d'un son doux et calme.
 
 </div>
@@ -90,7 +90,7 @@ Au terme de cette activité :
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__large">
 <div class="outils-photo__liste" style="max-width: 500px; margin-top: 18px">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
 </div>
 </div>
 <div class="options__col" markdown="1">
@@ -98,7 +98,7 @@ Au terme de cette activité :
 #### Préparation
 
 - L'enseignant demande à chaque élève de choisir deux sons :  
- Son 1 (le [masque](../lexique.html#masque)) : un son bruiteux et agressif ;  
+ Son 1 (le [masque](../lexique.html#masque){:target="_blank" rel="noopener"}) : un son bruiteux et agressif ;  
  Son 2 : un son doux et calme.
 - À l'aide du mélangeur, l'élève calibre le volume de ses deux sons de telle sorte que le son 2 soit complètement masqué par le son 1.
 

@@ -74,9 +74,9 @@ Au terme de cette activité :
 #### Outils
 
 <div class="outils-cartes outils-cartes--3">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-fragmenteur.png" alt="">outil de sélection</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-mixeur.png" alt="">mélangeur</a>
 </div>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
@@ -89,7 +89,7 @@ Au terme de cette activité :
 - L'enseignant.e demande à l'élève d'installer l'un des 3 collages **dans les 3 onglets**.
 - L'élève doit d'abord chercher à identifier les 3 segments d'une même œuvre, disséminés dans le collage.
 - À l'aide de l'outil de sélection, l'élève isole dans l'onglet 1 le premier segment, puis, dans l'onglet 2, il/elle isole le second segment et dans l'onglet 3 le troisième segment.
-- Une fois les trois segments de l'œuvre bien identifiés et isolés, l'élève s'exerce à les enchaîner à l'aide de l'outil "[mélangeur](../outils.html)".<br>**Pour faciliter l'enchaînement, désactiver la boucle.**
+- Une fois les trois segments de l'œuvre bien identifiés et isolés, l'élève s'exerce à les enchaîner à l'aide de l'outil "[mélangeur](../outils.html){:target="_blank" rel="noopener"}".<br>**Pour faciliter l'enchaînement, désactiver la boucle.**
 
 OPTION
 

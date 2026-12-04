@@ -27,7 +27,7 @@ etiquette: "Musique-en ligne"
 <div class="encadre__texte" markdown="1">
 
 Ce projet comporte deux volets. Dans le premier, les élèves sont invités à créer une sonorisation réaliste -ou descriptive- de la forêt en utilisant essentiellement les sons de la banque [nature], puis à inventer un parcours (forme) qu'ils exécuteront en direct devant la classe et/ou enregistreront.
-Dans le second volet (voir [Forêt mystérieuse](la-foret-etrange-web.html)) ils seront appelés à créer un monde sonore imaginaire, en fonction de ce que leur inspire l'image transformée de la forêt.
+Dans le second volet (voir [Forêt mystérieuse](la-foret-etrange-web.html){:target="_blank" rel="noopener"}) ils seront appelés à créer un monde sonore imaginaire, en fonction de ce que leur inspire l'image transformée de la forêt.
 
 Ce projet peut être réalisé à partir d'autres images de l'environnement (par exemple une image de centre-ville, réaliste et transformée) et ouvrir à la collaboration interdisciplinaire.
 
@@ -44,7 +44,7 @@ Ce projet peut être réalisé à partir d'autres images de l'environnement (par
 ## Intentions pédagogiques
 
 - Améliorer chez les élèves la perception des intensités et des nuances.
-- Initier les élèves aux procédés de composition liés à l'intensité et aux nuances (rupture, fondus, [masque](../lexique.html#masque)).
+- Initier les élèves aux procédés de composition liés à l'intensité et aux nuances (rupture, fondus, [masque](../lexique.html#masque){:target="_blank" rel="noopener"}).
 - Initier les élèves à la manipulation des outils appropriés.
 
 </div>
@@ -56,7 +56,7 @@ Ce projet peut être réalisé à partir d'autres images de l'environnement (par
 
 Préalable
 - Être familiarisé avec les techniques de
-*fondu-enchaîné* et de *perspective.*Voir : [Proche-loin](proche-loin-web.html)
+*fondu-enchaîné* et de *perspective.*Voir : [Proche-loin](proche-loin-web.html){:target="_blank" rel="noopener"}
 
 </aside>
 </section>
@@ -86,9 +86,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-<h4><a href="https://fr.wikipedia.org/wiki/Luc_Ferrari" style="font-weight: 700">Luc Ferrari</a> <span style="color: #222">(1929-2005)</span></h4>
+<h4><a href="https://fr.wikipedia.org/wiki/Luc_Ferrari" style="font-weight: 700" target="_blank" rel="noopener">Luc Ferrari</a> <span style="color: #222">(1929-2005)</span></h4>
 
-<h4 style="margin-left: 2em"><a href="https://www.youtube.com/watch?v=jC_bX0YRM90">Presque rien no. 2</a> <span style="color: #222">(début) -1977</span></h4>
+<h4 style="margin-left: 2em"><a href="https://www.youtube.com/watch?v=jC_bX0YRM90" target="_blank" rel="noopener">Presque rien no. 2</a> <span style="color: #222">(début) -1977</span></h4>
 
 </section>
 

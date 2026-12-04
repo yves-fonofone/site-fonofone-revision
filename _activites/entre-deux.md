@@ -63,7 +63,7 @@ qr_code: /images/2023/05/projets-pluridisciplinaires-entre-deux.png
 <section class="boite">
 <p>Pour réaliser le projet <strong>Entre-deux</strong>, les élèves travaillent en dyades et créent une composition qui s’inspire de souvenirs tirés de leur expérience scolaire.</p>
 <p>Le résultat est une œuvre visuelle et sonore qui se situe à la frontière entre réel et imaginaire.</p>
-<p>La première étape consiste à prendre en photo divers lieux intérieurs et extérieurs de l'école (on peut aussi utiliser la <a href="../documents/2023/05/images-ecole.pdf">banque d'images fournie</a>).<br>
+<p>La première étape consiste à prendre en photo divers lieux intérieurs et extérieurs de l'école (on peut aussi utiliser la <a href="../documents/2023/05/images-ecole.pdf" target="_blank" rel="noopener">banque d'images fournie</a>).<br>
 On choisit divers éléments de ces photos, puis on en trace les contours sur une feuille de film de polyester.<br>
 Ensuite, les deux membres de l'équipe combinent leur dessin en superposant les deux feuilles. Finalement, les élèves enrichissent leur œuvre en y ajoutant des sons qui évoquent des émotions et des sensations liées à leurs souvenirs.</p>
 <p><strong>Propositions de réalisation :</strong></p>
@@ -116,7 +116,7 @@ Ensuite, les deux membres de l'équipe combinent leur dessin en superposant les 
 <ul class="puces">
 <li>L'enseignant.e présente le projet et ses étapes de réalisation.</li>
 <li>Autour de la thématique choisie, l'enseignant.e invite les élèves à exprimer un souvenir qui pourra être illustré visuellement.</li>
-<li>L'enseignant.e expose les photos prises à l'école (ou toutes autres images prises sur le web ou photographiées en fonction de la thématique retenue). On peut utiliser aussi la <a href="../documents/2023/05/images-ecole.pdf">banque de photos</a> fournie.<br>Un échange s'ensuit durant lequel l'enseignant.e amène les élèves à faire des liens entre des éléments des différentes images et le souvenir qu'ils/elles veulent illustrer.</li>
+<li>L'enseignant.e expose les photos prises à l'école (ou toutes autres images prises sur le web ou photographiées en fonction de la thématique retenue). On peut utiliser aussi la <a href="../documents/2023/05/images-ecole.pdf" target="_blank" rel="noopener">banque de photos</a> fournie.<br>Un échange s'ensuit durant lequel l'enseignant.e amène les élèves à faire des liens entre des éléments des différentes images et le souvenir qu'ils/elles veulent illustrer.</li>
 <li>Exploration de la technique de coloriage au crayon de bois sur papier film (DuraLar) :<br>- faire différentes marques<br>- faire un aplat<br>- calquer un fragment d'une des images</li>
 </ul>
 
@@ -151,7 +151,7 @@ Ensuite, les deux membres de l'équipe combinent leur dessin en superposant les 
 <li>Un ordinateur par dyade (Chromebook, tablette...)</li>
 <li>Casques d'écoute</li>
 </ul>
-<p>Idéalement, en amont de ce projet, les élèves se seront initiés aux outils de Fonofone et à l'utilisation de la console "fono-image". On trouvera <a href="../initiation-musique-web.html">ici</a> différentes activités conçues à cette fin. Nous recommandons également la réalisation au préalable des activités <a href="../projets-musique-web.html">"Promenade en forêt (1 et 2)</a>.</p>
+<p>Idéalement, en amont de ce projet, les élèves se seront initiés aux outils de Fonofone et à l'utilisation de la console "fono-image". On trouvera <a href="../initiation-musique-web.html" target="_blank" rel="noopener">ici</a> différentes activités conçues à cette fin. Nous recommandons également la réalisation au préalable des activités <a href="../projets-musique-web.html" target="_blank" rel="noopener">"Promenade en forêt (1 et 2)</a>.</p>
 
 <div class="deux-colonnes">
 <div>
@@ -198,7 +198,7 @@ Ensuite, les deux membres de l'équipe combinent leur dessin en superposant les 
 <div>
 <h4 class="bleu">Réalisation musicale</h4>
 <ul class="puces">
-<li>Les sons sont-ils bien équilibrés ?<br>Exemples : -égaliser les volumes -ajouter des effets (comme la <a href="../lexique.html#reverberation">réverbération</a>) pour créer des plans</li>
+<li>Les sons sont-ils bien équilibrés ?<br>Exemples : -égaliser les volumes -ajouter des effets (comme la <a href="../lexique.html#reverberation" target="_blank" rel="noopener">réverbération</a>) pour créer des plans</li>
 <li>L'équipe a t-elle utilisé les sons et les transformations de manière surprenante, originale?<br>Exemples : ne plus reconnaître la source -associer à une section de l'image un son inattendu (effet métaphorique)</li>
 </ul>
 </div>

@@ -85,11 +85,11 @@ Au terme de cette activité, l’élève sera capable :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-#### [Merce Cunningham et John Cage](https://www.youtube.com/watch?v=R1Tijk_aM3U)
+#### [Merce Cunningham et John Cage](https://www.youtube.com/watch?v=R1Tijk_aM3U){:target="_blank" rel="noopener"}
 
-#### [Le hasard dans l'oeuvre de Merce Cunningham](https://www.ledevoir.com/culture/danse/102973/danse-l-inepuisable-beaute-du-hasard)
+#### [Le hasard dans l'oeuvre de Merce Cunningham](https://www.ledevoir.com/culture/danse/102973/danse-l-inepuisable-beaute-du-hasard){:target="_blank" rel="noopener"}
 
-#### [Le parcours de Merce Cunningham](https://www.mercecunningham.org/about/merce-cunningham/)
+#### [Le parcours de Merce Cunningham](https://www.mercecunningham.org/about/merce-cunningham/){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -124,11 +124,11 @@ Proposition 1
 
 En collectif
 
-Le trajet à travers les 5 zones aura été programmé à l'avance par l'enseignant.e (voir [<Automatisation du parcours](https://fonofone.org/activite/automatisation/)).
+Le trajet à travers les 5 zones aura été programmé à l'avance par l'enseignant.e (voir [<Automatisation du parcours](https://fonofone.org/activite/automatisation/){:target="_blank" rel="noopener"}).
 
 Tous les élèves doivent danser les mêmes séquences de mouvements associées à chaque zone.
 
-[> Détail de la proposition 1](../documents/2024/12/place-au-hasards.pdf)
+[> Détail de la proposition 1](../documents/2024/12/place-au-hasards.pdf){:target="_blank" rel="noopener"}
 
 Proposition 2
 

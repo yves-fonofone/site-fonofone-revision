@@ -40,7 +40,7 @@ Elle permettra également à l'élève d'affiner sa perception du timbre en l'am
 
 ## Intentions pédagogiques
 
-- Familiariser les élèves avec des notions telles que fondu-enchaîné, [fusion](../lexique.html#fusion), [accumulation](../lexique.html#accumulation), [spatialisation](../lexique.html#spatialisation), son soutenu.
+- Familiariser les élèves avec des notions telles que fondu-enchaîné, [fusion](../lexique.html#fusion){:target="_blank" rel="noopener"}, [accumulation](../lexique.html#accumulation){:target="_blank" rel="noopener"}, [spatialisation](../lexique.html#spatialisation){:target="_blank" rel="noopener"}, son soutenu.
 - Affiner chez les élèves la perception des nuances.
 - Améliorer la réponse des élèves aux gestes de direction.
 
@@ -78,9 +78,9 @@ Au terme de cette activité :
 
 <section class="encadre encadre--blanc outils-photo">
 <div class="outils-photo__liste">
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-volume.png" alt="">volume</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-variateur.png" alt="">variateur hauteur/vitesse (optionnel)</a>
-<a class="outil-carte" href="../outils.html"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-volume.png" alt="">volume</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-variateur.png" alt="">variateur hauteur/vitesse (optionnel)</a>
+<a class="outil-carte" href="../outils.html" target="_blank" rel="noopener"><img src="../images/divers/outil-metronome.png" alt="">métronome (optionnel)</a>
 </div>
 <img class="outils-photo__image" src="{{ page.image | relative_url }}" alt="Élève jouant de Fonofone sur une tablette">
 </section>
@@ -103,7 +103,7 @@ Au terme de cette activité :
 
 - L'enseignant (ou un élève) dirige les départs en pointant une équipe à la fois.
 - Au signal, l'équipe désignée monte doucement son volume jusqu'au niveau souhaité (crescendo).  
- On écoute très attentivement l'apparition de la vague suivante puis on baisse graduellement le volume (decrescendo) en s'appliquant à assurer une belle [fusion](../lexique.html#fusion) avec la vague suivante.
+ On écoute très attentivement l'apparition de la vague suivante puis on baisse graduellement le volume (decrescendo) en s'appliquant à assurer une belle [fusion](../lexique.html#fusion){:target="_blank" rel="noopener"} avec la vague suivante.
 
 - Quand la vague a parcouru tout le groupe, l'enseignant peut ouvrir l'exercice en dirigeant des mouvements libres de crescendo/decrescendo.
 
@@ -123,7 +123,7 @@ Au terme de cette activité :
 
 #### Variante
 
-On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la vague-un seul son](vague-1son.html)
+On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la vague-un seul son](vague-1son.html){:target="_blank" rel="noopener"}
 
 </div>
 <div class="options__col" markdown="1">
@@ -137,5 +137,5 @@ On peut proposer de refaire l'activité avec le même son pour tous. Voir : [la 
 
 ### Activités connexes
 
-- [effet de masque](https://fonofone.org/activite/effet-de-masque/)
-- [chorale](trame-tonique.html)
+- [effet de masque](https://fonofone.org/activite/effet-de-masque/){:target="_blank" rel="noopener"}
+- [chorale](trame-tonique.html){:target="_blank" rel="noopener"}

@@ -83,7 +83,7 @@ Au terme de cette activité :
 
 <h4 class="bleu">Réalisation individuelle - pouvant être adaptée pour le TNI</h4>
 
-- Demander à l'élève de choisir 3 sons susceptibles de bien se mélanger, en s'assurant qu'ils se distinguent bien les uns des autres (ajustement des volumes, utilisation de la [réverbération](../lexique.html#reverberation) ou autre traitement).
+- Demander à l'élève de choisir 3 sons susceptibles de bien se mélanger, en s'assurant qu'ils se distinguent bien les uns des autres (ajustement des volumes, utilisation de la [réverbération](../lexique.html#reverberation){:target="_blank" rel="noopener"} ou autre traitement).
 
 En option
 

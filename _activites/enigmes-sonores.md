@@ -85,7 +85,7 @@ Au terme de l'activité,
 #### Proposition 1
 
 Dans la banque [local] du menu Sons, l'enseignant en musique François Gauthier a déposé 11 transformations de sons provenant de la banque originale [COSIMU]. À l'aide des divers outils Fonofone, il a altéré ces sons.
-Le jeu consiste à trouver les sons originaux et à identifier la nature des transformations. (Voir les[ Résolutions](../documents/2022/11/resolutions-enigmes-1.pdf))
+Le jeu consiste à trouver les sons originaux et à identifier la nature des transformations. (Voir les[ Résolutions](../documents/2022/11/resolutions-enigmes-1.pdf){:target="_blank" rel="noopener"})
 
 - L'élève place une première énigme dans le Fonofone 1. Il l'écoute attentivement puis cherche le son original (non transformé) dans les banques de sons.
 - Une fois l'original identifié, l'élève le charge dans le Fonofone 2 puis, à l'aide des bons outils, il tente de reproduire la transformation.

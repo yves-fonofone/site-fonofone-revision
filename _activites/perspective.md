@@ -86,10 +86,10 @@ Langage plastique :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-[Perspective en diminution - Récit Arts](https://www.youtube.com/watch?v=82oWBwH1BW0&list=PLyTvn5hHbw2YR-3NedVnMpWv97HThOzPq&index=19&ab_channel=R%C3%89CITARTS)
+[Perspective en diminution - Récit Arts](https://www.youtube.com/watch?v=82oWBwH1BW0&list=PLyTvn5hHbw2YR-3NedVnMpWv97HThOzPq&index=19&ab_channel=R%C3%89CITARTS){:target="_blank" rel="noopener"}
 
-[L'âge de chaise](https://www.google.com/search?q=L%27%C3%A2ge+de+chaise+ONF&oq=L%27%C3%A2ge+de+chaise+ONF&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJMTQ3NjdqMGo0qAIIsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:4232bfa0,vid:q0Gvk8840bk,st:0)  
- Film d'animation de [Jean-Thomas Bédard](https://www.onf.ca/cineastes/jean-thomas-bedard/)
+[L'âge de chaise](https://www.google.com/search?q=L%27%C3%A2ge+de+chaise+ONF&oq=L%27%C3%A2ge+de+chaise+ONF&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJMTQ3NjdqMGo0qAIIsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:4232bfa0,vid:q0Gvk8840bk,st:0){:target="_blank" rel="noopener"}  
+ Film d'animation de [Jean-Thomas Bédard](https://www.onf.ca/cineastes/jean-thomas-bedard/){:target="_blank" rel="noopener"}
 
 </section>
 
@@ -103,7 +103,7 @@ Langage plastique :
 #### Préparation
 
 - Projeter au TBI une œuvre où la perspective en diminution est aisément repérable. Par exemple,  
- [*Christ remettant les clés à saint Pierre*, de Perugin1481-1482.](https://fr.wikipedia.org/wiki/Perspective_lin%C3%A9aire#/media/Fichier:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg)
+ [*Christ remettant les clés à saint Pierre*, de Perugin1481-1482.](https://fr.wikipedia.org/wiki/Perspective_lin%C3%A9aire#/media/Fichier:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg){:target="_blank" rel="noopener"}
 - Demander aux élèves quel  personnage est le plus près de nous dans l’image et pourquoi? Lequel est le plus éloigné et pourquoi? Encercler les personnages afin de montrer la différence entre les différentes grandeurs de cercles et leur effet de perspective. Il s’agit de la perspective par diminution.
 
 </div>
