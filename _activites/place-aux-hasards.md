@@ -23,9 +23,7 @@ etiquette: "Danse"
 
 L’improvisation est au cœur de cette activité. Inspiré·es par le chorégraphe contemporain Merce Cunningham (1919-2009) qui a travaillé la notion du hasard en danse, les élèves danseront une œuvre « sur le moment » en se basant sur des sons associés à des séquences de mouvements préalablement déterminées.
 
-Lire : < Propositions de réalisation
-
-![hasard-caroline](../images/2024/12/hasard-caroline.png){: .qr}
+<h4><span style="color: #222">Aller à :</span> <a href="#realisation" style="color: #2674aa; text-decoration: underline">Propositions de réalisation</a></h4>
 
 </div>
 {% include fiche-media.html %}
