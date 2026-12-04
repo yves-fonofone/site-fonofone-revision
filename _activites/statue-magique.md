@@ -18,6 +18,7 @@ etiquette: "Danse"
 ---
 
 ## Description
+{: style="margin-top: 36px"}
 
 <section class="encadre encadre--description encadre--description-video" style="border: 2px solid #d63031">
 <div class="encadre__texte">
