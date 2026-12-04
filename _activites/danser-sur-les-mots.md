@@ -21,10 +21,6 @@ etiquette: "Danse"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation en équipe
-- À partir du 2e cycle du primaire
-- De 2 à 4 périodes
-
 Créer en équipe une chorégraphie sur un poème.
 
 On peut soit utiliser l'extrait intégré du poème de [St-Denys Garneau,](https://fr.wikipedia.org/wiki/Hector_de_Saint-Denys_Garneau) ["Regards et Jeux dans l'espace"](https://bibliotheque-mobile.quebec/saint-denys-garneau-regards-et-jeux-dans-lespace), (voix de [Julie Daoust)](https://www.francoislegault.ca/resume/julie-daoust/)
