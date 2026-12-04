@@ -1021,3 +1021,7 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone h3.option-titre { margin: 18px 0 4px; font: 500 17px/1.35 Poppins, sans-serif; color: #222; }
 .fiche--fonofone h3.option-titre--rouge { color: #d63031; font-size: 22px; margin-top: 8px; }
 .fiche--fonofone .option-intro { margin: 4px 0 0 20px; font-size: 14px; }
+/* Vidéo de la description alignée sur la colonne de droite des rangées (Niveau suggéré), ex. Vol au musée */
+@media (min-width: 901px) {
+  .fiche--fonofone .encadre--description-aligne { grid-template-columns: calc((100% + 16px) * 2 / 3 - 24px) 1fr; column-gap: 32px; padding-left: 24px; padding-right: 24px; }
+}

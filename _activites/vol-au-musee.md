@@ -19,7 +19,7 @@ etiquette: "Art dramatique"
 
 ## Description
 
-<section class="encadre encadre--description encadre--description-video" markdown="1">
+<section class="encadre encadre--description encadre--description-video encadre--description-aligne" markdown="1">
 <div class="encadre__texte" markdown="1">
 
 *Des voleurs s’introduisent dans un musée durant la nuit pour dérober le joyau de la Couronne bavaroise.*  
