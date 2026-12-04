@@ -31,8 +31,6 @@ Dans l'application Fonofone, en mode **Maestro**, vous devez télécharger la ve
 </div>
 </section>
 
-<img src="../images/qr/qr-trouvez-la-difference.png" alt="Code QR de l'activité" width="110" style="display: block; margin: 24px 0 24px">
-
 {% include consoles.html %}
 
 <section class="rangee" markdown="1">
