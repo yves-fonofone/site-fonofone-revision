@@ -88,6 +88,7 @@ Au terme de cette activité :
 - Chaque élève (ou équipe) présente et explique le choix du son qu'il **oppose** au modèle.
 
 #### Rétroaction/objectivation
+{: style="color: #222; font-weight: 700"}
 
 - *Quelqu'un d'autre a-t-il fait la même association / opposition&nbsp;?*
 - *Le son associé ou opposé pourrait-il changer de fonction (opposition ou association)&nbsp;?*
