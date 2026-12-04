@@ -1,5 +1,5 @@
 ---
-titre: les statues magiques
+titre: Les statues magiques
 sous_titre: mouvements répétitifs
 discipline: danse
 categorie: Technique du mouvement
