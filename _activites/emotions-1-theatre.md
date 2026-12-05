@@ -13,6 +13,7 @@ realisation: "Réalisation en équipe"
 duree: "De 1 à 3 périodes"
 mise_en_page: fonofone
 bandeau: /images/bandeaux/capture-decran-2023-01-13-a-031717.jpg
+titre_bas: true
 etiquette: "Art dramatique"
 ---
 
