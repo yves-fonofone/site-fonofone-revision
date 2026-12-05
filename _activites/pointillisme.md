@@ -152,13 +152,21 @@ L'enseignant.e peut énoncer des règles, par exemple :
 </div>
 </section>
 
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<section class="encadre encadre--blanc encadre--options encadre--options-2">
+<div class="options__large" markdown="1">
 
-#### Option (dessins fournis)
+#### Option 2 - « La Rapide », dessins fournis
+
+</div>
+<div class="options__col" markdown="1">
 
 - L'enseignant.e répartit les dessins entre les élèves.
 - Les élèves sonorisent leur dessin en suivant les consignes de la **deuxième étape de l'option 1**.
 
+</div>
+<div class="options__col" markdown="1">
+
+</div>
 </section>
 
 ## Suggestion de réalisation interdisciplinaire
