@@ -44,11 +44,41 @@ Voici le fruit de ce travail !
 </section>
 
 <div class="videos-4">
+<div class="video-bloc">
 <div class="video"><iframe src="https://player.vimeo.com/video/928122200?h=f084e44489&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-<div class="video"><iframe src="https://player.vimeo.com/video/928122124?h=77d34f10a4&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-<div class="video"><iframe src="https://player.vimeo.com/video/928122018?h=12eedff0c7&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
-<div class="video"><iframe src="https://player.vimeo.com/video/928121962?h=a0560a9fa2&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+<button type="button" class="video-agrandir">Agrandir ⤢</button>
 </div>
+<div class="video-bloc">
+<div class="video"><iframe src="https://player.vimeo.com/video/928122124?h=77d34f10a4&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+<button type="button" class="video-agrandir">Agrandir ⤢</button>
+</div>
+<div class="video-bloc">
+<div class="video"><iframe src="https://player.vimeo.com/video/928122018?h=12eedff0c7&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+<button type="button" class="video-agrandir">Agrandir ⤢</button>
+</div>
+<div class="video-bloc">
+<div class="video"><iframe src="https://player.vimeo.com/video/928121962?h=a0560a9fa2&badge=0&autopause=0&player_id=0&app_id=58479&dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>
+<button type="button" class="video-agrandir">Agrandir ⤢</button>
+</div>
+</div>
+
+<script>
+// « Agrandir » : ouvre la vidéo en grand par-dessus la page (Échap, × ou clic à côté pour fermer)
+document.querySelectorAll('.video-agrandir').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var src = b.parentNode.querySelector('iframe').src;
+    var fond = document.createElement('div');
+    fond.className = 'video-grande';
+    fond.innerHTML = '<div class="video-grande__cadre"><button type="button" class="video-grande__fermer" aria-label="Fermer">×</button>' +
+      '<div class="video"><iframe src="' + src + (src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Vidéo"></iframe></div></div>';
+    function fermer() { fond.remove(); document.removeEventListener('keydown', touche); }
+    function touche(e) { if (e.key === 'Escape') fermer(); }
+    fond.addEventListener('click', function (e) { if (e.target === fond || e.target.className === 'video-grande__fermer') fermer(); });
+    document.addEventListener('keydown', touche);
+    document.body.appendChild(fond);
+  });
+});
+</script>
 
 ### À réaliser en classe
 {: style="margin-top: 100px"}

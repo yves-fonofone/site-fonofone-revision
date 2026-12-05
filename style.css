@@ -1037,3 +1037,11 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
   .consoles--aligne { grid-template-columns: 2fr 1fr; }
   .consoles--aligne .console-video { max-width: none; }
 }
+/* Bouton « Agrandir » sous les petites vidéos (Vimeo masque son plein écran quand le lecteur est petit) */
+.video-bloc .video { margin: 0; }
+.video-agrandir { display: block; margin: 6px 0 0 auto; padding: 4px 10px; border: 1px solid #2674aa; border-radius: 6px; background: #fff; color: #2674aa; font: 500 13px Roboto, Helvetica, sans-serif; cursor: pointer; }
+.video-agrandir:hover { background: #2674aa; color: #fff; }
+.video-grande { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, .85); }
+.video-grande__cadre { position: relative; width: min(90vw, calc(85vh * 16 / 9)); }
+.video-grande__cadre .video { margin: 0; }
+.video-grande__fermer { position: absolute; top: -40px; right: 0; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #fff; color: #222; font: 400 26px/36px sans-serif; cursor: pointer; }
