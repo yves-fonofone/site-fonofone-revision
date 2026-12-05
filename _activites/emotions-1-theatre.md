@@ -38,6 +38,12 @@ Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" styl
 </figure>
 </section>
 
+<div style="margin: 24px 0 0 24px">
+<h4 style="margin: 0 0 6px; color: #222">Option 1</h4>
+<p style="margin: 0 0 6px">Consoles Fono-image déjà sonorisées (voix de Catherine Paré, enseignante en art dramatique).</p>
+<p style="margin: 0">Voir : &lt; <a href="#realisation" style="color: #2674aa; text-decoration: underline; font-weight: 600">Proposition de réalisation</a></p>
+</div>
+
 {% include consoles.html %}
 
 <section class="rangee" markdown="1">
