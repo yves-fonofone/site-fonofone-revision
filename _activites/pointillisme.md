@@ -102,9 +102,12 @@ Au terme de cette activité
 <h2 id="realisation">Propositions de réalisation</h2>
 
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
-<div class="options__col" markdown="1">
+<div class="options__large" markdown="1">
 
 #### Option 1 - « La Totale », création de son propre dessin
+
+</div>
+<div class="options__col" markdown="1">
 
 **Première étape** (1 ou 2 périodes)
 
@@ -114,7 +117,8 @@ Au terme de cette activité
 </div>
 <div class="options__col" markdown="1">
 
-#### Suggestions de rétroaction/objectivation
+**Suggestions de rétroaction/objectivation**
+{: style="color: #222; font-size: 16px"}
 
 - *Explique-nous en quoi ton dessin s'inspire de l'esprit et des techniques du pointillisme.*
 - *Qu'as-tu voulu exprimer par ton dessin?*
@@ -136,6 +140,9 @@ L'enseignant.e peut énoncer des règles, par exemple :
 
 </div>
 <div class="options__col" markdown="1">
+
+**Suggestions de rétroaction/objectivation**
+{: style="color: #222; font-size: 16px"}
 
 - Intégration à Fono-image : *est-ce que cette opération a été facile/difficile ? Pourquoi?* (Intégration de la technique).
 - *Explique-nous pourquoi tu as choisi de placer les zones sonores sur telle et telle section du dessin.*
