@@ -81,7 +81,7 @@ Au terme de cette activité :
 </div>
 <figure class="encadre__media">
 <div class="video"><iframe src="https://player.vimeo.com/video/293455200?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" allow="fullscreen; picture-in-picture" loading="lazy" title="Son caché – Camp musical Père-Lindsay"></iframe></div>
-<figcaption style="font-size: 14px">Camp musical Père-Lindsay, Val-St-Côme, Québec</figcaption>
+<figcaption>Camp musical Père-Lindsay, Val-St-Côme, Québec</figcaption>
 </figure>
 </div>
 

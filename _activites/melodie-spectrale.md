@@ -127,7 +127,7 @@ Au terme de cette activité :
 <div class="video"><iframe src="https://player.vimeo.com/video/290058067?badge=0&amp;autopause=0&amp;dnt=1" title="Mélodie spectrale – Camp musical Père-Lindsay" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
 
 Camp musical Père-Lindsay, St-Côme, Québec, 2018
-{: style="font-size: 14px"}
+{: style="font-size: 13px"}
 
 </div>
 <div class="options__col" markdown="1">

@@ -492,7 +492,7 @@ li.extrait p { margin: 0; }
 .encadre--description { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; align-items: start; }
 .encadre__texte { padding: 8px 16px; }
 .encadre__media { margin: 8px 0; }
-.encadre__media figcaption { margin-top: 8px; font-size: 12px; text-align: right; color: #333; }
+.encadre__media figcaption { margin-top: 8px; font-size: 13px; text-align: right; color: #333; }
 .video { position: relative; aspect-ratio: 16 / 9; background: #000; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 /* Consoles : code QR + bouton */
@@ -600,7 +600,7 @@ li.extrait p { margin: 0; }
 .fiche-photo { margin: 0; width: 150px; padding: 8px; border: 2px solid #3cc9c0; border-radius: 8px; background: #fff; }
 .fiche-photo img { display: block; width: 100%; }
 @media (max-width: 700px) { .fiche-intro--photo { grid-template-columns: 1fr auto; } }
-.fiche-auteurs { margin: 24px 0 0; font-size: 14px; color: #444; }
+.fiche-auteurs { margin: 24px 0 0; font-size: 16px; color: #444; }
 .fiche-auteurs + .fiche-chapeau { margin-top: 12px; }
 .fiche-intro .fiche-auteurs { margin-top: 0; }
 .fiche-auteurs--droite { text-align: right; font-style: italic; margin-top: 14px; } /* ex. Les énigmes sonores : sous le bandeau, à droite */
@@ -612,7 +612,7 @@ li.extrait p { margin: 0; }
 .encadre--liens a { color: #2b6290; font-size: 18px; }
 .photos-duo { display: grid; grid-template-columns: 1fr 1.15fr; gap: 20px; align-items: start; margin-top: 40px; }
 .photos-duo img { display: block; width: 100%; height: auto; border-radius: 0; }
-.photos-duo p { font: 400 15px/1.55 Roboto, sans-serif; margin: 12px 0 0; }
+.photos-duo p { font: 400 13px/1.55 Poppins, sans-serif; margin: 12px 0 0; }
 @media (max-width: 900px) { .encadre--liens { margin-left: 0; } .photos-duo { margin-top: 0; } }
 /* Agrandissement d'une image au clic, sans JavaScript :
    <a class="agrandir" id="x" href="#x-grand"><img></a> + <a class="agrandi" id="x-grand" href="#x"><img></a> */
@@ -628,26 +628,26 @@ li.extrait p { margin: 0; }
 /* Œuvre dans un encadré à droite des repères culturels (ex. Pointillisme) */
 .fiche--fonofone .reperes-oeuvre { margin: 40px 0 0; padding: 16px; }
 .reperes-oeuvre img { display: block; width: 100%; height: auto; }
-.reperes-oeuvre figcaption { margin-top: 10px; font: 400 14px/1.5 Roboto, sans-serif; }
-.reperes-oeuvre figcaption a { font-size: 14px; }
+.reperes-oeuvre figcaption { margin-top: 10px; font: 400 13px/1.5 Poppins, sans-serif; }
+.reperes-oeuvre figcaption a { font-size: 13px; }
 @media (max-width: 900px) { .fiche--fonofone .reperes-oeuvre { margin-top: 0; } }
 /* Image seule à droite des repères culturels (ex. Textures, couleurs, expressions) */
 .reperes-image { margin: 40px 0 0; }
 .reperes-image img { display: block; width: 100%; height: auto; }
-.reperes-image figcaption { margin-top: 10px; font: italic 400 14px/1.5 Roboto, sans-serif; color: #444; }
+.reperes-image figcaption { margin-top: 10px; font: italic 400 13px/1.5 Poppins, sans-serif; color: #444; }
 .encadre--liens .puces li { margin: 10px 0; }
-.encadre--liens .puces a { font-size: 15px; }
+.encadre--liens .puces a { font-size: 16px; }
 @media (max-width: 900px) { .reperes-image { margin-top: 0; } }
 /* ---- Fiches de projet (ex. Beautés crues) : blocs comme sur fonofone.org ---- */
 .fiche--fonofone > .fiche-contenu > .fiche-intro:first-child { margin-top: 8px; }
-.pastille-grise { display: inline-block; margin: 0; padding: 6px 14px; border-radius: 10px; background: #e9e9e9; font-size: 14px; }
+.pastille-grise { display: inline-block; margin: 0; padding: 6px 14px; border-radius: 10px; background: #e9e9e9; font-size: 16px; }
 .pastille-grise a, .realisations a, .carte a { color: #2674aa; }
-.bloc-gris { background: #e9e9e9; border-radius: 10px; padding: 18px 22px; margin: 28px 0; font-size: 14px; }
+.bloc-gris { background: #e9e9e9; border-radius: 10px; padding: 18px 22px; margin: 28px 0; font-size: 16px; }
 .bloc-gris h4 { margin: 0 0 8px; font: 600 15px/1.3 Poppins, sans-serif; }
 .bloc-gris p { margin: 0 0 6px; }
-.bloc-gris--grand { padding: 22px 28px; font-size: 15px; }
+.bloc-gris--grand { padding: 22px 28px; font-size: 16px; }
 .bloc-gris__titre { font: 500 19px/1.3 Poppins, sans-serif; margin-bottom: 14px !important; }
-.realisations__titre { border: 1px solid var(--cadre); border-radius: 10px; background: #fff; padding: 10px 16px; margin: 0 0 12px; font-weight: 500; font-size: 14px; }
+.realisations__titre { border: 1px solid var(--cadre); border-radius: 10px; background: #fff; padding: 10px 16px; margin: 0 0 12px; font-weight: 500; font-size: 16px; }
 .realisations__vignettes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 .realisations__vignettes a { display: block; transition: transform .15s; }
 .realisations__vignettes a:hover { transform: translateY(-3px); }
@@ -663,8 +663,8 @@ li.extrait p { margin: 0; }
 .rangee--egale { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; margin: 24px 0 40px; }
 .carte { background: #fff; border-radius: 12px; border: 1px solid var(--cadre); padding: 16px 24px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
 .carte h4 { margin: 0 0 10px; font: 600 16px/1.3 Poppins, sans-serif; }
-.carte p { margin: 0 0 6px; font-size: 14px; }
-.carte .puces li { font-size: 14px; }
+.carte p { margin: 0 0 6px; font-size: 16px; }
+.carte .puces li { font-size: 16px; }
 .carte--jaune { background: #fde86f; box-shadow: none; }
 .carte--turquoise { background: #24cdc8; box-shadow: none; }
 .carte--turquoise h4 { color: #fff; }
@@ -739,7 +739,7 @@ li.extrait p { margin: 0; }
 .description__liens { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 14px; }
 .description__liens a { color: #2674aa; text-decoration: none; }
 .description__liens a:hover { text-decoration: underline; }
-.voir-aussi p { margin: 0 !important; font-size: 14px; }
+.voir-aussi p { margin: 0 !important; font-size: 16px; }
 .voir-aussi ul { list-style: none; margin: 2px 0 0 22px; padding: 0; }
 .voir-aussi li { margin: 0; padding: 0; }
 .voir-aussi li::before { display: none !important; }
@@ -774,8 +774,8 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .rangee--liste-etroite .playlist__duree { display: none; }
 .fiche--fonofone .encadre--suggestions { padding: 8px 32px 28px; } /* encadré englobant les Suggestions de réalisation (ex. Caractère 1) */
 /* Repères culturels en texte (ex. doux/fort) : texte plus petit, aligné sur le « R » du titre de section */
-.fiche--fonofone .encadre--reperes-texte { padding-left: 39px; font-size: 14px; }
-.fiche--fonofone .encadre--reperes-texte p { font-size: 14px; }
+.fiche--fonofone .encadre--reperes-texte { padding-left: 39px; font-size: 16px; }
+.fiche--fonofone .encadre--reperes-texte p { font-size: 16px; }
 .fiche--fonofone .encadre--reperes-texte h3, .fiche--fonofone .encadre--reperes-texte h4 { font-size: 16px; }
 /* Espacement égal entre les sections à pastille rouge : 48 px au-dessus de chaque titre */
 .fiche--fonofone .fiche-contenu > h2 { margin-top: 48px; }
@@ -792,7 +792,7 @@ li.extrait p { margin: 0; }
 .exemples { display: grid; grid-template-columns: repeat(3, 1fr); margin: 12px 0 24px; }
 .exemples figure { margin: 0; padding: 0 24px; border-left: 1px solid #5fa7a7; }
 .exemples figure:first-child { padding-left: 0; border-left: 0; }
-.exemples figcaption { margin-bottom: 14px; font: 600 15px/1.45 Roboto, Helvetica, sans-serif; color: #222; }
+.exemples figcaption { margin-bottom: 14px; font: 600 16px/1.45 Poppins, sans-serif; color: #222; }
 .exemples img { display: block; max-width: 100%; height: auto; }
 @media (max-width: 800px) { .exemples { grid-template-columns: 1fr; gap: 24px; } .exemples figure { padding: 0; border-left: 0; } }
 .exemples--deux { grid-template-columns: repeat(2, 1fr); align-items: center; }
@@ -825,7 +825,7 @@ li.extrait p { margin: 0; }
 
 /* Étapes en cartes dans la description (ex. Accumulation-sons courts) */
 .fiche--fonofone .etapes-cartes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 12px -16px 16px; }
-.fiche--fonofone .etape-carte { background: #fff; border: 1px solid #d9dde0; border-radius: 12px; padding: 14px 16px 16px; font-size: 14px; }
+.fiche--fonofone .etape-carte { background: #fff; border: 1px solid #d9dde0; border-radius: 12px; padding: 14px 16px 16px; font-size: 16px; }
 .fiche--fonofone .etape-carte p { margin: 0; line-height: 1.5; }
 .fiche--fonofone .etape-carte__titre { position: relative; padding-left: 16px; margin-bottom: 8px !important; font: 700 16px/1.3 Poppins, sans-serif; }
 .fiche--fonofone .etape-carte__titre::before { content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: #2674aa; }
@@ -841,12 +841,12 @@ li.extrait p { margin: 0; }
 .fiche--fonofone .encadre--preparation-audio { align-items: start; } /* Préparation : texte à gauche, sons à droite, alignés en haut */
 
 /* Sous-titre placé juste sous un titre d'étape (ex. Accumulation-sons courts) */
-.fiche--fonofone .fiche-contenu p.etape-sous-titre { margin: -4px 0 12px; font: 500 17px/1.35 Poppins, sans-serif; color: #444; }
+.fiche--fonofone .fiche-contenu p.etape-sous-titre { margin: -4px 0 12px; font: 500 16px/1.35 Poppins, sans-serif; color: #444; }
 
 /* Vidéo avec légende dessous, dans le corps d'une fiche (ex. Accumulation-sons courts) */
 .fiche--fonofone .video-legende { max-width: 520px; margin: 32px 0 24px; }
 .fiche--fonofone .video-legende .video { margin: 0; }
-.fiche--fonofone .video-legende figcaption { margin-top: 12px; font-size: 14px; line-height: 1.6; }
+.fiche--fonofone .video-legende figcaption { margin-top: 12px; font-size: 13px; line-height: 1.6; }
 
 /* Vidéo à droite de la console (champ video_console) */
 .consoles:has(.console-video) { align-items: center; }
@@ -898,7 +898,7 @@ li.extrait p { margin: 0; }
 .console-video__lecture { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0, 0, 0, .6); }
 .console-video__lecture::after { content: ""; position: absolute; left: 26px; top: 20px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
 .console-video--lien > a:hover .console-video__lecture { background: #e63946; }
-.console-video--lien figcaption { margin-top: 8px; font-size: 14px; text-align: right; }
+.console-video--lien figcaption { margin-top: 8px; font-size: 16px; text-align: right; }
 /* Lien à droite de la console (ex. Les énigmes sonores : réponses) */
 .consoles__lien { margin: 0; align-self: center; justify-self: start; font-size: 18px; }
 /* Titre descendu au bas du bandeau, sans toucher à l'image (champ titre_bas) */
@@ -922,19 +922,19 @@ li.extrait p { margin: 0; }
 @media (max-width: 600px) { .demarche__realisations { flex-direction: column; align-items: flex-start; } }
 /* Cartes d'outils (Puzzle) */
 .outils-cartes { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); gap: 20px; margin: 8px 0 32px; }
-.outil-carte { display: flex; align-items: center; gap: 24px; padding: 6px 24px; background: #fff; border: 1px solid #e2e2e2; box-shadow: 0 1px 4px rgba(0,0,0,.12); font-weight: 600; font-size: 15px; text-decoration: none; }
+.outil-carte { display: flex; align-items: center; gap: 24px; padding: 6px 24px; background: #fff; border: 1px solid #e2e2e2; box-shadow: 0 1px 4px rgba(0,0,0,.12); font-weight: 600; font-size: 16px; text-decoration: none; }
 .prose .outil-carte img, .outil-carte img { height: 42px; width: auto; margin: 0; }
 /* Réalisation + solutions côte à côte */
 .realisation-solutions { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; }
 .realisation-solutions .solutions { border-left: 2px solid #05b7ae; padding-left: 28px; }
 .solutions p { margin: 0 0 8px; }
-.solutions table { border-collapse: collapse; font-size: 14px; }
+.solutions table { border-collapse: collapse; font-size: 16px; }
 .solutions td { padding: 6px 8px; border: 0; white-space: nowrap; }
 .solutions td:first-child { text-align: right; }
 @media (max-width: 900px) { .realisation-solutions { grid-template-columns: 1fr; } .realisation-solutions .solutions { border-left: 0; border-top: 2px solid #05b7ae; padding: 16px 0 0; overflow-x: auto; } .outils-cartes { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .solutions table { font-size: 12.5px; } .solutions td { padding: 4px 3px; } .solutions td:first-child { white-space: normal; } }
 .outils-cartes--3 { grid-template-columns: repeat(3, minmax(0, 300px)); }
-.solution-audio { margin: 0 0 10px; font-size: 14px; }
+.solution-audio { margin: 0 0 10px; font-size: 16px; }
 .solution-audio audio { display: block; width: 100%; height: 32px; margin-top: 4px; }
 @media (max-width: 900px) { .outils-cartes--3 { grid-template-columns: 1fr; } }
 /* Outils en cartes à gauche, photo à droite (ex. Vague-sons variés) */
@@ -960,7 +960,7 @@ li.extrait p { margin: 0; }
 .exemples-3col img { display: block; width: 100%; max-width: 300px; height: auto; }
 @media (max-width: 700px) { .exemples-3col { grid-template-columns: 1fr; gap: 20px; } }
 .exemples-3col > div { display: grid; grid-template-rows: auto 1fr; }
-.exemples-3col p:first-child { min-height: 3.2em; font-size: 15px; color: #222; }
+.exemples-3col p:first-child { min-height: 3.2em; font-size: 16px; color: #222; }
 .exemples-3col a[href*="lexique"] { color: #c0392b; background: #fbe3e4; padding: 1px 5px; text-decoration: none; font-weight: 400; }
 @media (max-width: 700px) { .exemples-3col p:first-child { min-height: 0; } }
 .exemple-video { display: flex; align-items: flex-start; gap: 32px; margin: 16px 0 32px; }
@@ -1020,7 +1020,7 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .fiche--fonofone .encadre--rouge h4 { color: #d63031; }
 .fiche--fonofone h3.option-titre { margin: 18px 0 4px; font: 500 17px/1.35 Poppins, sans-serif; color: #222; }
 .fiche--fonofone h3.option-titre--rouge { color: #d63031; font-size: 22px; margin-top: 8px; }
-.fiche--fonofone .option-intro { margin: 4px 0 0 20px; font-size: 14px; }
+.fiche--fonofone .option-intro { margin: 4px 0 0 20px; font-size: 16px; }
 /* Vidéo de la description alignée sur la colonne de droite des rangées (Niveau suggéré), ex. Vol au musée */
 @media (min-width: 901px) {
   .fiche--fonofone .encadre--description-aligne { grid-template-columns: calc((100% + 16px) * 2 / 3 - 24px) 1fr; column-gap: 32px; padding-left: 24px; padding-right: 24px; }
@@ -1039,7 +1039,7 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 }
 /* Bouton « Agrandir » sous les petites vidéos (Vimeo masque son plein écran quand le lecteur est petit) */
 .video-bloc .video { margin: 0; }
-.video-agrandir { display: block; margin: 6px 0 0 auto; padding: 4px 10px; border: 1px solid #2674aa; border-radius: 6px; background: #fff; color: #2674aa; font: 500 13px Roboto, Helvetica, sans-serif; cursor: pointer; }
+.video-agrandir { display: block; margin: 6px 0 0 auto; padding: 4px 10px; border: 1px solid #2674aa; border-radius: 6px; background: #fff; color: #2674aa; font: 500 16px Poppins, sans-serif; cursor: pointer; }
 .video-agrandir:hover { background: #2674aa; color: #fff; }
 .video-grande { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, .85); }
 .video-grande__cadre { position: relative; width: min(90vw, calc(85vh * 16 / 9)); }

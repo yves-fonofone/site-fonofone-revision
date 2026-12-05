@@ -152,7 +152,7 @@ Au terme de cette activité :
 #### Un exemple de réalisation où les deux volets s'enchaînent
 
 Camp musical Père-Lindsay, St-Côme, Québec, 2018
-{: style="font-size: 14px"}
+{: style="font-size: 13px"}
 
 <div class="video" style="max-width: 700px"><iframe src="https://player.vimeo.com/video/399540079?dnt=1" allow="fullscreen; picture-in-picture" loading="lazy" title="Promenade en forêt – Camp musical Père-Lindsay"></iframe></div>
 
