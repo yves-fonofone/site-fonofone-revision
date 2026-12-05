@@ -4,6 +4,7 @@ sous_titre: "(impro sonore et gestuelle)"
 discipline: art-dramatique
 categorie: Langage dramatique
 ordre: 4
+auteurs: "Catherine Paré et Anne-Claire Raineri, enseignantes en art dramatique"
 console_nom: "[ la Totale] Fono-image sonorisé"
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679433102.fnmg
 gratuite: true
