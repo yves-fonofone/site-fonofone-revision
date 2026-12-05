@@ -104,12 +104,23 @@ Au terme de cette activité
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__col" markdown="1">
 
-#### Option - création de son propre dessin
+#### Option 1 - « La Totale », création de son propre dessin
 
 **Première étape** (1 ou 2 périodes)
 
 - L'élève travaille à la réalisation de son dessin, soit sur ordinateur, soit sur papier.
 - L'enseignant.e numérise les dessins pour que les élèves puissent les intégrer à Fono-image.
+
+</div>
+<div class="options__col" markdown="1">
+
+#### Suggestions de rétroaction/objectivation
+
+- *Explique-nous en quoi ton dessin s'inspire de l'esprit et des techniques du pointillisme.*
+- *Qu'as-tu voulu exprimer par ton dessin?*
+
+</div>
+<div class="options__col" markdown="1">
 
 **Deuxième étape** (1 ou 2 périodes)
 
@@ -126,23 +137,12 @@ L'enseignant.e peut énoncer des règles, par exemple :
 </div>
 <div class="options__col" markdown="1">
 
-#### Suggestions de rétroaction/objectivation
-
-- *Explique-nous en quoi ton dessin s'inspire de l'esprit et des techniques du pointillisme.*
-- *Qu'as-tu voulu exprimer par ton dessin?*
-
-</div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
-
-#### Suggestions de rétroaction/objectivation
-
 - Intégration à Fono-image : *est-ce que cette opération a été facile/difficile ? Pourquoi?* (Intégration de la technique).
 - *Explique-nous pourquoi tu as choisi de placer les zones sonores sur telle et telle section du dessin.*
 - *Explique-nous le choix de tes sons pour chaque zone: qu'est-ce qu'ils expriment? quelle association fais-tu entre le son et la section du dessin?*
 - Parcours sonore : *pourquoi as-tu choisi ce parcours? Quelle interprétation du dessin ("histoire") permet-il, selon toi?*
 
+</div>
 </section>
 
 <section class="encadre encadre--blanc encadre--bloc" markdown="1">
