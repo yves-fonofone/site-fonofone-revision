@@ -155,16 +155,23 @@ L'enseignant.e peut énoncer des règles, par exemple :
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__large" markdown="1">
 
-#### Option 2 - « La Rapide », dessins fournis
+#### Option 2 : [« La Rapide »]({{ page.console2 }}){:target="_blank" rel="noopener" style="color: #e63946"} - dessins fournis
 
 </div>
 <div class="options__col" markdown="1">
+
+#### Réalisation
 
 - L'enseignant.e répartit les dessins entre les élèves.
 - Les élèves sonorisent leur dessin en suivant les consignes de la **deuxième étape de l'option 1**.
 
 </div>
 <div class="options__col" markdown="1">
+
+#### Rétroaction/objectivation
+
+- *Quelle est ton interprétation de ce dessin ?*
+- (Voir Rétroaction, deuxième étape)
 
 </div>
 </section>
