@@ -98,7 +98,7 @@ Au terme de l’activité
 
 <h2 id="realisation">Propositions de réalisation</h2>
 
-### Cours 1
+### 1re étape (1 ou 2 cours)
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
@@ -140,7 +140,7 @@ Au terme de l’activité
 </div>
 </section>
 
-### Cours 2
+### 2e étape (1 ou 2 cours)
 
 <section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
