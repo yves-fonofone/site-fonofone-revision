@@ -160,7 +160,8 @@ L'enseignant.e peut énoncer des règles, par exemple :
 </div>
 <div class="options__col" markdown="1">
 
-#### Réalisation
+**Réalisation**
+{: style="color: #222; font-size: 16px"}
 
 - L'enseignant.e répartit les dessins entre les élèves.
 - Les élèves sonorisent leur dessin en suivant les consignes de la **deuxième étape de l'option 1**.
@@ -168,7 +169,8 @@ L'enseignant.e peut énoncer des règles, par exemple :
 </div>
 <div class="options__col" markdown="1">
 
-#### Rétroaction/objectivation
+**Rétroaction/objectivation**
+{: style="color: #222; font-size: 16px"}
 
 - *Quelle est ton interprétation de ce dessin ?*
 - (Voir Rétroaction, deuxième étape)
