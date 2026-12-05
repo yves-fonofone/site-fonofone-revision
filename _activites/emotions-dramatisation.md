@@ -142,7 +142,7 @@ Au terme de l’activité
 
 ### Cours 2
 
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
+<section class="encadre encadre--blanc encadre--options encadre--options-3">
 <div class="options__col" markdown="1">
 
 #### Réalisation
@@ -171,9 +171,7 @@ Idéalement, on connectera l'ordinateur de l'équipe au TNI.
  Commentaire critique sur les mêmes points.
 
 </div>
-</section>
-
-<section class="encadre encadre--blanc encadre--bloc" markdown="1">
+<div class="options__col" markdown="1">
 
 #### Pistes d'évaluation
 
@@ -191,5 +189,6 @@ Qualité de l'interprétation
  L'élève au Fonofone a t-il fait preuve de créativité (beaucoup / un peu /pas du tout) :  
  Dans quelle mesure déclenchait-il des actions plutôt que d'être strictement en réaction?
 
+</div>
 </section>
 
