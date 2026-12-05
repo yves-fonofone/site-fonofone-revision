@@ -25,8 +25,8 @@ Cette activité vise à initier les élèves à la notion de perspective en dimi
 
 L'activité peut se réaliser en deux étapes :
 
-1.  Sonorisation d'une image proposée
-2. création et sonorisation de sa propre image.
+1. Sonorisation d'une image proposée
+2. Création et sonorisation de sa propre image.
 
 [< Propositions de réalisation](#realisation)
 
