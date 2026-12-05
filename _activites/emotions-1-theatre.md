@@ -86,7 +86,7 @@ Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" styl
 - (Option 2) Amener l'élève à exprimer différentes émotions par des sons vocaux autres que la parole.
 
 </div>
-<aside class="encadre encadre--blanc" markdown="1">
+<aside class="encadre encadre--blanc" style="border: 2px solid #e67e22" markdown="1">
 
 ### Niveau suggéré
 
@@ -107,7 +107,7 @@ Au terme de l’activité
 - L’élève sera capable de créer différentes nuances en utilisant l’intensité, la hauteur et le timbre de la voix.
 
 </div>
-<aside class="encadre encadre--blanc" markdown="1">
+<aside class="encadre encadre--blanc" style="border: 2px solid #e67e22" markdown="1">
 
 ### Savoirs essentiels
 
@@ -121,7 +121,7 @@ Au terme de l’activité
 
 ## Repères culturels
 
-<section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
+<section class="encadre encadre--blanc encadre--reperes-texte" style="border: 2px solid #e67e22" markdown="1">
 
 #### **[Qu'est-ce qu'une émotion](https://actintheatre.com/fr/qu_est_ce_qu_une_emotion_sentiment){:target="_blank" rel="noopener"}**
 
@@ -135,7 +135,7 @@ Au terme de l’activité
 
 #### Option 1 - consoles Fono-image sonorisées
 
-<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<section class="encadre encadre--blanc encadre--options encadre--options-3" style="border: 2px solid #e67e22">
 <div class="options__col" markdown="1">
 
 #### Échauffement
@@ -175,7 +175,7 @@ Au terme de l’activité
 
 #### Option 2 - consoles Fono-image à sonoriser
 
-<section class="encadre encadre--blanc encadre--options encadre--options-3">
+<section class="encadre encadre--blanc encadre--options encadre--options-3" style="border: 2px solid #e67e22">
 <div class="options__col" markdown="1">
 
 #### Échauffement
