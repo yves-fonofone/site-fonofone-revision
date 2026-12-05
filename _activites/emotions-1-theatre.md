@@ -49,6 +49,10 @@ Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" styl
 <section class="consoles consoles--3">
 <a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679452161.fnmg" target="_blank" rel="noopener">la Joie</a>
 <a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500319.fnmg" target="_blank" rel="noopener">la Tristesse</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500275.fnmg" target="_blank" rel="noopener">la Peur</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500407.fnmg" target="_blank" rel="noopener">la Colère</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500188.fnmg" target="_blank" rel="noopener">la Surprise</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500361.fnmg" target="_blank" rel="noopener">le Dégoût</a>
 </section>
 
 <section class="rangee" markdown="1">
