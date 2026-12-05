@@ -8,6 +8,8 @@ tuile_sans_image: true
 console_nom: Fono-image
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679931875.fnmg
 qr_code: /images/2023/01/histoire-emotions.png
+video_console: "https://player.vimeo.com/video/883413015?h=d8f4722e56&badge=0&autopause=0&dnt=1"
+video_console_titre: "Histoire pleine d’émotions"
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"
 realisation: "Réalisation en équipe"
