@@ -19,7 +19,7 @@ etiquette: "Art dramatique"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
+<section class="encadre encadre--description encadre--description-aligne" markdown="1">
 <div class="encadre__texte" markdown="1">
 
 Cette activité a pour but d'amener les élèves à inventer et jouer une courte histoire conçue à partir de l'expression vocale de six niveaux d'émotions.  
@@ -30,7 +30,10 @@ Bien qu'autonome, elle peut s'inscrire dans la suite de l'activité [[Les émoti
 [< Propositions de réalisation](#realisation)
 
 </div>
-{% include fiche-media.html %}
+<figure class="encadre__media">
+<a href="../documents/2023/03/une-histoire-remplie-demotion.pdf" target="_blank" rel="noopener"><img src="{{ "/images/2023/03/fiche-equipe-300x179.png" | relative_url }}" alt="Fiche de l’équipe" loading="lazy"></a>
+<figcaption><a href="../documents/2023/03/une-histoire-remplie-demotion.pdf" target="_blank" rel="noopener" style="color: #2674aa; text-decoration: underline; font-weight: 600">Fiche de l’équipe (PDF)</a></figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
