@@ -200,10 +200,11 @@ Langage plastique :
 - *Est-ce que les sons que tu as choisis nous aident à comprendre ton image? Si oui/non pourquoi?*
 - *Quelle émotion, à ton avis, exprime chacun de tes sons?*
 
+[**< Liste et évaluation**](../documents/2024/05/liste-et-evaluation.pdf){:target="_blank" rel="noopener"}
+{: style="margin-top: 24px; font-size: 18px"}
+
 </div>
 </section>
-
-### [< Liste et évaluation](../documents/2024/05/liste-et-evaluation.pdf){:target="_blank" rel="noopener"}
 
 ## Options pluridisciplinaires
 
