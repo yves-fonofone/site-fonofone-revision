@@ -179,4 +179,8 @@ L'enseignant.e peut énoncer des règles, par exemple :
 
 ## Suggestion de réalisation interdisciplinaire
 
+<section class="encadre encadre--blanc encadre--bloc cadre-fonce cadre-fonce--bleu" markdown="1">
+
 - Travailler ce projet en collaboration avec la classe de musique de votre école ou d'une autre école en confiant à ses élèves la réalisation de l'étape 2 (interprétation sonore des dessins).
+
+</section>
