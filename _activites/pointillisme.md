@@ -104,7 +104,7 @@ Au terme de cette activité
 <section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__large" markdown="1">
 
-#### Option 1 - « La Totale », création de son propre dessin
+#### Option 1 : [« La Totale »]({{ page.console }}){:target="_blank" rel="noopener" style="color: #e63946"} - création de son propre dessin
 
 </div>
 <div class="options__col" markdown="1">
@@ -150,12 +150,10 @@ L'enseignant.e peut énoncer des règles, par exemple :
 - Parcours sonore : *pourquoi as-tu choisi ce parcours? Quelle interprétation du dessin ("histoire") permet-il, selon toi?*
 
 </div>
-</section>
-
-<section class="encadre encadre--blanc encadre--options encadre--options-2">
 <div class="options__large" markdown="1">
 
 #### Option 2 : [« La Rapide »]({{ page.console2 }}){:target="_blank" rel="noopener" style="color: #e63946"} - dessins fournis
+{: style="margin-top: 44px"}
 
 </div>
 <div class="options__col" markdown="1">
