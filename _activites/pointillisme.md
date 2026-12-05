@@ -6,7 +6,7 @@ ordre: 1
 auteurs: Francis Lépine, enseignant en art dramatique, arts numériques et cinéma
 realisation: Réalisation individuelle 
 niveau: À partir du 1er cycle du secondaire
-duree: De 2 à 4 périodes Une initiation préalable à Fonofone est requise
+duree: "De 2 à 4 périodes<br>Une initiation préalable à Fonofone est requise"
 qr_code: /images/qr/qr-pointillisme.png
 console_nom: Fono-image avec vos dessins
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1687544008.fnmg
@@ -15,6 +15,7 @@ console2: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://
 qr_code2: /images/2023/06/pointillisme-dessins.png
 gratuite: true
 mise_en_page: fonofone
+titre_bas: true
 etiquette: "Arts plastiques"
 ---
 
