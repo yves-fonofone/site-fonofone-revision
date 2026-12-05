@@ -29,9 +29,9 @@ Par la création de dessins inspirés de la technique pointilliste, l'élève ap
 
 Deux options sont offertes :
 
-      **< *La Totale*** : création des dessins par vos élèves et interprétation sonore (de 2 à 4 périodes)
+      **< [*La Totale*](#option-1)** : création des dessins par vos élèves et interprétation sonore (de 2 à 4 périodes)
 
-      < *La Rapide* : Interprétation sonore de dessins fournis par les élèves de l'école de l'Altitude, Pierrefonds, Québec (1 période)
+      < [*La Rapide*](#option-2) : Interprétation sonore de dessins fournis par les élèves de l'école de l'Altitude, Pierrefonds, Québec (1 période)
 
 </div>
 {% include fiche-media.html %}
@@ -105,6 +105,7 @@ Au terme de cette activité
 <div class="options__large" markdown="1">
 
 #### Option 1 : [« La Totale »]({{ page.console }}){:target="_blank" rel="noopener" style="color: #e63946"} - création de son propre dessin
+{: #option-1}
 
 </div>
 <div class="options__col" markdown="1">
@@ -153,7 +154,7 @@ L'enseignant.e peut énoncer des règles, par exemple :
 <div class="options__large" markdown="1">
 
 #### Option 2 : [« La Rapide »]({{ page.console2 }}){:target="_blank" rel="noopener" style="color: #e63946"} - dessins fournis
-{: style="margin-top: 44px"}
+{: #option-2 style="margin-top: 44px"}
 
 </div>
 <div class="options__col" markdown="1">
