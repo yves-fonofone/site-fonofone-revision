@@ -1030,3 +1030,5 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 /* Consoles en 3 colonnes (ex. Les émotions : une console par émotion) */
 .consoles--3 { grid-template-columns: repeat(3, 1fr); gap: 16px 24px; margin-top: -12px; }
 @media (max-width: 560px) { .consoles--3 { grid-template-columns: 1fr; } }
+/* Description en 2 cadres, colonne de droite alignée sur « Niveau suggéré » (ex. Histoire pleine d'émotions) */
+@media (min-width: 901px) { .description-colonnes--aligne { grid-template-columns: 2fr 1fr; } }
