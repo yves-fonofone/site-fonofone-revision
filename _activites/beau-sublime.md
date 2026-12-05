@@ -208,5 +208,9 @@ Langage plastique :
 
 ## Options pluridisciplinaires
 
+<section class="encadre encadre--blanc encadre--bloc cadre-fonce cadre-fonce--bleu" markdown="1">
+
 - Dans le cadre du cours de français, demander aux élèves d'inventer et écrire une histoire inspirée par les images sonorisées.
 - Faire appel à la classe de musique (de son école ou d'une autre école) pour créer la sonorisation (qui pourra alors être plus élaborée).
+
+</section>
