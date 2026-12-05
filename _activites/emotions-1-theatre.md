@@ -48,6 +48,7 @@ Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" styl
 
 <section class="consoles consoles--3">
 <a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679452161.fnmg" target="_blank" rel="noopener">la Joie</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500319.fnmg" target="_blank" rel="noopener">la Tristesse</a>
 </section>
 
 <section class="rangee" markdown="1">
