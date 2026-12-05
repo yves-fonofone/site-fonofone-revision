@@ -18,31 +18,24 @@ etiquette: "Art dramatique"
 
 ## Description
 
-<section class="encadre encadre--description" markdown="1">
+<section class="encadre encadre--description encadre--description-video encadre--description-aligne" style="border: 2px solid #e67e22" markdown="1">
 <div class="encadre__texte" markdown="1">
 
 Cette activité permet à l’élève d'apprendre à exprimer ses émotions par le geste et par la voix, dans une gradation allant jusqu'à l'exagération.
 
-***Cette première phase d'exploration des émotions pourra être suivie d'une seconde phase, plus créative,  où les élèves seront amenés à inventer une histoire en liaison avec l'expression sonore des émotions.***
+<div style="margin: 28px 0 0 44px" markdown="1">
 
-Voir : **["Une histoire pleine d'émotions"](emotions-dramatisation.html){:target="_blank" rel="noopener"}**
+*Cette première phase d'exploration des émotions pourra être suivie d'une seconde phase, plus créative,  où les élèves seront amenés à inventer une histoire en liaison avec l'expression sonore des émotions.*
 
-École de L'Altitude, Pierrefonds, Québec
-
-#### **Option 1**
-
-Consoles Fono-image déjà sonorisées (voix de Catherine Paré, enseignante en art dramatique).
-
-Voir : <  **Proposition de réalisation**
-
-#### **Option 2**
-
-Les élèves devront imaginer et enregistrer avec leur voix les sons correspondant à chaque niveau d'intensité de chaque émotion.
-
-Voir : <  **Propositions de réalisation**
+Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" style="color: #2674aa; text-decoration: underline">"Une histoire pleine d'émotions"</a>
 
 </div>
-{% include fiche-media.html %}
+
+</div>
+<figure class="encadre__media">
+<div class="video"><iframe src="https://player.vimeo.com/video/811456958?h=de6279569d&amp;badge=0&amp;autopause=0&amp;dnt=1" title="Les émotions" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<figcaption>École de L'Altitude, Pierrefonds, Québec</figcaption>
+</figure>
 </section>
 
 {% include consoles.html %}
