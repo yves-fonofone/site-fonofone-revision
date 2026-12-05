@@ -7,7 +7,7 @@
   Ou, à droite de la console : un lien (console_lien, console_lien_texte), ex. les réponses d'un jeu.
 {%- endcomment -%}
 {%- if page.console or page.console2 or page.video_console or page.video_console_lien or page.console_lien %}
-<section class="consoles">
+<section class="consoles{% if page.consoles_aligne %} consoles--aligne{% endif %}">
   {%- if page.console %}
   <div class="console">
     {%- if page.qr_code %}<img src="{{ page.qr_code | relative_url }}" alt="Code QR : {{ page.console_nom | default: 'console' }}" width="120" height="120">{% endif %}

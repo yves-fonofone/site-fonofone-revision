@@ -1032,3 +1032,8 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 @media (max-width: 560px) { .consoles--3 { grid-template-columns: 1fr; } }
 /* Description en 2 cadres, colonne de droite alignée sur « Niveau suggéré » (ex. Histoire pleine d'émotions) */
 @media (min-width: 901px) { .description-colonnes--aligne { grid-template-columns: 2fr 1fr; } }
+/* Console + vidéo : vidéo alignée sur la colonne de droite des encadrés (champ consoles_aligne) */
+@media (min-width: 901px) {
+  .consoles--aligne { grid-template-columns: 2fr 1fr; }
+  .consoles--aligne .console-video { max-width: none; }
+}

@@ -9,6 +9,7 @@ console_nom: Fono-image
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679931875.fnmg
 qr_code: /images/2023/01/histoire-emotions.png
 video_console: "https://player.vimeo.com/video/883413015?h=d8f4722e56&badge=0&autopause=0&dnt=1"
+consoles_aligne: true
 video_console_titre: "Histoire pleine d’émotions"
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"
@@ -92,8 +93,6 @@ Au terme de l’activité
 - [Qu'est-ce qu'une émotion](https://fondation-lamap.org/documentation-scientifique/qu-est-ce-que-les-emotions){:target="_blank" rel="noopener"}
 - [L'exagération et le jeu clownesque](https://squat.telequebec.tv/videos/11079){:target="_blank" rel="noopener"}
 - ["C'est pas sorcier"](https://www.youtube.com/watch?v=pyeXvjCVfy8&ab_channel=C%27estpassorcier){:target="_blank" rel="noopener"}
-
-#### Réalisation-scénario
 
 </section>
 
