@@ -24,11 +24,6 @@ etiquette: "Arts plastiques"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation individuelle 
-- À partir du 1er cycle du secondaire
-- De 2 à 4 périodes  
- Une initiation préalable à Fonofone est requise
-
 Par la création de dessins inspirés de la technique pointilliste, l'élève apprendra à connaître et comprendre ce mouvement artistique de la fin du XIXe siècle.  
  La sonorisation de son dessin l'amènera à prendre conscience des variantes structurelles et émotionnelles de celui-ci et à les verbaliser.
 
