@@ -55,6 +55,27 @@ Voir : <a href="emotions-dramatisation.html" target="_blank" rel="noopener" styl
 <a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500361.fnmg" target="_blank" rel="noopener">le Dégoût</a>
 </section>
 
+<div style="margin: 24px 0 0 24px">
+<h4 style="margin: 0 0 6px; color: #222">Option 2</h4>
+<p style="margin: 0 0 6px">Les élèves devront imaginer et enregistrer avec leur voix les sons correspondant à chaque niveau d'intensité de chaque émotion.</p>
+<p style="margin: 0">Voir : &lt; <a href="#realisation" style="color: #2674aa; text-decoration: underline; font-weight: 600">Propositions de réalisation</a></p>
+</div>
+
+<section class="consoles">
+<div class="console">
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679435681.fnmg" target="_blank" rel="noopener">Ouvrir [ la Totale ] Fono-image à sonoriser</a>
+</div>
+</section>
+
+<section class="consoles consoles--3">
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500914.fnmg" target="_blank" rel="noopener">la Joie</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679501075.fnmg" target="_blank" rel="noopener">la Tristesse</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679501016.fnmg" target="_blank" rel="noopener">la Peur</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679501166.fnmg" target="_blank" rel="noopener">la Colère</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679500955.fnmg" target="_blank" rel="noopener">la Surprise</a>
+<a class="console__bouton" href="https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1679501122.fnmg" target="_blank" rel="noopener">le Dégoût</a>
+</section>
+
 <section class="rangee" markdown="1">
 <div class="rangee__principal" markdown="1">
 
