@@ -21,10 +21,6 @@ etiquette: "Arts plastiques"
 <section class="encadre encadre--description" markdown="1">
 <div class="encadre__texte" markdown="1">
 
-- Réalisation en équipe ou individuelle
-- À partir du 3e cycle du primaire
-- De 2 à 3 périodes
-
 Cette activité vise à initier les élèves à la notion de perspective en diminution. L'ajout du son contribuera à la compréhension de l'effet d'illusion de la profondeur.
 
 L'activité peut se réaliser en deux étapes :
@@ -86,9 +82,9 @@ Langage plastique :
 
 <section class="encadre encadre--blanc encadre--reperes-texte" markdown="1">
 
-[Perspective en diminution - Récit Arts](https://www.youtube.com/watch?v=82oWBwH1BW0&list=PLyTvn5hHbw2YR-3NedVnMpWv97HThOzPq&index=19&ab_channel=R%C3%89CITARTS){:target="_blank" rel="noopener"}
+[**Perspective en diminution - Récit Arts**](https://www.youtube.com/watch?v=82oWBwH1BW0&list=PLyTvn5hHbw2YR-3NedVnMpWv97HThOzPq&index=19&ab_channel=R%C3%89CITARTS){:target="_blank" rel="noopener" style="font-size: 18px"}
 
-[L'âge de chaise](https://www.google.com/search?q=L%27%C3%A2ge+de+chaise+ONF&oq=L%27%C3%A2ge+de+chaise+ONF&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJMTQ3NjdqMGo0qAIIsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:4232bfa0,vid:q0Gvk8840bk,st:0){:target="_blank" rel="noopener"}  
+[**L'âge de chaise**](https://www.google.com/search?q=L%27%C3%A2ge+de+chaise+ONF&oq=L%27%C3%A2ge+de+chaise+ONF&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJMTQ3NjdqMGo0qAIIsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:4232bfa0,vid:q0Gvk8840bk,st:0){:target="_blank" rel="noopener" style="font-size: 18px"}  
  Film d'animation de [Jean-Thomas Bédard](https://www.onf.ca/cineastes/jean-thomas-bedard/){:target="_blank" rel="noopener"}
 
 </section>
