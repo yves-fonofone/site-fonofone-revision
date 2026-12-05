@@ -15,6 +15,7 @@ console2: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://
 qr_code2: /images/qr/qr-textures-tni.png
 gratuite: true
 mise_en_page: fonofone
+titre_bas: true
 bandeau: /images/bandeaux/jeanne-darc.jpg
 etiquette: "Arts plastiques"
 ---
