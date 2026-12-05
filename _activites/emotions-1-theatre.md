@@ -210,5 +210,3 @@ Au terme de l’activité
 </div>
 </section>
 
-#### émotions sonorisées
-
