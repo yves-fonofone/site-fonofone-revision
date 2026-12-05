@@ -1027,3 +1027,6 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 }
 /* Tuile sans image à côté d'une tuile avec image : garde sa hauteur naturelle (ex. Les émotions, page Art dramatique) */
 .tiles--hauteur-libre:has(> .tile img) > .tile:not(:has(img)) { align-self: start; }
+/* Consoles en 3 colonnes (ex. Les émotions : une console par émotion) */
+.consoles--3 { grid-template-columns: repeat(3, 1fr); gap: 16px 24px; margin-top: -12px; }
+@media (max-width: 560px) { .consoles--3 { grid-template-columns: 1fr; } }
