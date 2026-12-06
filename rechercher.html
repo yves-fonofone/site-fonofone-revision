@@ -1,0 +1,129 @@
+---
+layout: page
+titre: Rechercher une activité
+---
+<h1>Rechercher une activité</h1>
+
+<form class="recherche" id="recherche" role="search" onsubmit="return false">
+  <div class="recherche__champ">
+    <label for="r-q">Mots-clés</label>
+    <input type="search" id="r-q" name="q" placeholder="Ex. : masque, émotions, danse, glissando…" autocomplete="off">
+  </div>
+  <div class="recherche__filtres">
+    <div>
+      <label for="r-d">Discipline</label>
+      <select id="r-d" name="d">
+        <option value="">Toutes</option>
+        <option value="musique-web">Musique | fono-WEB</option>
+        <option value="musique-tablette">Musique | TABLETTE</option>
+        <option value="danse">Danse</option>
+        <option value="art-dramatique">Art dramatique</option>
+        <option value="arts-plastiques">Arts plastiques</option>
+        <option value="oiseau-de-feu">L'Oiseau de feu</option>
+      </select>
+    </div>
+    <div>
+      <label for="r-c">Catégorie</label>
+      <select id="r-c" name="c"><option value="">Toutes</option></select>
+    </div>
+    <div>
+      <label for="r-n">Niveau de la classe</label>
+      <select id="r-n" name="n">
+        <option value="">Tous</option>
+        <option value="1">1er cycle du primaire</option>
+        <option value="2">2e cycle du primaire</option>
+        <option value="3">3e cycle du primaire</option>
+        <option value="4">1er cycle du secondaire</option>
+        <option value="5">2e cycle du secondaire</option>
+      </select>
+    </div>
+    <button type="button" class="recherche__effacer" id="r-x">Effacer</button>
+  </div>
+</form>
+
+<p class="recherche__compte" id="r-compte" aria-live="polite">Chargement…</p>
+<div class="tiles recherche__resultats" id="r-res"></div>
+
+<script>
+(function () {
+  var NOMS = { 'musique-web': 'Musique | fono-WEB', 'musique-tablette': 'Musique | TABLETTE', 'danse': 'Danse',
+    'art-dramatique': 'Art dramatique', 'arts-plastiques': 'Arts plastiques', 'oiseau-de-feu': "L'Oiseau de feu" };
+  var COULEURS = { 'musique-web': 'var(--teal)', 'musique-tablette': 'var(--teal)', 'danse': 'var(--danse)',
+    'art-dramatique': 'var(--drama)', 'arts-plastiques': 'var(--arts)', 'oiseau-de-feu': 'var(--navy)' };
+  var $ = function (id) { return document.getElementById(id); };
+  var q = $('r-q'), d = $('r-d'), c = $('r-c'), n = $('r-n'), res = $('r-res'), compte = $('r-compte');
+  var acts = [];
+
+  function norm(s) { return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function esc(s) { return (s || '').toString().replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
+
+  // Niveau : intervalle de cycles (1-3 primaire, 4-5 secondaire)
+  function niveaux(t) {
+    t = norm(t);
+    if (!t || t.indexOf('tous') > -1 || t.indexOf('primaire et le secondaire') > -1) return [1, 5];
+    var m = t.match(/du (\d)e cycle (?:du )?primaire au (\d)e cycle (?:du )?secondaire/);
+    if (m) return [+m[1], 3 + +m[2]];
+    m = t.match(/(\d)(?:er|e) cycle (?:du )?(primaire|secondaire)/);
+    if (m) return [m[2] === 'primaire' ? +m[1] : 3 + +m[1], 5];
+    return [1, 5];
+  }
+
+  function remplirCategories() {
+    var garde = c.value, vues = {};
+    acts.forEach(function (a) { if (!d.value || a.discipline === d.value) vues[a.categorie] = 1; });
+    var liste = Object.keys(vues).sort(function (x, y) { return norm(x).localeCompare(norm(y)); });
+    c.innerHTML = '<option value="">Toutes</option>' + liste.map(function (k) {
+      return '<option' + (k === garde ? ' selected' : '') + '>' + esc(k) + '</option>'; }).join('');
+  }
+
+  function tuile(a) {
+    var li = [a.niveau, a.realisation, a.duree].filter(Boolean).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    return '<a class="tile" href="' + esc(a.url) + '" style="--tile-color:' + COULEURS[a.discipline] + '">' +
+      (a.image ? '<img src="' + esc(a.image) + '" alt="" loading="lazy">' : '') +
+      '<span class="tile__discipline">' + esc(NOMS[a.discipline] || '') + ' · ' + esc(a.categorie) + '</span>' +
+      '<h3>' + esc(a.titre) + (a.sous_titre ? ' <small>' + esc(a.sous_titre) + '</small>' : '') + '</h3>' +
+      '<ul>' + li + '</ul></a>';
+  }
+
+  function chercher() {
+    var mots = norm(q.value).split(/\s+/).filter(Boolean), niv = +n.value;
+    var trouves = acts.filter(function (a) {
+      if (d.value && a.discipline !== d.value) return false;
+      if (c.value && a.categorie !== c.value) return false;
+      if (niv && (niv < a._niv[0] || niv > a._niv[1])) return false;
+      return mots.every(function (m) { return a._tout.indexOf(m) > -1; });
+    });
+    if (mots.length) trouves.forEach(function (a) {
+      a._score = mots.reduce(function (s, m) { return s + (a._tete.indexOf(m) > -1 ? 10 : 0) + (a._tout.split(m).length - 1); }, 0);
+    }), trouves.sort(function (x, y) { return y._score - x._score; });
+    res.innerHTML = trouves.map(tuile).join('');
+    compte.textContent = trouves.length === 0 ? 'Aucune activité ne correspond à ces critères.'
+      : trouves.length + ' activité' + (trouves.length > 1 ? 's' : '') + ' sur ' + acts.length;
+    var p = new URLSearchParams();
+    if (q.value.trim()) p.set('q', q.value.trim());
+    if (d.value) p.set('d', d.value);
+    if (c.value) p.set('c', c.value);
+    if (n.value) p.set('n', n.value);
+    history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+  }
+
+  fetch('{{ "/recherche.json" | relative_url }}').then(function (r) { return r.json(); }).then(function (data) {
+    acts = data;
+    acts.forEach(function (a) {
+      a._tete = norm([a.titre, a.sous_titre, a.categorie].join(' '));
+      a._tout = norm([a.titre, a.sous_titre, a.categorie, NOMS[a.discipline], a.niveau, a.realisation, a.duree, a.auteurs, a.texte].join(' '));
+      a._niv = niveaux(a.niveau);
+    });
+    var p = new URLSearchParams(location.search);
+    q.value = p.get('q') || ''; d.value = p.get('d') || ''; n.value = p.get('n') || '';
+    remplirCategories(); c.value = p.get('c') || '';
+    chercher();
+  }).catch(function () { compte.textContent = 'La recherche est momentanément indisponible.'; });
+
+  q.addEventListener('input', chercher);
+  d.addEventListener('change', function () { remplirCategories(); chercher(); });
+  c.addEventListener('change', chercher);
+  n.addEventListener('change', chercher);
+  $('r-x').addEventListener('click', function () { q.value = d.value = n.value = ''; remplirCategories(); c.value = ''; chercher(); q.focus(); });
+})();
+</script>
