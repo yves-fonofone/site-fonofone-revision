@@ -3,6 +3,7 @@ titre: Place aux hasards
 sous_titre: Improvisation instantanée provoquée par les sons
 discipline: danse
 categorie: Langage de la danse
+apprentissages: ["Temps", "Espace", "Relations entre partenaires", "Règles relatives aux mouvements d’ensemble"]
 ordre: 2
 auteurs: Caroline Bergeron, enseignante en danse
 realisation: Réalisation en équipe

@@ -3,6 +3,7 @@ titre: Les statues magiques
 sous_titre: mouvements répétitifs
 discipline: danse
 categorie: Technique du mouvement
+apprentissages: ["Espace", "Technique du mouvement", "Procédés de composition", "Structures"]
 ordre: 4
 qr_code: /images/qr/qr-statue-magique.png
 console_nom: Fono-image

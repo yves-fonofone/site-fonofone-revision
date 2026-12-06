@@ -2,6 +2,7 @@
 titre: Danser sur les mots
 discipline: danse
 categorie: Langage de la danse
+apprentissages: ["Corps", "Temps", "Espace", "Relations entre partenaires", "Procédés de composition"]
 ordre: 3
 auteurs: 'Caroline Bergeron, Geneviève Desautels, Marjolaine Gouin et Channie Tondreau,
   enseignantes en danse. Révision : Andréanne Breault, UQÀM'

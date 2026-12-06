@@ -42,6 +42,11 @@ titre: Rechercher une activité
           <option>{{ x }}</option>
           {%- endfor %}
         </optgroup>
+        <optgroup label="Danse">
+          {%- for x in site.data.apprentissages.danse %}
+          <option>{{ x }}</option>
+          {%- endfor %}
+        </optgroup>
       </select>
     </div>
     <div>

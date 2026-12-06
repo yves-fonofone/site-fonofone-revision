@@ -3,6 +3,7 @@ titre: La jungle
 sous_titre: Pour élèves ayant un Trouble du Spectre de l'Autisme
 discipline: danse
 categorie: Langage de la danse
+apprentissages: ["Corps", "Espace", "Relations entre partenaires", "Règles relatives aux mouvements d’ensemble"]
 ordre: 1
 auteurs: Channie Tondreau, Caroline Bergeron, Geneviève Desautels, Marjolaine Gouin,
   enseignantes en danse

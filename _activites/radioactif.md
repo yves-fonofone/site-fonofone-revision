@@ -3,6 +3,7 @@ titre: Radioactifs
 sous_titre: Langage de la danse-les efforts
 discipline: danse
 categorie: Énergie
+apprentissages: ["Énergie", "Procédés de composition"]
 ordre: 5
 auteurs: Caroline Bergeron, Geneviève Desautels, Marjolaine Gouin et Channie Tondreau,
   enseignantes en danse
