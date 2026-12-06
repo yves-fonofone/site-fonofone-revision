@@ -4,6 +4,7 @@ titre: Explosions
 sous_titre: verticalité (improvisation dirigée)
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Qualité du son"]
 ordre: 8
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"

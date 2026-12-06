@@ -4,6 +4,7 @@ titre: Forme ternaire
 sous_titre: "(A - B - A')"
 discipline: musique-tablette
 categorie: Procédés de composition
+apprentissages: ["Mise en forme", "Créativité"]
 ordre: 13
 image: /images/2018/05/essai.jpg
 gratuite: true

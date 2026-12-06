@@ -3,6 +3,7 @@ titre: Explosions
 sous_titre: Verticalité (improvisation dirigée)
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Qualité du son"]
 ordre: 6
 qr_code: /images/qr/qr-eclats-web.png
 console_nom: Fono-image

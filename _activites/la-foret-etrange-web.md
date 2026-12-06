@@ -5,6 +5,7 @@ sous_titre: "créer un univers sonore suggestif, imaginaire"
 discipline: musique-web
 section: projets
 categorie: "Projets disciplinaires-musique"
+apprentissages: ["Mise en forme", "Créativité"]
 ordre: 2
 realisation: "Réalisation en équipe"
 niveau: "À partir du 3e cycle du primaire"

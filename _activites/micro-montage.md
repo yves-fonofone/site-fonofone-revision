@@ -3,6 +3,7 @@ titre_bas: true
 titre: micro-montage
 discipline: musique-tablette
 categorie: Procédés de composition
+apprentissages: ["Intensité", "Timbre", "Mise en forme"]
 ordre: 16
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"

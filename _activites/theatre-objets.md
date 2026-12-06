@@ -4,6 +4,7 @@ sous_titre: "Théâtre de marionnettes"
 discipline: musique-web
 section: projets
 categorie: "Multidisciplinarité"
+apprentissages: ["Créativité"]
 ordre: 2
 realisation: "Réalisation en équipe"
 niveau: "À partir du 3e cycle du primaire"

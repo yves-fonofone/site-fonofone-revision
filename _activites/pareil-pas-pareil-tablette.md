@@ -3,6 +3,7 @@ titre: "pareil pas pareil"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Durée", "Hauteur", "Timbre"]
 ordre: 5
 niveau: "À partir du 2e cycle du primaire"
 realisation: "Réalisation individuelle ou en équipes de deux"

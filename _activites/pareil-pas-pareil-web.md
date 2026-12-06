@@ -4,6 +4,7 @@ sous_titre: "associer-opposer"
 discipline: musique-web
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Intensité", "Nuances", "Durée", "Hauteur", "Timbre", "Mise en forme"]
 ordre: 3
 realisation: "Réalisation individuelle ou au TNI"
 niveau: "À partir du 2e cycle du primaire"

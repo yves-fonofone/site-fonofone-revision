@@ -4,6 +4,7 @@ titre_petit: true
 sous_titre: "(plan rapproché-plan éloigné)"
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Nuances", "Mise en forme", "Créativité"]
 ordre: 8
 qr_code: /images/2022/05/proche-loin-1.png
 console_nom: Fono-multi

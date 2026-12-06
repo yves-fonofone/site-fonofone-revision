@@ -2,6 +2,7 @@
 titre: Qualité du son
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Durée", "Hauteur", "Timbre", "Qualité du son"]
 ordre: 4
 qr_code: /images/qr/qr-qualite.png
 console_nom: Fono-image

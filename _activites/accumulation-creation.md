@@ -2,6 +2,7 @@
 titre: Accumulation-création
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Durée", "Hauteur", "Mise en forme", "Créativité"]
 ordre: 14
 qr_code: /images/2022/10/accumulation-fnfn.png
 console_nom: Fonofone

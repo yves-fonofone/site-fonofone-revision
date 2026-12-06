@@ -3,6 +3,7 @@ titre_bas: true
 titre: Échelle des nuances
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Durée", "Timbre"]
 ordre: 3
 gratuite: true
 niveau: "À partir du 1er cycle du primaire"

@@ -3,6 +3,7 @@ titre: Crescendo-decrescendo
 sous_titre: "(et fondu-enchaîné)"
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Hauteur"]
 ordre: 3
 qr_code: /images/qr/qr-babelweb.png
 console_nom: Fono-image

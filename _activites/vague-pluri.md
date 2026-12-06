@@ -4,6 +4,7 @@ titre: Vague-sons variés
 sous_titre: crescendo-decrescendo
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances"]
 ordre: 10
 image: /images/2018/04/gr-plan.jpg
 gratuite: true

@@ -2,6 +2,7 @@
 titre: doux/fort – création
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Intensité", "Mise en forme", "Créativité"]
 ordre: 11
 qr_code: /images/2022/10/doux-fort-creation.png
 console_nom: Fono-multi

@@ -3,6 +3,7 @@ titre: doux/fort
 sous_titre: nuances, contraste
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Mise en forme"]
 ordre: 2
 qr_code: /images/qr/qr-doux-fort-facile.png
 console_nom: Fono-image

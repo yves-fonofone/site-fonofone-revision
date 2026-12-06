@@ -4,6 +4,7 @@ titre: "Promenade en forêt"
 discipline: musique-tablette
 section: projets
 categorie: "Projets disciplinaires"
+apprentissages: ["Mise en forme", "Créativité"]
 ordre: 1
 niveau: "À partir du 3e cycle du primaire"
 realisation: "Réalisation en équipe"

@@ -4,6 +4,7 @@ titre_petit: true
 sous_titre: "(unisson - micro-intervalles - consonance/dissonance)"
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Hauteur", "Mise en forme", "Créativité"]
 ordre: 9
 console_nom: Fonofone
 console: https://fonofone.artificiel.org/fonoimage/?version=1&activite=https://yves-fonofone.github.io/site-fonofone-revision/fonoimage/user-6-fonofile-1737563440.fnmg

@@ -4,6 +4,7 @@ sous_titre: "sonorisation réaliste, descriptive"
 discipline: musique-web
 section: projets
 categorie: "Projets disciplinaires-musique"
+apprentissages: ["Mise en forme", "Créativité"]
 ordre: 1
 realisation: "Réalisation en équipe ou au TNI"
 niveau: "À partir du 3e cycle du primaire"

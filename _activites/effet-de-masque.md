@@ -4,6 +4,7 @@ titre: "son caché"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Intensité", "Timbre", "Mise en forme"]
 ordre: 2
 niveau: "À partir du 2e cycle du primaire"
 realisation: "Réalisation collective"

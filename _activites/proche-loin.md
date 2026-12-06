@@ -4,6 +4,7 @@ titre: proche-loin
 titre_petit: true
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Intensité", "Timbre", "Qualité du son", "Mise en forme", "Créativité"]
 ordre: 6
 gratuite: true
 niveau: "À partir du 3e cycle du primaire"

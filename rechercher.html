@@ -34,6 +34,17 @@ titre: Rechercher une activité
       </select>
     </div>
     <div>
+      <label for="r-a">Apprentissages</label>
+      <select id="r-a" name="a">
+        <option value="">Tous</option>
+        <optgroup label="Musique">
+          {%- for x in site.data.apprentissages.musique %}
+          <option>{{ x }}</option>
+          {%- endfor %}
+        </optgroup>
+      </select>
+    </div>
+    <div>
       <label for="r-n">Niveau</label>
       <select id="r-n" name="n">
         <option value="">Tous</option>
@@ -58,7 +69,7 @@ titre: Rechercher une activité
   var COULEURS = { 'musique-web': 'var(--teal)', 'musique-tablette': 'var(--teal)', 'danse': 'var(--danse)',
     'art-dramatique': 'var(--drama)', 'arts-plastiques': 'var(--arts)', 'oiseau-de-feu': 'var(--navy)' };
   var $ = function (id) { return document.getElementById(id); };
-  var q = $('r-q'), d = $('r-d'), c = $('r-c'), n = $('r-n'), res = $('r-res'), compte = $('r-compte');
+  var q = $('r-q'), d = $('r-d'), c = $('r-c'), n = $('r-n'), ap = $('r-a'), res = $('r-res'), compte = $('r-compte');
   var acts = [];
 
   function norm(s) { return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
@@ -98,6 +109,7 @@ titre: Rechercher une activité
     var trouves = acts.filter(function (a) {
       if (d.value && a.discipline !== d.value && !(d.value === 'musique' && /^musique-/.test(a.discipline))) return false;
       if (c.value && a._type !== c.value) return false;
+      if (ap.value && (a.apprentissages || []).indexOf(ap.value) < 0) return false;
       if (niv && (niv < a._niv[0] || niv > a._niv[1])) return false;
       return mots.every(function (m) { return a._tout.indexOf(m) > -1; });
     });
@@ -111,6 +123,7 @@ titre: Rechercher une activité
     if (q.value.trim()) p.set('q', q.value.trim());
     if (d.value) p.set('d', d.value);
     if (c.value) p.set('c', c.value);
+    if (ap.value) p.set('a', ap.value);
     if (n.value) p.set('n', n.value);
     history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
   }
@@ -119,13 +132,13 @@ titre: Rechercher une activité
     acts = data;
     acts.forEach(function (a) {
       a._tete = norm([a.titre, a.sous_titre, a.categorie].join(' '));
-      a._tout = norm([a.titre, a.sous_titre, a.categorie, NOMS[a.discipline], a.niveau, a.realisation, a.duree, a.auteurs, a.texte].join(' '));
+      a._tout = norm([a.titre, a.sous_titre, a.categorie, NOMS[a.discipline], a.niveau, a.realisation, a.duree, a.auteurs, (a.apprentissages || []).join(' '), a.texte].join(' '));
       a._niv = niveaux(a.niveau);
       a._type = type(a);
     });
     var p = new URLSearchParams(location.search);
     q.value = p.get('q') || ''; d.value = p.get('d') || ''; n.value = p.get('n') || '';
-    c.value = p.get('c') || '';
+    c.value = p.get('c') || ''; ap.value = p.get('a') || '';
     chercher();
   }).catch(function () { compte.textContent = 'La recherche est momentanément indisponible.'; });
 
@@ -133,6 +146,7 @@ titre: Rechercher une activité
   d.addEventListener('change', chercher);
   c.addEventListener('change', chercher);
   n.addEventListener('change', chercher);
-  $('r-x').addEventListener('click', function () { q.value = d.value = c.value = n.value = ''; chercher(); q.focus(); });
+  ap.addEventListener('change', chercher);
+  $('r-x').addEventListener('click', function () { q.value = d.value = c.value = ap.value = n.value = ''; chercher(); q.focus(); });
 })();
 </script>

@@ -4,6 +4,7 @@ titre: Chorale
 sous_titre: trame harmonique
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Hauteur"]
 ordre: 11
 image: /images/2018/05/cosmique-2.jpg
 gratuite: true

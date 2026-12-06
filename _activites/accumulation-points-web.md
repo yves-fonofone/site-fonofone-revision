@@ -3,6 +3,7 @@ titre: Accumulation-sons courts
 sous_titre: "- verticalité/horizontalité"
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Durée", "Hauteur", "Qualité du son", "Mise en forme"]
 ordre: 7
 qr_code: /images/2022/05/bambou.png
 console_nom: Fono-multi

@@ -4,6 +4,7 @@ sous_titre: "mixage"
 discipline: musique-web
 section: initiation
 categorie: "Découvrir fonofone"
+apprentissages: ["Mise en forme", "Créativité"]
 ordre: 1
 realisation: "Réalisation individuelle ou au TNI"
 niveau: "Tous niveaux"

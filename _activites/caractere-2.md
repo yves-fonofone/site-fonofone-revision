@@ -3,6 +3,7 @@ titre: Caractère 2
 sous_titre: création
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Mise en forme"]
 ordre: 12
 qr_code: /images/2023/03/musique-caracere-2.png
 console_nom: Fono-multi

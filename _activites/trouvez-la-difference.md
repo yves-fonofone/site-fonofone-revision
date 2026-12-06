@@ -4,6 +4,7 @@ titre: "Trouvez la différence"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Durée", "Hauteur"]
 ordre: 3
 niveau: "Tous niveaux"
 realisation: "Réalisation individuelle ou en équipes de deux"

@@ -3,6 +3,7 @@ titre_bas: true
 titre: Mélodie spectrale
 discipline: musique-tablette
 categorie: Procédés de composition
+apprentissages: ["Intensité", "Durée", "Hauteur", "Timbre"]
 ordre: 14
 image: /images/2018/06/filtre.jpg
 gratuite: true

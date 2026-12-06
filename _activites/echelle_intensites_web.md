@@ -4,6 +4,7 @@ sous_titre: crescendo et ostinato
 titre_petit: true
 discipline: musique-web
 categorie: Langage musical
+apprentissages: ["Intensité", "Durée", "Hauteur", "Mise en forme"]
 ordre: 5
 qr_code: /images/qr/qr-echelle-intensites-web.png
 console_nom: Réalisation en équipe

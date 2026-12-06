@@ -4,6 +4,7 @@ titre: désordonné/organisé
 sous_titre: "-glissando"
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Hauteur", "Mise en forme"]
 ordre: 7
 image: /images/2018/07/variateur.jpg
 image_chapeau: true

@@ -3,6 +3,7 @@ titre_bas: true
 titre: Accumulation-points
 discipline: musique-tablette
 categorie: Procédés de composition
+apprentissages: ["Durée"]
 ordre: 12
 image: /images/2018/04/accu-1-1.jpg
 gratuite: true

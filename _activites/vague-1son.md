@@ -4,6 +4,7 @@ titre: Vague-1 son
 sous_titre: crescendo/decrescendo
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Timbre"]
 ordre: 9
 image: /images/2018/09/vague-homo.jpg
 gratuite: true

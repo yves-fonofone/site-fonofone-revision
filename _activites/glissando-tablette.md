@@ -7,6 +7,7 @@ sous_titre_taille: 20px
 sous_titre: "(unisson - micro-intervalles - consonance/dissonance)"
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Hauteur", "Mise en forme", "Créativité"]
 ordre: 4
 gratuite: true
 niveau: "Pour le primaire et le secondaire"

@@ -4,6 +4,7 @@ titre: Puzzle 2
 sous_titre: Reconstituer une phrase musicale
 discipline: musique-tablette
 categorie: Répertoire
+apprentissages: ["Durée"]
 ordre: 2
 gratuite: true
 niveau: "À partir du 2e cycle du primaire"

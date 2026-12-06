@@ -3,6 +3,7 @@ titre_bas: true
 titre: doux-fort
 discipline: musique-tablette
 categorie: Langage musical
+apprentissages: ["Intensité", "Nuances", "Mise en forme"]
 ordre: 5
 image: /images/2018/09/mixeur.jpg
 gratuite: true

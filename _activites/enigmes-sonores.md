@@ -4,6 +4,7 @@ sous_titre: "jeu de transformation des sons"
 discipline: musique-web
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Qualité du son", "Mise en forme"]
 ordre: 2
 realisation: "Réalisation individuelle ou au TNI"
 niveau: "À partir du 3e cycle du primaire"

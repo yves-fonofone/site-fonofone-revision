@@ -2,6 +2,7 @@
 titre: doux/fort avancé
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Intensité", "Nuances", "Mise en forme"]
 ordre: 10
 qr_code: /images/qr/qr-doux-fort-avance.png
 console_nom: Fono-image

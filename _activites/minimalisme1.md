@@ -3,6 +3,7 @@ titre: Ostinato rythmique
 sous_titre: "(minimalisme)"
 discipline: musique-web
 categorie: Procédés de composition
+apprentissages: ["Durée", "Mise en forme"]
 ordre: 13
 qr_code: /images/2023/07/minimalistes-individuel.png
 console_nom: Fonofone-réalisation individuelle

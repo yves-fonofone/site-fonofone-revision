@@ -4,6 +4,7 @@ titre: "Intrus"
 discipline: musique-tablette
 section: initiation
 categorie: "Solfège du sonore"
+apprentissages: ["Mise en forme"]
 ordre: 1
 realisation: "Réalisation individuelle ou au TNI"
 niveau: "À partir du 1er cycle du primaire"
