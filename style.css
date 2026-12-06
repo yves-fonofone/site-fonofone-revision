@@ -1059,3 +1059,11 @@ audio.audio-fonce::-webkit-media-controls-enclosure { border-radius: 0; }
 .tile__discipline { display: block; margin: 12px 16px 0; font: 600 12px Poppins, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: var(--tile-color, var(--navy)); }
 .tile__discipline + h3 { margin-top: 4px; }
 @media (max-width: 700px) { .recherche__filtres { grid-template-columns: 1fr; } }
+
+/* Menu Rechercher, à droite de la barre : reste un menu déroulant blanc, même sur téléphone */
+.topbar__right .menu__drop { min-width: 220px; }
+@media (max-width: 900px) {
+  .topbar__right .menu__drop { position: absolute; background: #fff; color: var(--ink); box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+  .topbar__right .menu__drop a { color: var(--ink); }
+  .topbar__right .menu__drop a:hover, .topbar__right .menu__drop a:focus-visible { background: var(--menu-hover); color: var(--ink); }
+}

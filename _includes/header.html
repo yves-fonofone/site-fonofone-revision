@@ -14,9 +14,9 @@
       {% include menu-groupe.html titre="Disciplines" liens=site.data.menu.disciplines %}
       {% include menu-groupe.html titre="Ressources" liens=site.data.menu.ressources %}
       {% include menu-groupe.html titre="Services" liens=site.data.menu.services lien="/ateliers.html" %}
-      {% include menu-groupe.html titre="Rechercher" liens=site.data.menu.rechercher lien="/rechercher.html" %}
     </nav>
     <div class="topbar__right">
+      {% include menu-groupe.html titre="Rechercher" liens=site.data.menu.rechercher lien="/rechercher.html" droite=true %}
       <a class="icon-link" href="{{ '/contact.html' | relative_url }}" aria-label="Écrivez-nous">✉</a>
     </div>
   </div>
