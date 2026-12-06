@@ -26,5 +26,12 @@ services:
   - { titre: "Ateliers clés en main", url: /ateliers-cles.html }
   - { titre: "Formations pour les enseignants", url: /formations.html }
 
+# Chaque lien ouvre la page Rechercher, filtrée sur la discipline.
+rechercher:
+  - { titre: "Musique", url: "/rechercher.html?d=musique" }
+  - { titre: "Danse", url: "/rechercher.html?d=danse" }
+  - { titre: "Art dramatique", url: "/rechercher.html?d=art-dramatique" }
+  - { titre: "Arts plastiques", url: "/rechercher.html?d=arts-plastiques" }
+
 activites:
   - { titre: "Créer une activité", url: /creer-une-activite.html }

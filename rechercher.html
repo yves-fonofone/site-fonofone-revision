@@ -14,6 +14,7 @@ titre: Rechercher une activité
       <label for="r-d">Discipline</label>
       <select id="r-d" name="d">
         <option value="">Toutes</option>
+        <option value="musique">Musique (fono-WEB et TABLETTE)</option>
         <option value="musique-web">Musique | fono-WEB</option>
         <option value="musique-tablette">Musique | TABLETTE</option>
         <option value="danse">Danse</option>
@@ -95,7 +96,7 @@ titre: Rechercher une activité
   function chercher() {
     var mots = norm(q.value).split(/\s+/).filter(Boolean), niv = +n.value;
     var trouves = acts.filter(function (a) {
-      if (d.value && a.discipline !== d.value) return false;
+      if (d.value && a.discipline !== d.value && !(d.value === 'musique' && /^musique-/.test(a.discipline))) return false;
       if (c.value && a._type !== c.value) return false;
       if (niv && (niv < a._niv[0] || niv > a._niv[1])) return false;
       return mots.every(function (m) { return a._tout.indexOf(m) > -1; });
