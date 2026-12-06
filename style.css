@@ -454,7 +454,7 @@ li.extrait p { margin: 0; }
 .fiche-bandeau {
   position: relative; height: 200px; padding: 20px; border-radius: 20px 20px 0 0;
   background: var(--bleu-doux) center / cover no-repeat;
-  display: flex; align-items: center;
+  display: flex; align-items: flex-end; padding-bottom: 14px; /* titre en bas du bandeau, pour toutes les fiches */
 }
 .fiche-bandeau h1 { margin: 0; color: #fff; font: 600 56px/1.1 Poppins, sans-serif; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
 .fiche-bandeau .sous-titre { display: inline-block; margin-left: 6px; font-size: 24px; font-weight: 400; color: #fff; }
