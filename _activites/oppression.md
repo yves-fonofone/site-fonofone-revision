@@ -3,6 +3,7 @@ titre: 'L’oppression : Shakespeare'
 sous_titre: représentée en théâtre-image
 discipline: art-dramatique
 categorie: Techniques théâtrales
+apprentissages: ["Langage dramatique", "Modes de théâtralisation", "Structures", "Répertoire"]
 ordre: 2
 auteurs: Émilie Poirier,  enseignante en art dramatique
 realisation: Réalisation en équipe

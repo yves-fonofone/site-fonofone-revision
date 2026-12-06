@@ -47,6 +47,11 @@ titre: Rechercher une activité
           <option>{{ x }}</option>
           {%- endfor %}
         </optgroup>
+        <optgroup label="Art dramatique" data-discipline="art-dramatique">
+          {%- for x in site.data.apprentissages["art-dramatique"] %}
+          <option>{{ x }}</option>
+          {%- endfor %}
+        </optgroup>
       </select>
     </div>
     <div>
@@ -80,7 +85,7 @@ titre: Rechercher une activité
 
   // Apprentissages : n'afficher que ceux de la discipline choisie (tous si aucune discipline)
   function majApprentissages() {
-    var disc = d.value.replace(/-.*/, ''), garde = ap.value;
+    var disc = /^musique-/.test(d.value) ? 'musique' : d.value, garde = ap.value;
     groupes.forEach(function (g) { if (g.parentNode) ap.removeChild(g); });
     groupes.forEach(function (g) { if (!d.value || g.getAttribute('data-discipline') === disc) ap.appendChild(g); });
     ap.value = garde;

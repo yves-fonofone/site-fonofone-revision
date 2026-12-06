@@ -3,6 +3,7 @@ titre: Les émotions
 sous_titre: "(impro sonore et gestuelle)"
 discipline: art-dramatique
 categorie: Langage dramatique
+apprentissages: ["Langage dramatique", "Techniques théâtrales", "Créativité"]
 ordre: 4
 auteurs: "Catherine Paré et Anne-Claire Raineri, enseignantes en art dramatique"
 console_nom: "[ la Totale] Fono-image sonorisé"

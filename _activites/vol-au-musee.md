@@ -4,6 +4,7 @@ sous_titre: Créer-inventer une séquence dramatique gestuelle à partir d'un pa
   sonore
 discipline: art-dramatique
 categorie: Structures
+apprentissages: ["Langage dramatique", "Techniques de jeu", "Structures", "Créativité"]
 ordre: 1
 qr_code: /images/qr/qr-vol-au-musee.png
 console_nom: Fono-image

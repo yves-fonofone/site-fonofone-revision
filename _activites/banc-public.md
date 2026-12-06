@@ -3,6 +3,7 @@ titre: Banc public
 sous_titre: Improvisation collective
 discipline: art-dramatique
 categorie: Techniques théâtrales
+apprentissages: ["Langage dramatique", "Techniques de jeu", "Créativité"]
 ordre: 3
 auteurs: Francis Lépine, enseignant en art dramatique et cinéma. L'image a été réalisée
   par Karine Blanchette, enseignante en arts plastiques.

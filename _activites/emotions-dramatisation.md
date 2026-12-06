@@ -2,6 +2,7 @@
 titre: Histoire pleine d’émotions
 discipline: art-dramatique
 categorie: Langage dramatique
+apprentissages: ["Langage dramatique", "Structures", "Créativité"]
 ordre: 5
 image: /images/2023/03/fiche-equipe-300x179.png
 tuile_sans_image: true
