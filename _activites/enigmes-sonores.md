@@ -17,6 +17,7 @@ console_lien_texte: "Cliquez ici pour les réponses"
 gratuite: true
 source: https://fonofone.org/activite/enigmes-sonores/
 mise_en_page: fonofone
+titre_bas: true
 auteurs: "François Gauthier, enseignant au primaire et secondaire"
 auteurs_droite: true
 etiquette: "Pour débuter..."
