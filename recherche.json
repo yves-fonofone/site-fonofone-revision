@@ -9,6 +9,6 @@ layout: null
 {%- assign acts = site.activites | where_exp: "a", "a.brouillon == nil" | sort: "ordre" -%}
 [
 {%- for a in acts %}
-{"url":{{ a.url | relative_url | jsonify }},"titre":{{ a.titre | strip_html | jsonify }},"sous_titre":{{ a.sous_titre | strip_html | jsonify }},"discipline":{{ a.discipline | jsonify }},"categorie":{{ a.categorie | jsonify }},"niveau":{{ a.niveau | jsonify }},"realisation":{{ a.realisation | jsonify }},"duree":{{ a.duree | strip_html | jsonify }},"image":{% if a.image %}{{ a.image | relative_url | jsonify }}{% else %}null{% endif %},"auteurs":{{ a.auteurs | strip_html | jsonify }},"texte":{{ a.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}
+{"url":{{ a.url | relative_url | jsonify }},"titre":{{ a.titre | strip_html | jsonify }},"sous_titre":{{ a.sous_titre | strip_html | jsonify }},"discipline":{{ a.discipline | jsonify }},"categorie":{{ a.categorie | jsonify }},"section":{{ a.section | jsonify }},"niveau":{{ a.niveau | jsonify }},"realisation":{{ a.realisation | jsonify }},"duree":{{ a.duree | strip_html | jsonify }},"image":{% if a.image %}{{ a.image | relative_url | jsonify }}{% else %}null{% endif %},"auteurs":{{ a.auteurs | strip_html | jsonify }},"texte":{{ a.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}
 {%- endfor %}
 ]
