@@ -37,12 +37,12 @@ titre: Rechercher une activité
       <label for="r-a">Apprentissages</label>
       <select id="r-a" name="a">
         <option value="">Tous</option>
-        <optgroup label="Musique">
+        <optgroup label="Musique" data-discipline="musique">
           {%- for x in site.data.apprentissages.musique %}
           <option>{{ x }}</option>
           {%- endfor %}
         </optgroup>
-        <optgroup label="Danse">
+        <optgroup label="Danse" data-discipline="danse">
           {%- for x in site.data.apprentissages.danse %}
           <option>{{ x }}</option>
           {%- endfor %}
@@ -76,6 +76,17 @@ titre: Rechercher une activité
   var $ = function (id) { return document.getElementById(id); };
   var q = $('r-q'), d = $('r-d'), c = $('r-c'), n = $('r-n'), ap = $('r-a'), res = $('r-res'), compte = $('r-compte');
   var acts = [];
+  var groupes = [].slice.call(ap.querySelectorAll('optgroup'));
+
+  // Apprentissages : n'afficher que ceux de la discipline choisie (tous si aucune discipline)
+  function majApprentissages() {
+    var disc = d.value.replace(/-.*/, ''), garde = ap.value;
+    groupes.forEach(function (g) { if (g.parentNode) ap.removeChild(g); });
+    groupes.forEach(function (g) { if (!d.value || g.getAttribute('data-discipline') === disc) ap.appendChild(g); });
+    ap.value = garde;
+    if (ap.value !== garde) ap.value = '';
+    ap.disabled = ap.options.length < 2;
+  }
 
   function norm(s) { return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   function esc(s) { return (s || '').toString().replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
@@ -143,15 +154,15 @@ titre: Rechercher une activité
     });
     var p = new URLSearchParams(location.search);
     q.value = p.get('q') || ''; d.value = p.get('d') || ''; n.value = p.get('n') || '';
-    c.value = p.get('c') || ''; ap.value = p.get('a') || '';
+    c.value = p.get('c') || ''; majApprentissages(); ap.value = p.get('a') || '';
     chercher();
   }).catch(function () { compte.textContent = 'La recherche est momentanément indisponible.'; });
 
   q.addEventListener('input', chercher);
-  d.addEventListener('change', chercher);
+  d.addEventListener('change', function () { majApprentissages(); chercher(); });
   c.addEventListener('change', chercher);
   n.addEventListener('change', chercher);
   ap.addEventListener('change', chercher);
-  $('r-x').addEventListener('click', function () { q.value = d.value = c.value = ap.value = n.value = ''; chercher(); q.focus(); });
+  $('r-x').addEventListener('click', function () { q.value = d.value = c.value = ap.value = n.value = ''; majApprentissages(); chercher(); q.focus(); });
 })();
 </script>
