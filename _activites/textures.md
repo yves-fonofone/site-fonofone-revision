@@ -2,6 +2,7 @@
 titre: Textures, couleurs, expressions
 discipline: arts-plastiques
 categorie: Langage plastique
+apprentissages: ["Langage plastique", "Répertoire"]
 ordre: 2
 auteurs: Syrine Daigneault, enseignante en arts plastiques
 realisation: Réalisation en dyade et au TNI

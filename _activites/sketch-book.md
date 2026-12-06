@@ -3,6 +3,7 @@ titre: "Sketch book"
 discipline: arts-plastiques
 section: projets
 categorie: "Image et son"
+apprentissages: ["Gestes transformateurs et outils", "Créativité"]
 ordre: 2
 realisation: "Réalisation en équipe"
 niveau: "À partir du 3e cycle du primaire"

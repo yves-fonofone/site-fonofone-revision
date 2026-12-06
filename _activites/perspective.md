@@ -2,6 +2,7 @@
 titre: Perspective en diminution
 discipline: arts-plastiques
 categorie: Langage plastique
+apprentissages: ["Langage plastique", "Créativité", "Répertoire"]
 ordre: 3
 auteurs: Syrine Daigneault, enseignante en arts plastiques
 realisation: Réalisation en équipe ou individuelle

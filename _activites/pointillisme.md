@@ -2,6 +2,7 @@
 titre: Pointillisme
 discipline: arts-plastiques
 categorie: Langage plastique
+apprentissages: ["Gestes transformateurs et outils", "Langage plastique", "Créativité", "Répertoire"]
 ordre: 1
 auteurs: Francis Lépine, enseignant en art dramatique, arts numériques et cinéma
 realisation: Réalisation individuelle 

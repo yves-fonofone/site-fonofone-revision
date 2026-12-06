@@ -2,6 +2,7 @@
 titre: le Beau et le Sublime
 discipline: arts-plastiques
 categorie: Langage plastique
+apprentissages: ["Langage plastique", "Créativité", "Répertoire"]
 ordre: 4
 auteurs: '<a href="https://www.syrinedaigneault.com" target="_blank" rel="noopener">Syrine Daigneault</a>, artiste visuelle et enseignante en arts plastiques'
 realisation: Réalisation individuelle

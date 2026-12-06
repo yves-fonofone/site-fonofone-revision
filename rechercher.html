@@ -52,6 +52,11 @@ titre: Rechercher une activité
           <option>{{ x }}</option>
           {%- endfor %}
         </optgroup>
+        <optgroup label="Arts plastiques" data-discipline="arts-plastiques">
+          {%- for x in site.data.apprentissages["arts-plastiques"] %}
+          <option>{{ x }}</option>
+          {%- endfor %}
+        </optgroup>
       </select>
     </div>
     <div>
